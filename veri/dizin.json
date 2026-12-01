@@ -19,7 +19,9 @@
 "sayi": "2017/4 (1775)",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "113",
@@ -148,7 +150,9 @@
 "sayi": "2012/3 (1725)",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "126",
@@ -223,7 +227,10 @@
 "sayi": "2014/2 (1754)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"satış",
+"genel usul"
+]
 },
 {
 "id": "137",
@@ -488,7 +495,9 @@
 "sayi": "2006/4 (1620)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "199",
@@ -498,7 +507,9 @@
 "sayi": "2005/17 (1611)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"imar-yapı"
+]
 },
 {
 "id": "208",
@@ -664,7 +675,8 @@
 "sayi": "1367",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [],
+"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
 },
 {
 "id": "259",
@@ -687,7 +699,9 @@
 "sayi": "1998/12",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "475",
@@ -912,7 +926,9 @@
 "sayi": "2003/8",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "669",
@@ -983,7 +999,9 @@
 "sayi": "2009/14",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kimlik-düzeltme"
+]
 },
 {
 "id": "694",
@@ -1439,7 +1457,9 @@
 "sayi": "2011/8",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"irtifak-üst hakkı-kira"
+]
 },
 {
 "id": "735",
@@ -1512,7 +1532,9 @@
 "sayi": "2011/85",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"tarım arazisi"
+]
 },
 {
 "id": "746",
@@ -1730,7 +1752,9 @@
 "sayi": "2010/29",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "781",
@@ -1754,7 +1778,9 @@
 "sayi": "2009/27",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "783",
@@ -1899,7 +1925,9 @@
 "sayi": "2009/48",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"şerh-beyan"
+]
 },
 {
 "id": "801",
@@ -1969,7 +1997,9 @@
 "sayi": "2011/80",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kat mülkiyeti"
+]
 },
 {
 "id": "807",
@@ -2225,7 +2255,9 @@
 "sayi": "2011/9",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"intikal-miras"
+]
 },
 {
 "id": "828",
@@ -2803,7 +2835,9 @@
 "sayi": "2013/76",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kimlik-düzeltme"
+]
 },
 {
 "id": "880",
@@ -3014,7 +3048,9 @@
 "sayi": "2013/109",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kat mülkiyeti"
+]
 },
 {
 "id": "897",
@@ -3048,7 +3084,9 @@
 "sayi": "2013/112",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kat mülkiyeti"
+]
 },
 {
 "id": "900",
@@ -3072,7 +3110,9 @@
 "sayi": "2013/114",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "902",
@@ -3094,7 +3134,9 @@
 "sayi": "2013/116",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"intikal-miras"
+]
 },
 {
 "id": "904",
@@ -3388,7 +3430,8 @@
 "sayi": "1995/6",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [],
+"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
 },
 {
 "id": "986",
@@ -3434,7 +3477,9 @@
 "sayi": "28366",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"satış"
+]
 },
 {
 "id": "1071",
@@ -3563,7 +3608,10 @@
 "sayi": "2007/4 (1642)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"satış",
+"genel usul"
+]
 },
 {
 "id": "1119",
@@ -3573,7 +3621,9 @@
 "sayi": "2005/3 (1597)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "1121",
@@ -3619,7 +3669,8 @@
 "sayi": "2003/13 (1570)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [],
+"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
 },
 {
 "id": "1125",
@@ -3629,7 +3680,9 @@
 "sayi": "2002/1",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"haciz-icra"
+]
 },
 {
 "id": "1126",
@@ -3751,7 +3804,9 @@
 "sayi": "1513",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "1148",
@@ -3773,7 +3828,10 @@
 "sayi": "1485",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"şerh-beyan",
+"satış"
+]
 },
 {
 "id": "1220",
@@ -3783,7 +3841,9 @@
 "sayi": "30412",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"harç-değer"
+]
 },
 {
 "id": "1222",
@@ -4541,7 +4601,9 @@
 "sayi": "1496",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "1326",
@@ -6466,7 +6528,10 @@
 "sayi": "3402",
 "daire": "KADASTRO",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul",
+"kimlik-düzeltme"
+]
 },
 {
 "id": "1927",
@@ -6490,7 +6555,11 @@
 "sayi": "4721",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"intikal-miras",
+"şerh-beyan",
+"genel usul"
+]
 },
 {
 "id": "1932",
@@ -6500,7 +6569,9 @@
 "sayi": "5403",
 "daire": "KADASTRO",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"tarım arazisi"
+]
 },
 {
 "id": "1940",
@@ -6522,7 +6593,9 @@
 "sayi": "6098",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"satış"
+]
 },
 {
 "id": "1942",
@@ -6544,7 +6617,8 @@
 "sayi": "1995086",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [],
+"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
 },
 {
 "id": "2086",
@@ -6589,7 +6663,9 @@
 "sayi": "7201",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2144",
@@ -6635,7 +6711,9 @@
 "sayi": "6183",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"haciz-icra"
+]
 },
 {
 "id": "2174",
@@ -6778,7 +6856,9 @@
 "sayi": "30583 / KARAR SAYISI:300",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "2214",
@@ -6982,7 +7062,8 @@
 "sayi": "2019/6 (1800)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [],
+"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
 },
 {
 "id": "2396",
@@ -7007,7 +7088,9 @@
 "sayi": "37 (Bakanlık Makam Oluru)",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2399",
@@ -7017,7 +7100,10 @@
 "sayi": "2019/8 (1802)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"şerh-beyan",
+"imar-yapı"
+]
 },
 {
 "id": "2400",
@@ -7064,7 +7150,11 @@
 "sayi": "2644",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul",
+"satış",
+"ipotek"
+]
 },
 {
 "id": "2437",
@@ -7111,7 +7201,10 @@
 "sayi": "31047",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"imar-yapı",
+"cins değişikliği-ifraz-tevhid"
+]
 },
 {
 "id": "2466",
@@ -7121,7 +7214,9 @@
 "sayi": "2020/2 (1902)",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "2523",
@@ -7131,7 +7226,9 @@
 "sayi": "1136",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"vekalet-yetki"
+]
 },
 {
 "id": "2527",
@@ -7168,7 +7265,9 @@
 "sayi": "27920",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2555",
@@ -7315,7 +7414,9 @@
 "sayi": "2021/9",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"vakıf-dernek-şirket"
+]
 },
 {
 "id": "2610",
@@ -7325,7 +7426,9 @@
 "sayi": "658",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2612",
@@ -7360,7 +7463,9 @@
 "sayi": "26235",
 "daire": "-",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "2626",
@@ -7531,7 +7636,9 @@
 "sayi": "2024/4 / 22015823",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"yabancılar"
+]
 },
 {
 "id": "2725",
@@ -7602,7 +7709,9 @@
 "sayi": "6637760",
 "daire": "YABANCI İŞLER",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2793",
@@ -7624,7 +7733,10 @@
 "sayi": "20705907 / 4706",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"kamulaştırma-kamu",
+"satış"
+]
 },
 {
 "id": "2798",
@@ -7634,7 +7746,9 @@
 "sayi": "2026/2",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"harç-değer"
+]
 },
 {
 "id": "2799",
@@ -7668,6 +7782,8 @@
 "sayi": "355154",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": []
+"etiket": [
+"harç-değer"
+]
 }
 ]
