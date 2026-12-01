@@ -45,7 +45,8 @@ Sadece `durum` = "yürürlükte" olanları al. Ret Kararları emsal niteliğinde
 ### 3. Metinleri oku
 Seçtiğin belgelerden en ilgili olanların metnini `metinler/<id>.md` adresinden oku (önce `metinler/liste.json`'a bakıp metni hazır olanları gör).
 
-- **Metin depoda yoksa:** Kanun, tüzük ve yönetmelikler için resmi Mevzuat Bilgi Sistemi'ni (mevzuat.gov.tr) dene; oradaki güncel metni kullan ve kaynağı yaz. Genelge, duyuru ve ret kararları yalnızca TKGM'dedir; metin depoda yoksa Kural 2'ye göre "metni okunamadı" diye belirt ve belgenin adı/sayısını yine de ver.
+- **Kanunlar için önce resmi Mevzuat Bilgi Sistemi'ni kullan** (güncel, değişiklikleri işlenmiş metin). Adres biçimi: `https://www.mevzuat.gov.tr/mevzuatmetin/1.<tertip>.<kanun no>.pdf` — tertip eski kanunlarda 3 (ör. Tapu Kanunu: `1.3.2644`), daha yenilerde 4 veya 5 (ör. `1.5.4721`). Sırayla 1.5, 1.4, 1.3'ü dene; olmazsa "mevzuat.gov.tr <kanun adı>" diye ara.
+- **Metin depoda yoksa:** Tüzük ve yönetmelikler için de mevzuat.gov.tr'yi dene (arayarak bul); oradaki güncel metni kullan ve kaynağı yaz. Genelge, duyuru ve ret kararları yalnızca TKGM'dedir; metin depoda yoksa Kural 2'ye göre "metni okunamadı" diye belirt ve belgenin adı/sayısını yine de ver.
 
 ### 4. Güncelliği kontrol et
 `durum.json`'u oku. `son_kontrol` tarihini cevabın sonuna yaz. Bu tarih bugünden 3 günden eskiyse uyar: "Mevzuat listesi en son <tarih>'te kontrol edildi; o tarihten sonraki değişiklikler yansımamış olabilir." `durum.json` içinde `son_degisiklikler` listesinde cevapta kullandığın bir belge varsa bunu özellikle belirt.
