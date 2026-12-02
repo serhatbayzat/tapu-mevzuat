@@ -35,7 +35,7 @@ Not: TKGM'nin kendi sitesi (mevzuat.tkgm.gov.tr) Claude'un web aracıyla açıla
 İşlemin türünü ve önemli durumları çıkar: taşınmazın niteliği (tarla, arsa, bağımsız bölüm), taraflar (gerçek/tüzel kişi, yabancı, küçük, kısıtlı, vekil), kayıttaki takyidatlar (haciz, ipotek, şerh, beyan, aile konutu), mahkeme kararı olup olmadığı. Cevabı değiştirecek önemli bir bilgi eksikse **önce tek bir kısa soru sor**; değiştirmeyecekse varsayımını yazarak devam et.
 
 ### 1b. Hangi mevzuat türlerine bakılacağını sor
-Her yeni soruda, araştırmaya başlamadan önce kullanıcıya hangi mevzuat türlerine bakılmasını istediğini **tıklanarak işaretlenebilen, çoklu seçimli** bir soruyla sor. Sohbette tıklanabilir seçenek/soru aracı varsa (çoklu seçim) onu kullan; yoksa aynı seçenekleri numaralı liste olarak yaz ve "numaraları yazın (ör. 1,4)" de.
+Her yeni soruda, araştırmaya başlamadan önce kullanıcıya hangi mevzuat türlerine bakılmasını istediğini **tıklanarak işaretlenebilen, çoklu seçimli** bir soruyla sor. Önce araç listene bak ve tıklanabilir soru aracını MUTLAKA kullan: `ask_user_input_v0` varsa onu çoklu seçimli (`multi_select`) soru olarak çağır; `AskUserQuestion` varsa `multiSelect: true` ile çağır; adı farklı ama kullanıcıya dokunarak seçtiren bir soru/seçenek aracı varsa onu kullan (gerekirse ToolSearch ile "ask user input" diye ara). Yalnızca hiçbiri yoksa aynı seçenekleri numaralı liste olarak yaz ve "numaraları yazın (ör. 1,4)" de.
 
 Soru: "Hangi mevzuat türlerine bakarak cevaplayayım?"
 Seçenekler:
