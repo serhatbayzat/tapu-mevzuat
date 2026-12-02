@@ -1,7 +1,34 @@
 {
-  "son_kontrol": "2026-12-01",
-  "kayit_sayisi": 650,
-  "yururlukte": 365,
-  "son_degisiklikler": [],
-  "not": "Güvenli Ödeme Sistemi Yönetmeliği duyurusu (01.12.2026) TKGM listesine henüz eklenmemiş."
+ "son_kontrol": "2026-12-02",
+ "kayit_sayisi": 650,
+ "yururlukte": 365,
+ "son_degisiklikler": [],
+ "sayfa_hash": {
+  "1": "415ab1c3bd6d",
+  "2": "b92aafaedab8",
+  "3": "e26e85b06a0e",
+  "4": "0e20822b23b1",
+  "5": "c1ea49552c82",
+  "6": "3dd3fa7379c1",
+  "7": "5f5b726ac8fe",
+  "8": "babf42093ee1",
+  "9": "460c4a03da01",
+  "10": "4c1f49923ca1",
+  "11": "6c6180cf9f18",
+  "12": "f53f310fe239",
+  "13": "ce4d27c55ab0",
+  "14": "4dfe7093f8db",
+  "15": "01f20dc8049d",
+  "16": "73423805fc43",
+  "17": "81f87b999cf5"
+ },
+ "son_duyuru_id": 243,
+ "duyurular": [
+  {
+   "id": 243,
+   "tarih": "01/12/2026",
+   "metin": "Tapu Dairesi Başkanlığı'nın \"Güvenli Ödeme Sistemi Uygulanmasına İlişkin Yönetmelik\" konulu 30.11.2026 tarihli ve 22778707 sayılı düzenlemesi yayınlanmıştır (listeye henüz eklenmedi)",
+   "goruldu": "2026-12-02"
+  }
+ ]
 }

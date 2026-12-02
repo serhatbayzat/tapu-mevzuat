@@ -49,7 +49,7 @@ Seçtiğin belgelerden en ilgili olanların metnini `metinler/<id>.md` adresinde
 - **Metin depoda yoksa:** Tüzük ve yönetmelikler için de mevzuat.gov.tr'yi dene (arayarak bul); oradaki güncel metni kullan ve kaynağı yaz. Genelge, duyuru ve ret kararları yalnızca TKGM'dedir; metin depoda yoksa Kural 2'ye göre "metni okunamadı" diye belirt ve belgenin adı/sayısını yine de ver.
 
 ### 4. Güncelliği kontrol et
-`durum.json`'u oku. `son_kontrol` tarihini cevabın sonuna yaz. Bu tarih bugünden 4 günden eskiyse uyar (kontrol yalnızca hafta içi yapılır): "Mevzuat listesi en son <tarih>'te kontrol edildi; o tarihten sonraki değişiklikler yansımamış olabilir." `durum.json` içinde `son_degisiklikler` listesinde cevapta kullandığın bir belge varsa bunu özellikle belirt.
+`durum.json`'u oku. `son_kontrol` tarihini cevabın sonuna yaz. Bu tarih bugünden 4 günden eskiyse uyar (kontrol yalnızca hafta içi yapılır): "Mevzuat listesi en son <tarih>'te kontrol edildi; o tarihten sonraki değişiklikler yansımamış olabilir." `durum.json` içinde `son_degisiklikler` listesinde cevapta kullandığın bir belge varsa bunu özellikle belirt. Ayrıca `duyurular` listesine bak: TKGM bazen yeni bir düzenlemeyi önce duyuru olarak yayınlar, listeye sonra ekler. Sorunun konusuyla ilgili yeni bir duyuru varsa (ör. güvenli ödeme, satış) cevabın sonunda "Yeni duyuru: …, metni henüz listede yok" diye belirt.
 
 ### 5. Cevabı yaz
 Şu biçimi kullan:
