@@ -87,7 +87,7 @@ Seçtiğin belgelerden en ilgili olanların metnini `metinler/<id>.md` adresinde
 
 **Dikkat:** (ret kararı emsali, sık yapılan hata, yorum farkı varsa)
 
-**Kullanılan mevzuat:** adı, sayısı, yürürlük durumu
+**Kullanılan mevzuat:** adı, sayısı, yürürlük durumu — Bakılan türler: …
 **Liste kontrol tarihi:** <son_kontrol>
 ```
 
@@ -97,4 +97,4 @@ Kısa ve okunur tut; telefonda okunacak. Uzun alıntı yapma; maddeyi kendi söz
 
 Soru: "Aile konutu şerhi olan dairede malik eş tek başına satış yapmak istiyor, yapabilir mi?"
 
-İzlenecek yol: etiket `şerh-beyan` + başlıkta "aile konutu" → 2014/4 Genelge (id 177, yürürlükte), Ret Kararları 2012/59, 2010/6, 2009/28, 2011/87 + Türk Medeni Kanunu. Metinleri oku; TMK'daki aile konutu maddesini ve genelgenin ilgili bölümünü bulup diğer eşin açık rızasının gerekip gerekmediğini, rızanın nasıl alınacağını dayanaklarıyla yaz. Ret kararlarını "Dikkat" bölümünde emsal olarak an.
+İzlenecek yol: önce mevzuat türü seçimini sor (1b). "Hepsi" seçildiyse: etiket `şerh-beyan` + başlıkta "aile konutu" → 2014/4 Genelge (id 177, yürürlükte), Ret Kararları 2012/59, 2010/6, 2009/28, 2011/87 + Türk Medeni Kanunu. Metinleri oku; TMK'daki aile konutu maddesini ve genelgenin ilgili bölümünü bulup diğer eşin açık rızasının gerekip gerekmediğini, rızanın nasıl alınacağını dayanaklarıyla yaz. Ret kararlarını "Dikkat" bölümünde emsal olarak an.
