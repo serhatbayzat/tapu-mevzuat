@@ -1,0 +1,94 @@
+# Kat Mülkiyeti Kanunu (634) — madde listesi
+
+Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=634&MevzuatTertip=5
+Metnin çekildiği tarih: 2026-12-02
+Madde dosyası: metinler/kanun/634/<kod>.md (kod sol sütunda)
+
+- `m1` — m.1: – Genel kural:
+- `m2` — m.2: – Tarifler:
+- `m3` — m.3: - Kat mülkiyetinin ve kat irtifakının niteliği:
+- `m4` — m.4: IV - Ortak yerler:
+- `m5` — m.5: - Bağımsız bölümlerle arsa payı arasındaki bağlantı:
+- `m6` — m.6: - Bağımsız bölümlerle eklentiler ve ortak yerler arasındaki bağlantı:
+- `m7` — m.7: - Ortaklığın giderilmesi:
+- `m8` — m.8: Öncelikle satınalma hakkı:
+- `m9` — m.9: Genel hükümlerin uygulanma alanı:
+- `m10` — m.10: Genel kural:
+- `m11` — m.11: Kat mülkiyeti kütüğü:
+- `m12` — m.12: - İstem ve belgeler:
+- `m13` — m.13: - Sözleşme ve tescil:
+- `m14` — m.14: Kat irtifakının kurulması:
+- `m15` — m.15: - Bağımsız bölüm üzerinde:
+- `m16` — m.16: - Ortak yerler üzerinde :
+- `m17` — m.17: Kat irtifakı sahibinin hakları:
+- `m18` — m.18: - Genel kural:
+- `m19` — m.19: - Anagayrimenkulün bakımı, korunması ve zarardan sorumluluk:
+- `m20` — m.20: - Anagayrimenkulün genel giderlerine katılma:
+- `m21` — m.21: - Sigorta anlaşması:
+- `m22` — m.22: - Ortak giderlerin teminatı:
+- `m23` — m.23: - Müsaade mecburiyeti:
+- `m24` — m.24: - Yasak işler:
+- `m25` — m.25: - Kat mülkiyetinin devri mecburiyeti:
+- `m26` — m.26: Kat irtifakı sahiplerinin borçları:
+- `m27` — m.27: Genel kurul:
+- `m28` — m.28: Yönetim planı:
+- `m29` — m.29: - Toplantı zamanı:
+- `m30` — m.30: - Yeter sayı:
+- `m31` — m.31: - Oya katılma:
+- `m32` — m.32: - Kararlar:
+- `m33` — m.33: - Hakimin müdahalesi:
+- `m34` — m.34: - Atanması:
+- `m35` — m.35: Genel yönetim işlerinin görülmesi:
+- `m36` — m.36: Defter tutulması ve belgelerin saklanması:
+- `m37` — m.37: İşletme projesinin yapılması:
+- `m38` — m.38: kural:
+- `m39` — m.39: Hesap Verme:
+- `m40` — m.40: - Hakları:
+- `m41` — m.41: Yönetimin denetlenmesi:
+- `m42` — m.42: - Faydalı olanlar:
+- `m43` — m.43: - Çok masraflı ve lüks olanlar:
+- `m44` — m.44: Bağımsız bölüm ilavesi:
+- `m45` — m.45: Temliki tasarruflar ve önemli işler:
+- `m46` — m.46: - Anagayrimenkulün arsasiyle birlikte yok olması veya kamulaştırılması ile:
+- `m47` — m.47: - Anayapının harap olması:
+- `m48` — m.48: - Bildirme ödevi ve kaydın silinmesi:
+- `m49` — m.49: Kat irtifakının sona ermesi:
+- `m50` — m.50: Yasaklar:
+- `m51` — m.51: - Medeni Kanunun yürürlüğe girmesinden sonra kurulan irtifaklarda:
+- `m52` — m.52: - Medeni Kanundan önce kurulmuş olan haklarda :
+- `m53` — m.53: - Medeni Kanuna göre kurulmuş kat irtifaklarının yönetimi:
+- `m54` — m.54: Özel kanuna göre ortaklaştırma (Şüyulandırma) halinde kat mülkiyetinin durumu:
+- `m55` — m.55: Harç ve vergiler:
+- `m56` — m.56: Belediyesi olmıyan yerlerdeki durum:
+- `m57` — m.57: Devre Mülk Hakkı
+- `m58` — m.58
+- `m59` — m.59
+- `m60` — m.60: bu hakkın kullanımını başkalarına bırakabilir.[11]
+- `m61` — m.61
+- `m62` — m.62
+- `m63` — m.63
+- `m64` — m.64
+- `m65` — m.65
+- `m66` — m.66: Kapsam
+- `m67` — m.67: Ortak yerler
+- `m68` — m.68: projeleri
+- `m69` — m.69: Yönetim
+- `m70` — m.70: değiştirilmesi
+- `m71` — m.71: atama
+- `m72` — m.72: katılma
+- `m73` — m.73: Geçici yönetim
+- `m74` — m.74: hükümler
+- `ek1` — Ek m.1: mahkeme:
+- `ek2` — Ek m.2: yerlerinin boşaltılması:
+- `ek3` — Ek m.3: çok yapılarda uygulanacak özel hükümler:
+- `ek4` — Ek m.4: irtifakına geçiş:
+- `ek5` — Ek m.5: numaralarının düzeltilmesi
+- `gecici1` — Geçici m.1
+- `gecici2` — Geçici m.2
+- `m75` — m.75: Yürürlük tarihi:1012
+- `m76` — m.76: Yürütme makamı:1012
+- `gecici1_2` — Geçici m.1_2: kat irtifakı hakları:
+- `gecici2_2` — Geçici m.2_2: açılmış davalar:
+- `gecici1_3` — Geçici m.1_3: 14/11/2007 tarihli ve 5711 sayılı Kanunun geçici maddeleri:
+- `gecici2_3` — Geçici m.2_3
+- `gecici3` — Geçici m.3

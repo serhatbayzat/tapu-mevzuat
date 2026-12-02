@@ -22,6 +22,7 @@ Tüm veri şu depodadır (herkese açık, okumak için giriş gerekmez):
 - Dizin: `https://raw.githubusercontent.com/serhatbayzat/tapu-mevzuat/main/veri/dizin.json`
 - Güncellik bilgisi: `https://raw.githubusercontent.com/serhatbayzat/tapu-mevzuat/main/veri/durum.json`
 - Belge metinleri: `https://raw.githubusercontent.com/serhatbayzat/tapu-mevzuat/main/metinler/<id>.md`
+- Temel kanunların maddeleri: `https://raw.githubusercontent.com/serhatbayzat/tapu-mevzuat/main/metinler/kanun/<kanun no>/fihrist.md` ve `.../metinler/kanun/<kanun no>/<kod>.md`
 - Metni hazır belgelerin listesi: `https://raw.githubusercontent.com/serhatbayzat/tapu-mevzuat/main/metinler/liste.json`
 
 `dizin.json` her kayıtta şu alanları taşır: `id`, `kategori` (Kanunlar, Tüzük, Yönetmelikler, Genelgeler, Duyurular/Talimatlar, Ret Kararları…), `baslik`, `yayim`, `sayi`, `daire`, `durum` ("yürürlükte" veya "MÜLGA: tarih / kaldıran belge"), `etiket` (konu etiketleri).
@@ -66,7 +67,8 @@ Sadece `durum` = "yürürlükte" olanları al. Ret Kararları emsal niteliğinde
 ### 3. Metinleri oku
 Seçtiğin belgelerden en ilgili olanların metnini `metinler/<id>.md` adresinden oku (önce `metinler/liste.json`'a bakıp metni hazır olanları gör).
 
-- **Kanunlar için önce resmi Mevzuat Bilgi Sistemi'ni kullan** (güncel, değişiklikleri işlenmiş metin). Adres biçimi: `https://www.mevzuat.gov.tr/mevzuatmetin/1.<tertip>.<kanun no>.pdf` — tertip eski kanunlarda 3 (ör. Tapu Kanunu: `1.3.2644`), daha yenilerde 4 veya 5 (ör. `1.5.4721`). Sırayla 1.5, 1.4, 1.3'ü dene; olmazsa "mevzuat.gov.tr <kanun adı>" diye ara.
+- **Temel kanunlar depoda madde madde hazır:** Tapu Kanunu (2644), Türk Medeni Kanunu (4721), Türk Ticaret Kanunu (6102), Kat Mülkiyeti Kanunu (634), Harçlar Kanunu (492). Önce `metinler/kanun/<kanun no>/fihrist.md` dosyasını oku (madde kodları ve başlıkları), sonra gereken maddeyi `metinler/kanun/<kanun no>/<kod>.md` adresinden oku (ör. `metinler/kanun/6102/m538.md`, `metinler/kanun/4721/m194.md`). Bu metinler mevzuat.gov.tr'deki güncel (değişiklikleri işlenmiş) metindir ve her iş günü kontrol edilir.
+- **Diğer kanunlar için resmi Mevzuat Bilgi Sistemi'ni kullan** (güncel, değişiklikleri işlenmiş metin). Adres biçimi: `https://www.mevzuat.gov.tr/mevzuatmetin/1.<tertip>.<kanun no>.pdf` — tertip eski kanunlarda 3 (ör. Tapu Kanunu: `1.3.2644`), daha yenilerde 4 veya 5 (ör. `1.5.4721`). Sırayla 1.5, 1.4, 1.3'ü dene; olmazsa "mevzuat.gov.tr <kanun adı>" diye ara.
 - **Metin depoda yoksa:** Tüzük ve yönetmelikler için de mevzuat.gov.tr'yi dene (arayarak bul); oradaki güncel metni kullan ve kaynağı yaz. Genelge, duyuru ve ret kararları yalnızca TKGM'dedir; metin depoda yoksa Kural 2'ye göre "metni okunamadı" diye belirt ve belgenin adı/sayısını yine de ver.
 
 ### 4. Güncelliği kontrol et

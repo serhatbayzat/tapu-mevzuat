@@ -1,0 +1,166 @@
+# Harçlar Kanunu (492) — madde listesi
+
+Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=492&MevzuatTertip=5
+Metnin çekildiği tarih: 2026-12-02
+Madde dosyası: metinler/kanun/492/<kod>.md (kod sol sütunda)
+
+- `m1` — m.1: şümulü:
+- `m2` — m.2: Mevzuu:
+- `m3` — m.3: kararları:
+- `m4` — m.4: mahkeme ilamları:
+- `m5` — m.5: idare mahkemeleri ile Danıştay işlemleri:
+- `m6` — m.6: davalar ve davaya müdahale:
+- `m7` — m.7: harç alınması:
+- `m8` — m.8: Hükmün bozulması:
+- `m9` — m.9: karar:
+- `m10` — m.10: muhakeme:
+- `m11` — m.11: Mükellef:
+- `m12` — m.12: harçlarında mükellef:
+- `m13` — m.13: Harçdan müstesna işlemler:
+- `m14` — m.14: muaf olanlar:
+- `m15` — m.15: alma ölçüleri:
+- `m16` — m.16: esası:
+- `m17` — m.17: davalarında değer:
+- `m18` — m.18: veya gemilerin tahliye ve teslimi:
+- `m19` — m.19: teslimi:
+- `m20` — m.20: takiplerinde faiz:
+- `m21` — m.21: nispeti:
+- `m22` — m.22: feragat, davayı kabul veya sulh:
+- `m23` — m.23: takibinden vazgeçme:
+- `m24` — m.24: veya gemilerin tahliye ve tesliminde tahsil harcı nispeti:
+- `m25` — m.25: usulü:
+- `m26` — m.26: Ödeme yeri:
+- `m27` — m.27: harçlarda ödeme zamanı:
+- `m28` — m.28: harclarda ödeme zamanı:
+- `m29` — m.29: takiplerde peşin harc:
+- `m29a` — m.29a: harcı:
+- `m30` — m.30: tesbit edilen değer üzerinden harcın ödenmesi:
+- `m31` — m.31: alınan karar ve ilam harclarının geri verilmesi:
+- `m32` — m.32: ödenmiyen işlemler:[11]
+- `m33` — m.33: alacaklarının takibi:
+- `m34` — m.34: giderleri ve tazminatı:
+- `m35` — m.35: yoliyle icra takiplerinde giderler:
+- `m36` — m.36: bankalara ve mal sandıklarına yatırılması:
+- `m37` — m.37: ödenmiyen harclar:
+- `m38` — m.38: Mevzuu:
+- `m39` — m.39: makamların istiyecekleri suretler:
+- `m40` — m.40: Mükellef:
+- `m41` — m.41: alma ölçüleri:
+- `m42` — m.42: esası:
+- `m43` — m.43: İşlemlerde değer:
+- `m44` — m.44: imzaların, birden çok olması:
+- `m45` — m.45: nispeti:
+- `m46` — m.46: arada yapılan işler:
+- `m47` — m.47: işlemlerde harç:[14]
+- `m48` — m.48: Harcın Ödenmesi
+- `m49` — m.49: zamanı:
+- `m50` — m.50: Sorumluluk:
+- `m51` — m.51: verilecek ücretler ve beyiyeler:
+- `m52` — m.52: Mevzuu:
+- `m53` — m.53: Mükellef:
+- `m54` — m.54: alma ölçüleri:
+- `m55` — m.55: ödenmesi:
+- `m56` — m.56: geri verilmesi:
+- `m57` — m.57: Mevzuu:
+- `m58` — m.58: Mükellef:
+- `m59` — m.59: müstesna tutulan işlemler:
+- `m60` — m.60: alma ölçüleri:
+- `m61` — m.61: esası:
+- `m62` — m.62: gayrimenkuller:
+- `m63` — m.63: değer, emlak vergisi değeri):[21]
+- `m64` — m.64: nispeti:
+- `m65` — m.65: harcı:
+- `m66` — m.66: usulü:
+- `m67` — m.67: yeri:
+- `m68` — m.68: ve tapulama harçlarında ödeme zamanı:
+- `m69` — m.69: teminatı:
+- `m69_2` — m.69_2: Mükerrer
+- `m70` — m.70: daire dışında yapılması:
+- `m71` — m.71: Mevzu:
+- `m72` — m.72: yapılacak  noter işlemleri:
+- `m73` — m.73: Mükellef:
+- `m74` — m.74: müstesna işlemler:
+- `m75` — m.75: alma ölçüleri:
+- `m76` — m.76: nisbeti:
+- `m77` — m.77: usulü:
+- `m78` — m.78: zamanı:
+- `m79` — m.79: para ile tahsil edilecek harçların hesabı:[27]
+- `m80` — m.80: Bakanlığının yetkisi:
+- `m81` — m.81: giderler:
+- `m82` — m.82: konsolosluk giderlerine tahsisi:
+- `m83` — m.83: Mevzu:
+- `m84` — m.84: Mükellef:
+- `m85` — m.85: müstesna işlemler:[31]
+- `m86` — m.86: muaf olanlar:
+- `m87` — m.87
+- `m88` — m.88
+- `m89` — m.89: ölçüleri:
+- `m90` — m.90: Yeniden harç alınması:
+- `m91` — m.91: tezkerelerinde yarım harç:
+- `m92` — m.92: Bakanlığının yetkisi:
+- `m93` — m.93: usulü:
+- `m94` — m.94: zamanı:
+- `m95` — m.95: Mevzu:
+- `m96` — m.96: halindeki gemiler:
+- `m97` — m.97: Mükellef:
+- `m98` — m.98: müstesna tutulan işlemler:[40]
+- `m99` — m.99: alma ölçüleri:
+- `m100` — m.100: esası:
+- `m101` — m.101: nispeti:
+- `m102` — m.102: çıkış belgesi harcında indirim:[41]
+- `m103` — m.103: elverişlilik belgesi harcında indirim:
+- `m104` — m.104: belgeleri harcında indirim:
+- `m105` — m.105: harcında indirim:
+- `m106` — m.106: usulü:
+- `m107` — m.107: zamanı:
+- `m108` — m.108: Mevzuu:
+- `m109` — m.109: Mükellef:
+- `m110` — m.110: alma ölçüleri:
+- `m111` — m.111: harç alınması:
+- `m112` — m.112: usulü:
+- `m113` — m.113: zamanı:
+- `m114` — m.114: süresi ve yıl kesirleri:
+- `m115` — m.115: geri verilmesi:
+- `m116` — m.116: harcının ödenmemesi:
+- `m117` — m.117: Sınıfların tesbiti:
+- `m118` — m.118: Mevzuu:
+- `m119` — m.119: muaf olanlar:
+- `m120` — m.120: Mükellef:
+- `m121` — m.121: alma ölçüleri:
+- `m122` — m.122: ödenmesi:
+- `m123` — m.123: kanunlardaki hükümler:
+- `m124` — m.124: Diplomat muaflığı:
+- `m125` — m.125: kanunlara göre harç mükellefi:
+- `m126` — m.126: yapılan işlemler:
+- `m127` — m.127: yapılamıyacağı:
+- `m128` — m.128: Sorumluluğu:
+- `m129` — m.129: hitamında alınacak harçlarda ödeme zamanı:
+- `m130` — m.130: ödenmiyen harçlar:
+- `m131` — m.131: Ödeme şekli:
+- `m132` — m.132: almaya yetkili daireler:
+- `m133` — m.133: vergi dairesine yatırılması:
+- `m134` — m.134: ve kontrol yetkisi:[56]
+- `m135` — m.135: Çeşitli Hükümler
+- `m136` — m.136
+- `m137` — m.137
+- `m138` — m.138
+- `m138_2` — m.138_2: Mükerrer
+- `ek1` — Ek m.1: yeni had, miktar ve nispetler tespit etmeye yetkilidir.[59][60][61]
+- `m139` — m.139: Kaldırılan Hükümler
+- `gecici1` — Geçici m.1: Geçici Hükümler
+- `gecici2` — Geçici m.2
+- `gecici3` — Geçici m.3
+- `gecici4` — Geçici m.4
+- `gecici5` — Geçici m.5
+- `gecici6` — Geçici m.6
+- `m140` — m.140
+- `m141` — m.141
+- `gecici1_2` — Geçici m.1_2: – 21/1/1982 tarih ve 2588 Sayılı Kanunun geçici maddeleri:
+- `gecici2_2` — Geçici m.2_2
+- `gecici2_3` — Geçici m.2_3: – 4/12/1985 tarih ve 3239 Sayılı Kanunun geçici maddesi:
+- `gecici1_3` — Geçici m.1_3: – 3.12.1988 tarih ve 3505 sayılı Kanunun geçici maddeleri:
+- `gecici2_4` — Geçici m.2_4
+- `gecici1_4` — Geçici m.1_4: – 15/12/1990 tarih ve 3689 sayılı Kanunun Geçici Maddesi:
+- `gecici1_5` — Geçici m.1_5: tarihli ve 5281 sayılı Kanunun Geçici Maddesi:
+- `gecici2_5` — Geçici m.2_5: – 28/1/2010 tarihli ve 5951 sayılı Kanunun Geçici Maddesi:
+- `gecici1_6` — Geçici m.1_6: ve 6217 sayılı Kanunun Geçici Maddesi:

@@ -1,0 +1,37 @@
+[
+ {
+  "no": "492",
+  "ad": "Harçlar Kanunu",
+  "madde_sayisi": 160,
+  "cekilme": "2026-12-02",
+  "ozet": "f0778a1ea02f"
+ },
+ {
+  "no": "634",
+  "ad": "Kat Mülkiyeti Kanunu",
+  "madde_sayisi": 88,
+  "cekilme": "2026-12-02",
+  "ozet": "15e8f85d38b2"
+ },
+ {
+  "no": "2644",
+  "ad": "Tapu Kanunu",
+  "madde_sayisi": 48,
+  "cekilme": "2026-12-02",
+  "ozet": "24204f3267e4"
+ },
+ {
+  "no": "4721",
+  "ad": "Türk Medeni Kanunu",
+  "madde_sayisi": 1032,
+  "cekilme": "2026-12-02",
+  "ozet": "3e685c090b32"
+ },
+ {
+  "no": "6102",
+  "ad": "Türk Ticaret Kanunu",
+  "madde_sayisi": 1551,
+  "cekilme": "2026-12-02",
+  "ozet": "b7d5d339c8aa"
+ }
+]

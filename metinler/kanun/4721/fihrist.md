@@ -1,0 +1,1038 @@
+# Türk Medeni Kanunu (4721) — madde listesi
+
+Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=4721&MevzuatTertip=5
+Metnin çekildiği tarih: 2026-12-02
+Madde dosyası: metinler/kanun/4721/<kod>.md (kod sol sütunda)
+
+- `m1` — m.1: Hukukun uygulanması ve kaynakları
+- `m2` — m.2: Dürüst davranma
+- `m3` — m.3: İyiniyet
+- `m4` — m.4: Hâkimin takdir yetkisi
+- `m5` — m.5: Genel nitelikli hükümler
+- `m6` — m.6: İspat yükü
+- `m7` — m.7: Resmî belgelerle ispat
+- `m8` — m.8: Hak ehliyeti
+- `m9` — m.9: Kapsamı
+- `m10` — m.10: Genel olarak
+- `m11` — m.11: Erginlik
+- `m12` — m.12: Ergin kılınma
+- `m13` — m.13: Ayırt etme gücü
+- `m14` — m.14: Genel olarak
+- `m15` — m.15: Ayırt etme gücünün bulunmaması
+- `m16` — m.16: Ayırt etme gücüne sahip küçükler ve kısıtlılar
+- `m17` — m.17: Kan hısımlığı
+- `m18` — m.18: Kayın hısımlığı
+- `m19` — m.19: Tanım
+- `m20` — m.20: Yerleşim yerinin değiştirilmesi ve oturma yeri
+- `m21` — m.21: Yasal yerleşim yeri
+- `m22` — m.22: Kurumlarda bulunma
+- `m23` — m.23: Vazgeçme ve aşırı sınırlamaya karşı
+- `m24` — m.24: İlke
+- `m25` — m.25: Davalar
+- `m26` — m.26: Adın korunması
+- `m27` — m.27: Adın değiştirilmesi
+- `m28` — m.28: Doğum ve ölüm
+- `m29` — m.29: İspat yükü
+- `m30` — m.30: Genel olarak
+- `m31` — m.31: Ölüm karinesi
+- `m32` — m.32: Genel olarak
+- `m33` — m.33: Yargılama usulü
+- `m34` — m.34: İstemin düşmesi
+- `m35` — m.35: Hükmü
+- `m36` — m.36: Sicil
+- `m37` — m.37: Görevliler
+- `m38` — m.38: Sorumluluk
+- `m39` — m.39: Genel olarak
+- `m40` — m.40: Cinsiyet değişikliğinde
+- `m41` — m.41: Bildirme
+- `m42` — m.42: Doğum kütüğünde değişiklikler
+- `m43` — m.43: Ölümün bildirilmesi
+- `m44` — m.44: Cesedi bulunamayan kişi
+- `m45` — m.45: Gaiplik kararı
+- `m46` — m.46: Değişikliklerin kütüğe geçirilmesi
+- `m47` — m.47: Tüzel kişilik
+- `m48` — m.48: Hak ehliyeti
+- `m49` — m.49: Koşulu
+- `m50` — m.50: Kullanılması
+- `m51` — m.51: Yerleşim yeri
+- `m52` — m.52: Sınırlı devam etme
+- `m53` — m.53: Malvarlığının tasfiyesi
+- `m54` — m.54: Malvarlığının özgülenmesi
+- `m55` — m.55: Saklı hükümler
+- `m56` — m.56: Tanımı
+- `m57` — m.57: Dernek kurma hakkı
+- `m58` — m.58: Tüzük
+- `m59` — m.59: Kazanma anı
+- `m60` — m.60: İnceleme
+- `m61` — m.61: Dernek tüzüğünün ilânı
+- `m62` — m.62: İlk genel kurul toplantısı
+- `m63` — m.63: Kural
+- `m64` — m.64: Koşulları
+- `m65` — m.65: Kendiliğinden
+- `m66` — m.66: Çıkma ile
+- `m67` — m.67: Çıkarılma ile
+- `m68` — m.68: Eşitlik ilkesi
+- `m69` — m.69: Oy hakkı
+- `m70` — m.70: Ödenti verme borcu
+- `m71` — m.71: Diğer yükümlülükler
+- `m72` — m.72: Genel olarak
+- `m73` — m.73: Niteliği ve oluşumu
+- `m74` — m.74: Olağan toplantı
+- `m75` — m.75: Olağanüstü toplantı
+- `m76` — m.76: Toplantısız veya çağrısız alınan kararlar
+- `m77` — m.77: Toplantıya çağrı
+- `m78` — m.78: Toplantı yeri ve toplantı yeter sayısı
+- `m79` — m.79: Toplantı usulü
+- `m80` — m.80: Genel kurulun görev ve yetkileri
+- `m81` — m.81: Karar yeter sayısı
+- `m82` — m.82: Oy hakkından yoksunluk
+- `m83` — m.83: Kararın iptali
+- `m84` — m.84: Oluşumu
+- `m85` — m.85: Görevleri
+- `m86` — m.86: Denetim kurulu
+- `m87` — m.87: Kendiliğinden
+- `m88` — m.88: Genel kurul kararı ile
+- `m89` — m.89: Mahkeme kararı ile
+- `m90` — m.90: Genel olarak
+- `m91` — m.91: Faaliyet serbestliği
+- `m92` — m.92: Yabancı dernekler
+- `m93` — m.93: Yabancıların dernek kurma hakkı
+- `m94` — m.94: Kuruluşu
+- `m95` — m.95: Şubenin organları ve uygulanacak hükümler
+- `m96` — m.96: Federasyon
+- `m97` — m.97: Konfederasyon
+- `m98` — m.98: Ortak hükümler
+- `m99` — m.99: Dernek gelirleri
+- `m100` — m.100: Saklı hükümler
+- `m101` — m.101: Tanımı
+- `m102` — m.102: Kuruluş şekli
+- `m103` — m.103: Temyiz ve iptal
+- `m104` — m.104: Tescil ve ilân
+- `m105` — m.105: Mal ve hakların kazanılması ve sorumluluk
+- `m106` — m.106: İçeriği
+- `m107` — m.107: Noksanlıklar
+- `m108` — m.108: Mirasçıların ve alacaklıların dava hakkı
+- `m109` — m.109: Genel olarak
+- `m110` — m.110: Çalıştırılanlara ve işçilere yardım vakfı
+- `m111` — m.111: Denetim
+- `m112` — m.112: Yönetimin değiştirilmesi
+- `m113` — m.113: malların değiştirilmesi
+- `m114` — m.114: Yıllık rapor
+- `m115` — m.115: Faaliyetten geçici alıkoyma
+- `m116` — m.116: Vakfın sona ermesi
+- `m117` — m.117: Diğer hükümler
+- `m118` — m.118: Nişanlanma
+- `m119` — m.119: Dava hakkının bulunmaması
+- `m120` — m.120: Maddî tazminat
+- `m121` — m.121: Manevî tazminat
+- `m122` — m.122: Hediyelerin geri verilmesi
+- `m123` — m.123: Zamanaşımı
+- `m124` — m.124: Yaş
+- `m125` — m.125: Ayırt etme gücü
+- `m126` — m.126: Küçükler hakkında
+- `m127` — m.127: Kısıtlılar hakkında
+- `m128` — m.128: Mahkemeye başvurma
+- `m129` — m.129: Hısımlık
+- `m130` — m.130: Genel olarak
+- `m131` — m.131: Gaiplik durumunda
+- `m132` — m.132: Kadın için bekleme süresi
+- `m133` — m.133: Akıl hastalığı
+- `m134` — m.134: Başvuru makamı
+- `m135` — m.135: Şekli
+- `m136` — m.136: Belgeler
+- `m137` — m.137: Başvurunun incelenmesi ve reddi
+- `m138` — m.138: Redde itiraz ve yargılama usulü
+- `m139` — m.139: Evlenme izni
+- `m140` — m.140: Evlenmenin yapılamaması
+- `m141` — m.141: Tören yeri
+- `m142` — m.142: Törenin şekli
+- `m143` — m.143: Aile cüzdanı ve dinî tören
+- `m144` — m.144: Yönetmelik
+- `m145` — m.145: Sebepleri
+- `m146` — m.146: Dava açma görevi ve hakkı
+- `m147` — m.147: Dava hakkının sınırlanması veya kalkması
+- `m148` — m.148: Ayırt etme gücünden geçici yoksunluk
+- `m149` — m.149: Yanılma
+- `m150` — m.150: Aldatma
+- `m151` — m.151: Korkutma
+- `m152` — m.152: Hak düşürücü süre
+- `m153` — m.153: Yasal temsilcinin dava hakkı
+- `m154` — m.154: Bekleme süresine uymama
+- `m155` — m.155: Şekil kurallarına uymama
+- `m156` — m.156: Genel olarak
+- `m157` — m.157: Çocuklar yönünden
+- `m158` — m.158: Eşler yönünden
+- `m159` — m.159: Mirasçıların dava hakkı
+- `m160` — m.160: Yetki ve yargılama usulü
+- `m161` — m.161: Zina
+- `m162` — m.162: Hayata kast, pek kötü veya onur kırıcı davranış
+- `m163` — m.163: Suç işleme ve haysiyetsiz hayat sürme
+- `m164` — m.164: Terk[15]
+- `m165` — m.165: Akıl hastalığı
+- `m166` — m.166: Evlilik birliğinin sarsılması
+- `m167` — m.167: Konusu
+- `m168` — m.168: Yetki
+- `m169` — m.169: Geçici önlemler
+- `m170` — m.170: Boşanma veya ayrılık
+- `m171` — m.171: Ayrılık süresi
+- `m172` — m.172: Ayrılık süresinin bitimi
+- `m173` — m.173: Boşanan kadının kişisel durumu
+- `m174` — m.174: Maddî ve manevî tazminat
+- `m175` — m.175: Yoksulluk nafakası
+- `m176` — m.176: Tazminat ve nafakanın ödenme biçimi
+- `m177` — m.177: Yetki
+- `m178` — m.178: Zamanaşımı
+- `m179` — m.179: Boşanma hâlinde
+- `m180` — m.180: Ayrılık hâlinde
+- `m181` — m.181: Miras hakları
+- `m182` — m.182: Hâkimin takdir yetkisi
+- `m183` — m.183: Durumun değişmesi
+- `m184` — m.184: Boşanmada yargılama usulü
+- `m185` — m.185: Genel olarak
+- `m186` — m.186: Konutun seçimi, birliğin yönetimi ve giderlere katılma
+- `m187` — m.187: Kadının soyadı
+- `m188` — m.188: Eşlerin temsil yetkisi
+- `m189` — m.189: Sorumluluk
+- `m190` — m.190: Temsil yetkisinin kaldırılması veya sınırlanması
+- `m191` — m.191: Temsil yetkisinin geri verilmesi
+- `m192` — m.192: Eşlerin meslek ve işi
+- `m193` — m.193: Genel olarak
+- `m194` — m.194: Aile konutu
+- `m195` — m.195: Genel olarak
+- `m196` — m.196: Eşler birlikte yaşarken
+- `m197` — m.197: Birlikte yaşamaya ara verilmesi
+- `m198` — m.198: Borçlulara ait önlemler
+- `m199` — m.199: Tasarruf yetkisinin sınırlanması
+- `m200` — m.200: Durumun değişmesi
+- `m201` — m.201: Yetki
+- `m202` — m.202: Yasal mal rejimi
+- `m203` — m.203: Sözleşmenin içeriği
+- `m204` — m.204: Sözleşme ehliyeti
+- `m205` — m.205: Sözleşmenin şekli
+- `m206` — m.206: Karar
+- `m207` — m.207: Yetki
+- `m208` — m.208: Mal ayrılığına geçişten dönme
+- `m209` — m.209: İflâsta
+- `m210` — m.210: Hacizde
+- `m211` — m.211: Eski rejime dönme
+- `m212` — m.212: Önceki rejimin tasfiyesi
+- `m213` — m.213: Alacaklıların korunması
+- `m214` — m.214: Mal rejiminin tasfiyesi davalarında yetki
+- `m215` — m.215: Bir eşin mallarının diğeri tarafından yönetimi
+- `m216` — m.216: Envanter
+- `m217` — m.217: Eşler arasındaki borçlar
+- `m218` — m.218: Kapsamı
+- `m219` — m.219: Edinilmiş mallar
+- `m220` — m.220: Kanuna göre
+- `m221` — m.221: Sözleşmeye göre
+- `m222` — m.222: İspat
+- `m223` — m.223: Yönetim, yararlanma ve tasarruf
+- `m224` — m.224: Üçüncü kişilere karşı sorumluluk
+- `m225` — m.225: Sona erme anı
+- `m226` — m.226: Genel olarak
+- `m227` — m.227: Değer artış payı
+- `m228` — m.228: Kişisel malların ve edinilmiş malların ayrılması
+- `m229` — m.229: Eklenecek değerler
+- `m230` — m.230: Kişisel mallar ile edinilmiş mallar arasında denkleştirme
+- `m231` — m.231: Artık değer
+- `m232` — m.232: Sürüm değeri
+- `m233` — m.233: Genel olarak
+- `m234` — m.234: Özel hâller
+- `m235` — m.235: Değerlendirme anı
+- `m236` — m.236: Kanuna göre
+- `m237` — m.237: Genel olarak
+- `m238` — m.238: İptal, boşanma veya mahkeme kararıyla mal ayrılığında
+- `m239` — m.239: Ödeme ve ertelenmesi
+- `m240` — m.240: Aile konutu ve ev eşyası
+- `m241` — m.241: Üçüncü kişilere karşı dava
+- `m242` — m.242: Yönetim, yararlanma ve tasarruf
+- `m243` — m.243: Diğer hükümler
+- `m244` — m.244: Genel olarak
+- `m245` — m.245: İspat
+- `m246` — m.246: Borçlardan sorumluluk
+- `m247` — m.247: Sona erme anı
+- `m248` — m.248: Genel olarak
+- `m249` — m.249: Katkıdan doğan hak
+- `m250` — m.250: Kural
+- `m251` — m.251: Paylaşmaya aykırı davranışlar
+- `m252` — m.252: Paylaştırma isteminin reddi
+- `m253` — m.253: Paylaştırma yöntemi
+- `m254` — m.254: İptal veya boşanma hâlinde
+- `m255` — m.255: Ölüm hâlinde
+- `m256` — m.256: Kapsamı
+- `m257` — m.257: Genel mal ortaklığı
+- `m258` — m.258: Edinilmiş mallarda ortaklık
+- `m259` — m.259: Diğer mal ortaklıkları
+- `m260` — m.260: Kişisel mallar
+- `m261` — m.261: İspat
+- `m262` — m.262: Olağan yönetim
+- `m263` — m.263: Olağanüstü yönetim
+- `m264` — m.264: Ortaklık malları ile meslek veya sanat icrası
+- `m265` — m.265: Mirasın kabulü veya reddi
+- `m266` — m.266: Sorumluluk ve yönetim giderleri
+- `m267` — m.267: Kişisel mallar
+- `m268` — m.268: Ortaklık borçları
+- `m269` — m.269: Kişisel borçlar
+- `m270` — m.270: Eşler arasındaki borçlar
+- `m271` — m.271: Sona erme anı
+- `m272` — m.272: Kişisel mala ekleme
+- `m273` — m.273: Kişisel mal ile ortaklık malı arasındaki denkleştirme
+- `m274` — m.274: Değer artış payı
+- `m275` — m.275: Değer belirlenmesi
+- `m276` — m.276: Ölüm veya diğer bir mal rejiminin kabulü hâlinde
+- `m277` — m.277: Diğer hâllerde
+- `m278` — m.278: Kişisel mallar
+- `m279` — m.279: Aile konutu ve ev eşyası
+- `m280` — m.280: Diğer malvarlığı değerleri
+- `m281` — m.281: Diğer paylaşma kuralları
+- `m282` — m.282: Genel olarak soybağının kurulması
+- `m283` — m.283: Yetki
+- `m284` — m.284: Yargılama usulü
+- `m285` — m.285: Babalık karinesi
+- `m286` — m.286: Dava hakkı
+- `m287` — m.287: Evlilik içinde ana rahmine düşme
+- `m288` — m.288: Evlenmeden önce veya ayrı yaşama sırasında ana rahmine düşme
+- `m289` — m.289: Hak düşürücü süreler
+- `m290` — m.290: Karinelerin çakışması
+- `m291` — m.291: Diğer ilgililerin dava hakkı
+- `m292` — m.292: Koşulu
+- `m293` — m.293: Bildirim
+- `m294` — m.294: İtiraz ve iptal
+- `m295` — m.295: Koşulları ve şekli
+- `m296` — m.296: Bildirim
+- `m297` — m.297: Tanıyanın dava hakkı
+- `m298` — m.298: Genel olarak
+- `m299` — m.299: İspat yükü
+- `m300` — m.300: Hak düşürücü süreler
+- `m301` — m.301: Dava hakkı
+- `m302` — m.302: Karine
+- `m303` — m.303: Hak düşürücü süreler
+- `m304` — m.304: Ananın malî hakları
+- `m305` — m.305: Genel koşulları
+- `m306` — m.306: Birlikte evlât edinme
+- `m307` — m.307: Tek başına evlât edinme
+- `m308` — m.308: Küçüğün rızası ve yaşı
+- `m309` — m.309: Şekil
+- `m310` — m.310: Zamanı
+- `m311` — m.311: Koşulları
+- `m312` — m.312: Karar
+- `m313` — m.313: Erginlerin ve kısıtlıların evlât edinilmesi
+- `m314` — m.314: Hükümleri
+- `m315` — m.315: Genel olarak
+- `m316` — m.316: Araştırma
+- `m317` — m.317: Rızanın bulunmaması
+- `m318` — m.318: Diğer noksanlıklar
+- `m319` — m.319: Hak düşürücü süre
+- `m320` — m.320: Evlâtlık işlemlerinde aracılık[24]
+- `m321` — m.321: Soyadı
+- `m322` — m.322: Karşılıklı yükümlülükler
+- `m323` — m.323: Kural
+- `m324` — m.324: Sınırları
+- `m325` — m.325: Üçüncü kişiler ile
+- `m326` — m.326: Yetki
+- `m327` — m.327: Kapsamı
+- `m328` — m.328: Süresi
+- `m329` — m.329: Dava hakkı
+- `m330` — m.330: Nafaka miktarının takdiri
+- `m331` — m.331: Durumun değişmesi
+- `m332` — m.332: Genel olarak
+- `m333` — m.333: Babalığın tespitinden önce
+- `m334` — m.334: Güvence verilmesi
+- `m335` — m.335: Koşullar
+- `m336` — m.336: Ana ve baba evli ise
+- `m337` — m.337: Ana ve baba evli değilse
+- `m338` — m.338: Üvey çocuklar
+- `m339` — m.339: Genel olarak
+- `m340` — m.340: Eğitim
+- `m341` — m.341: Dinî eğitim
+- `m342` — m.342: Çocuğun temsil edilmesi
+- `m343` — m.343: Çocuğun fiil ehliyeti
+- `m344` — m.344: Çocuğun aileyi temsil etmesi
+- `m345` — m.345: Çocuk ile ana ve baba arasındaki hukukî işlemler
+- `m346` — m.346: Koruma önlemleri
+- `m347` — m.347: Çocukların yerleştirilmesi
+- `m348` — m.348: Genel olarak
+- `m349` — m.349: Ana veya babanın yeniden evlenmesi hâlinde
+- `m350` — m.350: Velâyetin kaldırılması hâlinde ana ve babanın yükümlülükleri
+- `m351` — m.351: Durumun değişmesi
+- `m352` — m.352: Genel olarak
+- `m353` — m.353: Evlilik sona erince
+- `m354` — m.354: Kullanma hakkı
+- `m355` — m.355: Gelirlerin sarfı
+- `m356` — m.356: Çocuk mallarının kısmen sarfı
+- `m357` — m.357: Kazandırmalar
+- `m358` — m.358: Saklı pay
+- `m359` — m.359: Meslek veya sanat için verilen mal ve kişisel kazanç
+- `m360` — m.360: Önlemler
+- `m361` — m.361: Yönetimin ana ve babadan alınması
+- `m362` — m.362: Malların devri
+- `m363` — m.363: Ana ve babanın sorumluluğu
+- `m364` — m.364: Nafaka yükümlüleri
+- `m365` — m.365: Dava hakkı
+- `m366` — m.366: Korunmaya muhtaç kişiler
+- `m367` — m.367: Koşulları
+- `m368` — m.368: Ev düzeni ve gözetim
+- `m369` — m.369: Sorumluluk
+- `m370` — m.370: Koşulları
+- `m371` — m.371: İstenmesi
+- `m372` — m.372: Aile vakfı
+- `m373` — m.373: Koşulları
+- `m374` — m.374: Şekil
+- `m375` — m.375: Süre
+- `m376` — m.376: Elbirliği ile işletme
+- `m377` — m.377: Genel olarak
+- `m378` — m.378: Yöneticinin yetkisi
+- `m379` — m.379: Ortak mallar ve kişisel mallar
+- `m380` — m.380: Sebepleri
+- `m381` — m.381: Fesih bildirimi, ödemeden aciz, evlenme
+- `m382` — m.382: Ölüm
+- `m383` — m.383: Paylaşma kuralları
+- `m384` — m.384: Konusu
+- `m385` — m.385: Özel sona erdirme sebepleri
+- `m386` — m.386: Genel olarak
+- `m387` — m.387: Koşulları
+- `m388` — m.388: İlân
+- `m389` — m.389: Üçüncü kişilerin haklarının korunması
+- `m390` — m.390: Tapu kütüğüne şerh verilmesi
+- `m391` — m.391: Tasarruf hakkının sınırlanması
+- `m392` — m.392: Kan hısımlarının aile yurduna alınması
+- `m393` — m.393: Malikin ödemede acze düşmesi
+- `m394` — m.394: Malikin ölümü hâlinde
+- `m395` — m.395: Malikin sağlığında
+- `m396` — m.396: Genel olarak
+- `m397` — m.397: Kamu vesayeti
+- `m398` — m.398: Koşulları
+- `m399` — m.399: Kurulması
+- `m400` — m.400: Aile meclisi
+- `m401` — m.401: Güvence
+- `m402` — m.402: Sona ermesi
+- `m403` — m.403: Vasi ve kayyım
+- `m404` — m.404: Küçüklük
+- `m405` — m.405: Akıl hastalığı veya akıl zayıflığı
+- `m406` — m.406: yönetim
+- `m407` — m.407: Özgürlüğü bağlayıcı ceza
+- `m408` — m.408: İstek üzerine
+- `m409` — m.409: İlgilinin dinlenilmesi ve bilirkişi raporu
+- `m410` — m.410: İlân
+- `m411` — m.411: Vesayet işlerinde yetki
+- `m412` — m.412: Yerleşim yerinin değişmesi
+- `m413` — m.413: Genel olarak
+- `m414` — m.414: Eşin ve hısımların önceliği
+- `m415` — m.415: İlgililerin isteği
+- `m416` — m.416: Vasiliği kabul yükümlülüğü
+- `m417` — m.417: Vasilikten kaçınma sebepleri
+- `m418` — m.418: Vasiliğe engel olan sebepler
+- `m419` — m.419: Vasinin atanması
+- `m420` — m.420: Geçici önlemler
+- `m421` — m.421: Tebliğ ve ilân
+- `m422` — m.422: Usul
+- `m423` — m.423: Geçici görev
+- `m424` — m.424: Karar
+- `m425` — m.425: Görevin verilmesi
+- `m426` — m.426: Temsil
+- `m427` — m.427: Kanun gereği
+- `m428` — m.428: İstek üzerine
+- `m429` — m.429: Yasal danışmanlık
+- `m430` — m.430: Yetki
+- `m431` — m.431: Usul
+- `m432` — m.432: Koşulları
+- `m433` — m.433: Yetki
+- `m434` — m.434: Bildirim yükümlülüğü
+- `m435` — m.435: İtiraz
+- `m436` — m.436: Genel olarak
+- `m437` — m.437: Yargılama usulü
+- `m438` — m.438: Defter tutma
+- `m439` — m.439: Değerli şeylerin saklanması
+- `m440` — m.440: Taşınırların satılması
+- `m441` — m.441: zorunluluğu
+- `m442` — m.442: Yatırımların dönüştürülmesi
+- `m443` — m.443: Ticarî ve sınaî işletmeler
+- `m444` — m.444: Taşınmazların satılması
+- `m445` — m.445: Genel olarak
+- `m446` — m.446: Koruma amacıyla özgürlüğün kısıtlanması
+- `m447` — m.447: Kısıtlılarda
+- `m448` — m.448: Genel olarak
+- `m449` — m.449: Yasak işlemler
+- `m450` — m.450: Vesayet altındaki kişinin görüşünün alınması
+- `m451` — m.451: Vasinin rızası
+- `m452` — m.452: Onamamanın sonucu
+- `m453` — m.453: Meslek veya sanat
+- `m454` — m.454: Yönetim ve hesap tutma yükümlülüğü
+- `m455` — m.455: Serbest mallar
+- `m456` — m.456: Görevin süresi
+- `m457` — m.457: Vasinin ücreti
+- `m458` — m.458: Kayyımın konumu
+- `m459` — m.459: Belli bir iş
+- `m460` — m.460: Malvarlığının yönetimi
+- `m461` — m.461: Şikâyet ve itiraz
+- `m462` — m.462: Vesayet makamından
+- `m463` — m.463: Denetim makamından
+- `m464` — m.464: Rapor ve hesapların incelenmesi
+- `m465` — m.465: İznin bulunmaması
+- `m466` — m.466: Özen yükümü
+- `m467` — m.467: Vasinin sorumluluğu
+- `m468` — m.468: Devletin sorumluluğu
+- `m469` — m.469: Görev ve yetki
+- `m470` — m.470: Küçüklerde
+- `m471` — m.471: Hükümlülerde
+- `m472` — m.472: Kaldırılması
+- `m473` — m.473: İlân
+- `m474` — m.474: Akıl hastalığı veya akıl zayıflığında
+- `m475` — m.475: yönetimde
+- `m476` — m.476: İstek üzerine kısıtlamada
+- `m477` — m.477: Genel olarak
+- `m478` — m.478: II. İlân
+- `m479` — m.479: Fiil ehliyetinin yitirilmesi ve ölüm
+- `m480` — m.480: Sürenin dolması
+- `m481` — m.481: Engelin veya kaçınma sebebinin ortaya çıkması
+- `m482` — m.482: Göreve devam zorunluluğu
+- `m483` — m.483: Sebepleri
+- `m484` — m.484: İstek üzerine veya re'sen
+- `m485` — m.485: Araştırma ve uyarı
+- `m486` — m.486: Geçici önlemler
+- `m487` — m.487: Diğer önlemler
+- `m488` — m.488: İtiraz
+- `m489` — m.489: Kesin hesap ve malvarlığının teslimi
+- `m490` — m.490: Rapor ve hesabın incelenmesi
+- `m491` — m.491: Vasinin görevine son verilmesi
+- `m492` — m.492: Olağan zamanaşımı
+- `m493` — m.493: Olağanüstü zamanaşımı
+- `m494` — m.494: Vesayet altındaki kişinin alacağı
+- `m495` — m.495: Altsoy
+- `m496` — m.496: Ana ve baba
+- `m497` — m.497: Büyük ana ve büyük baba
+- `m498` — m.498: Evlilik dışı hısımlar
+- `m499` — m.499: Sağ kalan eş
+- `m500` — m.500: Evlâtlık
+- `m501` — m.501: Devlet
+- `m502` — m.502: Vasiyette
+- `m503` — m.503: Miras sözleşmesinde
+- `m504` — m.504: İrade sakatlığı
+- `m505` — m.505: Kapsamı
+- `m506` — m.506: Saklı pay
+- `m507` — m.507: Borçların indirilmesi
+- `m508` — m.508: Sağlararası karşılıksız kazandırmalar
+- `m509` — m.509: Sigorta alacakları
+- `m510` — m.510: Sebepleri
+- `m511` — m.511: Hükümleri
+- `m512` — m.512: İspat yükü
+- `m513` — m.513: Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+- `m514` — m.514: Genel olarak
+- `m515` — m.515: Koşullar ve yüklemeler
+- `m516` — m.516: Mirasçı atama
+- `m517` — m.517: Konusu
+- `m518` — m.518: Teslim borcu
+- `m519` — m.519: Tereke ile ilgisi
+- `m520` — m.520: Yedek mirasçı atama
+- `m521` — m.521: Belirlenmesi
+- `m522` — m.522: Artmirasçıya geçiş
+- `m523` — m.523: Güvence
+- `m524` — m.524: Önmirasçı hakkında
+- `m525` — m.525: Artmirasçı hakkında
+- `m526` — m.526: Vakıf
+- `m527` — m.527: Olumlu miras sözleşmesi
+- `m528` — m.528: Kapsamı
+- `m529` — m.529: Hükümden düşmesi
+- `m530` — m.530: Tereke alacaklılarının hakları
+- `m531` — m.531: Genel olarak
+- `m532` — m.532: Düzenlenmesi
+- `m533` — m.533: Memurun işlevi
+- `m534` — m.534: Tanıkların katılması
+- `m535` — m.535: Mirasbırakan tarafından okunmaksızın ve imzalanmaksızın düzenleme
+- `m536` — m.536: Düzenlemeye katılma yasağı
+- `m537` — m.537: Vasiyetnamenin saklanması
+- `m538` — m.538: El yazılı vasiyetname
+- `m539` — m.539: Son arzuları anlatma
+- `m540` — m.540: Belgeleme
+- `m541` — m.541: Hükümden düşme
+- `m542` — m.542: Yeni vasiyetname ile
+- `m543` — m.543: Yok etme ile
+- `m544` — m.544: Sonraki tasarruflar
+- `m545` — m.545: Şekli
+- `m546` — m.546: Sözleşme veya vasiyetname ile
+- `m547` — m.547: Sözleşmeden dönme yolu ile
+- `m548` — m.548: Mirasbırakandan önce ölme
+- `m549` — m.549: Tasarruf edilebilir kısmın daralması
+- `m550` — m.550: Atanma ve ehliyet
+- `m551` — m.551: Birden çok vasiyeti yerine getirme görevlisi
+- `m552` — m.552: Genel olarak
+- `m553` — m.553: Tereke malları üzerinde tasarruf
+- `m554` — m.554: Görevin sona ermesi
+- `m555` — m.555: Denetlenmesi
+- `m556` — m.556: Sorumluluğu
+- `m557` — m.557: Sebepleri
+- `m558` — m.558: Dava hakkı
+- `m559` — m.559: Hak düşürücü süreler
+- `m560` — m.560: Genel olarak
+- `m561` — m.561: Saklı paylı mirasçılar lehine kazandırmalar
+- `m562` — m.562: Mirasçının alacaklılarının hakları
+- `m563` — m.563: Genel olarak
+- `m564` — m.564: Bölünmez mal vasiyetinde
+- `m565` — m.565: Tenkise tâbi kazandırmalar
+- `m566` — m.566: Geri verme borcu
+- `m567` — m.567: Hayat sigortalarında
+- `m568` — m.568: İntifa hakkı veya irat bakımından
+- `m569` — m.569: Artmirasçı bakımından
+- `m570` — m.570: Tenkiste sıra
+- `m571` — m.571: Hak düşürücü süreler
+- `m572` — m.572: Mirasbırakanın sağlığında mallarını vermesi durumunda
+- `m573` — m.573: Tenkis
+- `m574` — m.574: Geri verme
+- `m575` — m.575: Açılma ve değerlendirme anı
+- `m576` — m.576: Açılma yeri ve yetkili mahkeme
+- `m577` — m.577: Hak ehliyeti
+- `m578` — m.578: Sebepleri
+- `m579` — m.579: Altsoya etkisi
+- `m580` — m.580: Mirasçı olarak
+- `m581` — m.581: Vasiyet alacaklısı olarak
+- `m582` — m.582: Cenin
+- `m583` — m.583: İleride doğacak çocuk
+- `m584` — m.584: Güvence karşılığı teslim
+- `m585` — m.585: Geri verme
+- `m586` — m.586: Gaibe düşen miras
+- `m587` — m.587: Gaibin hem mirasbırakan, hem mirasçı olması
+- `m588` — m.588: Hazinenin istemi
+- `m589` — m.589: Genel olarak
+- `m590` — m.590: Defter tutma
+- `m591` — m.591: Mühürleme
+- `m592` — m.592: Genel olarak
+- `m593` — m.593: Görev, temsil ve sorumluluk
+- `m594` — m.594: Mirasçıların bilinmemesi
+- `m595` — m.595: Teslim görevi ve alınacak önlemler
+- `m596` — m.596: Vasiyetnamenin açılması
+- `m597` — m.597: İlgililere tebliğ
+- `m598` — m.598: Mirasçılık belgesi
+- `m599` — m.599: Mirasçılar tarafından
+- `m600` — m.600: İstem
+- `m601` — m.601: Özel durumlar
+- `m602` — m.602: Zamanaşımı
+- `m603` — m.603: Alacaklıların durumu
+- `m604` — m.604: Tenkis ve geri isteme
+- `m605` — m.605: Ret hakkı
+- `m606` — m.606: Genel olarak
+- `m607` — m.607: Terekenin yazımında
+- `m608` — m.608: Ret hakkının geçmesi
+- `m609` — m.609: Reddin şekli
+- `m610` — m.610: Ret hakkının düşmesi
+- `m611` — m.611: Mirasçılardan biri tarafından ret
+- `m612` — m.612: Genel olarak
+- `m613` — m.613: Mirasın sağ kalan eşe geçmesi
+- `m614` — m.614: Sonra gelen mirasçılar yararına ret
+- `m615` — m.615: Ret süresinin uzatılması
+- `m616` — m.616: Vasiyetin reddi
+- `m617` — m.617: Mirasçıların alacaklılarının korunması
+- `m618` — m.618: Ret hâlinde sorumluluk
+- `m619` — m.619: Koşulları
+- `m620` — m.620: Deftere geçirme
+- `m621` — m.621: İlân yoluyla çağrı
+- `m622` — m.622: Doğrudan doğruya deftere geçirme
+- `m623` — m.623: Defter tutmanın sona ermesi
+- `m624` — m.624: Yönetim
+- `m625` — m.625: İcra takibi, dava ve zamanaşımı
+- `m626` — m.626: Beyana çağrı
+- `m627` — m.627: Beyan
+- `m628` — m.628: Deftere yazılanlardan sorumluluk
+- `m629` — m.629: Deftere yazılmayanlardan sorumluluk
+- `m630` — m.630: Kefalet borçlarından sorumluluk
+- `m631` — m.631: Mirasın Devlete geçmesi hâli
+- `m632` — m.632: Mirasçıların istemi ile
+- `m633` — m.633: Mirasbırakanın alacaklılarının istemi ile
+- `m634` — m.634: Yönetim
+- `m635` — m.635: Olağan usul ile tasfiye
+- `m636` — m.636: İflâs usulü ile tasfiye
+- `m637` — m.637: Koşulları
+- `m638` — m.638: Hükümleri
+- `m639` — m.639: Zamanaşımı
+- `m640` — m.640: Miras ortaklığı
+- `m641` — m.641: Mirasçıların sorumluluğu
+- `m642` — m.642: Paylaşmayı isteme hakkı
+- `m643` — m.643: Cenin nedeniyle erteleme
+- `m644` — m.644: Elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi
+- `m645` — m.645: Birlikte yaşayanların hakkı
+- `m646` — m.646: Genel olarak
+- `m647` — m.647: Mirasbırakanın tasarrufu
+- `m648` — m.648: Paylaşmaya kayyımın katılması
+- `m649` — m.649: Mirasçıların eşitliği
+- `m650` — m.650: Payların oluşturulması
+- `m651` — m.651: Bazı malların özgülenmesi veya satılması
+- `m652` — m.652: Aile konutu ve ev eşyasının sağ kalan eşe özgülenmesi
+- `m653` — m.653: Bütünlük oluşturan veya aile belgeleri ile özel anı değeri olan eşya
+- `m654` — m.654: Mirasbırakanın mirasçılardaki alacakları
+- `m655` — m.655: Rehnedilmiş tereke malları
+- `m656` — m.656: Bölünme
+- `m657` — m.657: Özgülenmeye esas olan değer
+- `m658` — m.658: Değerin belirlenmesi
+- `m659` — m.659: Koşulları
+- `m660` — m.660: Taşınırların özgülenmesi
+- `m661` — m.661: Özgülenmenin hangi mirasçıya yapılacağı
+- `m662` — m.662: Ölüme bağlı tasarruf ile düzenleme
+- `m663` — m.663: Ergin olmayan mirasçılar
+- `m664` — m.664: İstem hakkı
+- `m665` — m.665: Ortaklığın sona erdirilmesi
+- `m666` — m.666: Diğer mirasçıların paylarının mirasçı irat senediyle karşılanması
+- `m667` — m.667: Yan sınaî işletme
+- `m668` — m.668: İşletmenin satılması
+- `m669` — m.669: Mirasçılar arasında
+- `m670` — m.670: Mirasçılık sıfatının kaybı hâlinde
+- `m671` — m.671: Geri verme veya mahsup
+- `m672` — m.672: Miras payını aşan kazandırmalar
+- `m673` — m.673: Denkleştirme değeri
+- `m674` — m.674: Eğitim ve öğrenim giderleri
+- `m675` — m.675: Hediyeler ve evlenme giderleri
+- `m676` — m.676: Paylaşma sözleşmesi
+- `m677` — m.677: Miras payı üzerinde sözleşme
+- `m678` — m.678: Mirasın açılmasından önce yapılan sözleşmeler
+- `m679` — m.679: Garanti borcu
+- `m680` — m.680: Paylaşma sözleşmesinin geçersizliği
+- `m681` — m.681: Müteselsil sorumluluk
+- `m682` — m.682: Mirasçılara rücu
+- `m683` — m.683: Mülkiyet hakkının içeriği
+- `m684` — m.684: Bütünleyici parça
+- `m685` — m.685: Doğal ürünler
+- `m686` — m.686: Tanım
+- `m687` — m.687: Eklenti sayılmayanlar
+- `m688` — m.688: Genel kurallar
+- `m689` — m.689: Anlaşmalar
+- `m690` — m.690: Olağan yönetim işleri
+- `m691` — m.691: Önemli yönetim işleri
+- `m692` — m.692: Olağanüstü yönetim işleri ve tasarruflar
+- `m693` — m.693: Yararlanma, kullanma ve koruma
+- `m694` — m.694: Giderler ve yükümlülükler
+- `m695` — m.695: Kararların bağlayıcılığı
+- `m696` — m.696: Paydaşın çıkarılması
+- `m697` — m.697: Diğer hak sahiplerinin çıkarılması
+- `m698` — m.698: Paylaşma istemi
+- `m699` — m.699: Paylaşma biçimi
+- `m700` — m.700: İntifa hakkı sahibinin durumu
+- `m701` — m.701: Kaynakları ve niteliği
+- `m702` — m.702: Hükümleri
+- `m703` — m.703: Sona ermesi
+- `m704` — m.704: Taşınmaz mülkiyetinin konusu
+- `m705` — m.705: Tescil
+- `m706` — m.706: işlem
+- `m707` — m.707: İşgal
+- `m708` — m.708: Yeni arazi oluşması
+- `m709` — m.709: Genel olarak
+- `m710` — m.710: Heyelân
+- `m711` — m.711: Sınırın yeniden belirlenmesi
+- `m712` — m.712: Olağan zamanaşımı
+- `m713` — m.713: Olağanüstü zamanaşımı
+- `m714` — m.714: Sürelerin hesabı
+- `m715` — m.715: Sahipsiz yerler ve yararı kamuya ait mallar
+- `m716` — m.716: Tescili isteme hakkı
+- `m717` — m.717: Taşınmaz mülkiyetinin kaybı
+- `m718` — m.718: Kapsam
+- `m719` — m.719: Sınırların belirlenmesi
+- `m720` — m.720: Sınır belirleme yükümlülüğü
+- `m721` — m.721: Sınırlıklar üzerinde paylı mülkiyet
+- `m722` — m.722: Mülkiyet ilişkisi
+- `m723` — m.723: Tazminat
+- `m724` — m.724: Arazinin mülkiyetinin malzeme sahibine verilmesi
+- `m725` — m.725: Taşkın yapılar
+- `m726` — m.726: Üst hakkı
+- `m727` — m.727: Mecralar
+- `m728` — m.728: Taşınır yapılar
+- `m729` — m.729: Araziye dikilen fidanlar
+- `m730` — m.730: Taşınmaz malikinin sorumluluğu
+- `m731` — m.731: Genel olarak
+- `m732` — m.732: Önalım hakkı sahibi
+- `m733` — m.733: Kullanma yasağı, feragat ve hak düşürücü süre
+- `m734` — m.734: Kullanılması
+- `m735` — m.735: Sözleşmeden doğan önalım hakkı
+- `m736` — m.736: Alım ve geri alım hakları
+- `m737` — m.737: Kullanma biçimi
+- `m738` — m.738: Kural
+- `m739` — m.739: Özel kurallar
+- `m740` — m.740: Kural
+- `m741` — m.741: Özel kurallar
+- `m742` — m.742: Doğal olarak akan su
+- `m743` — m.743: Fazla suyun akıtılması
+- `m744` — m.744: Katlanma yükümlülüğü
+- `m745` — m.745: Yükümlü taşınmaz malikinin menfaatinin korunması
+- `m746` — m.746: Durumun değişmesi
+- `m747` — m.747: Zorunlu geçit
+- `m748` — m.748: Diğer geçit hakları
+- `m749` — m.749: Sınırlıklar
+- `m750` — m.750: Katılma yükümlülüğü
+- `m751` — m.751: Orman ve mer'aya girme
+- `m752` — m.752: Sürüklenen şeyler ile benzerlerinin alınması
+- `m753` — m.753: Zorunluluk hâlinde
+- `m754` — m.754: Genel olarak
+- `m755` — m.755: Toprağın iyileştirilmesi
+- `m756` — m.756: Mülkiyet ve irtifak hakkı
+- `m757` — m.757: Tazminat
+- `m758` — m.758: Eski duruma getirme
+- `m759` — m.759: Aynı yataktan beslenen kaynaklar
+- `m760` — m.760: Özel kanun hükümleri ve yerel âdet
+- `m761` — m.761: Zorunlu su
+- `m762` — m.762: Konusu
+- `m763` — m.763: Zilyetliğin devri
+- `m764` — m.764: Genel olarak
+- `m765` — m.765: Taksitle satış
+- `m766` — m.766: Hükmen teslim
+- `m767` — m.767: Sahipsiz şeyler
+- `m768` — m.768: Sahipsiz duruma gelen hayvanlar
+- `m769` — m.769: Arama ve ilân
+- `m770` — m.770: Koruma ve satma
+- `m771` — m.771: Mülkiyetin kazanılması, geri verme
+- `m772` — m.772: Define
+- `m773` — m.773: Bilimsel değeri olan eşya
+- `m774` — m.774: Düşen veya sürüklenen şeyler
+- `m775` — m.775: İşleme
+- `m776` — m.776: Karışma ve birleşme
+- `m777` — m.777: Kazandırıcı zamanaşımı
+- `m778` — m.778: Kaybedilmesi
+- `m779` — m.779: Konusu
+- `m780` — m.780: Tescil
+- `m781` — m.781: Sözleşme
+- `m782` — m.782: Kendi taşınmazı üzerinde irtifak hakkı
+- `m783` — m.783: Genel olarak
+- `m784` — m.784: Her iki taşınmaza aynı kimsenin malik olması
+- `m785` — m.785: Mahkeme kararı
+- `m786` — m.786: Genel olarak
+- `m787` — m.787: Tescile göre
+- `m788` — m.788: İhtiyaçların değişmesi
+- `m789` — m.789: Özel kanun hükümleri ve yerel âdet
+- `m790` — m.790: Bakım giderleri
+- `m791` — m.791: İrtifak hakkının ilişkin olduğu yerin değiştirilmesi
+- `m792` — m.792: Yararlanan taşınmazın bölünmesi
+- `m793` — m.793: Yüklü taşınmazın bölünmesi
+- `m794` — m.794: Konusu
+- `m795` — m.795: Kurulması
+- `m796` — m.796: Sona erme sebepleri
+- `m797` — m.797: Süresi
+- `m798` — m.798: Harap olma veya kamulaştırma
+- `m799` — m.799: Yükümlülük
+- `m800` — m.800: Sorumluluk
+- `m801` — m.801: Giderler
+- `m802` — m.802: Zamanaşımı
+- `m803` — m.803: Genel olarak
+- `m804` — m.804: Doğal ürünler
+- `m805` — m.805: Faizler
+- `m806` — m.806: Hakkın kullanılmasının devri
+- `m807` — m.807: Gözetim
+- `m808` — m.808: Güvence isteme
+- `m809` — m.809: Bağışlamada güvence
+- `m810` — m.810: Güvence verilmemesinin sonuçları
+- `m811` — m.811: Defter tutma
+- `m812` — m.812: Malın korunması
+- `m813` — m.813: Bakım ve işletme giderleri
+- `m814` — m.814: Malvarlığı intifaında borçların faizi
+- `m815` — m.815: Sigorta ettirme
+- `m816` — m.816: Ürünler
+- `m817` — m.817: Özgülenme yönü
+- `m818` — m.818: Ormanlar
+- `m819` — m.819: Tüketilebilen ve değeri biçilen şeyler
+- `m820` — m.820: Yararlanmanın kapsamı
+- `m821` — m.821: Ödeme ve işletme
+- `m822` — m.822: Devir isteme hakkı
+- `m823` — m.823: Genel olarak
+- `m824` — m.824: Oturma hakkının kapsamı
+- `m825` — m.825: Giderler
+- `m826` — m.826: Konu ve tapu kütüğüne kayıt
+- `m827` — m.827: İçerik ve kapsam
+- `m828` — m.828: Yapı mülkiyetinin malike geçmesi
+- `m829` — m.829: Bedel
+- `m830` — m.830: Diğer hükümler
+- `m831` — m.831: Koşulları
+- `m832` — m.832: Hakkın kullanılması
+- `m833` — m.833: Diğer hâller
+- `m834` — m.834: İpotek kurulmasını isteme hakkı
+- `m835` — m.835: Tescil
+- `m836` — m.836: Sürenin üst sınırı
+- `m837` — m.837: Kaynak hakkı
+- `m838` — m.838: Diğer irtifak hakları
+- `m839` — m.839: Konusu
+- `m840` — m.840: Tescil ve kazanma
+- `m841` — m.841: Kamu hukukuna ilişkin taşınmaz yükü
+- `m842` — m.842: Güvence amacıyla kurulma
+- `m843` — m.843: Genel olarak
+- `m844` — m.844: Alacaklının yetkisi
+- `m845` — m.845: Yükümlünün yetkisi
+- `m846` — m.846: Yükten kurtarma bedeli
+- `m847` — m.847: Zamanaşımı
+- `m848` — m.848: Alacaklının hakkının niteliği
+- `m849` — m.849: Yükün niteliği
+- `m850` — m.850: Taşınmaz rehninin türleri
+- `m851` — m.851: Ana para
+- `m852` — m.852: Faiz
+- `m853` — m.853: Rehne konu olabilme
+- `m854` — m.854: Taşınmaz tek ise
+- `m855` — m.855: Taşınmaz birden çok ise
+- `m856` — m.856: Tescil
+- `m857` — m.857: Birden çok kişiye ait taşınmazlarda
+- `m858` — m.858: Rehnin sona ermesi
+- `m859` — m.859: Rehnin başka taşınmaz üzerine geçmesi
+- `m860` — m.860: Borçlunun taşınmazı rehinden kurtarması
+- `m861` — m.861: Bedel olarak ödenen para
+- `m862` — m.862: Rehnin kapsamı
+- `m863` — m.863: Kira bedelleri
+- `m864` — m.864: Zamanaşımı
+- `m865` — m.865: Koruma önlemleri
+- `m866` — m.866: Güvence, eski hâle getirme, kısmî ödeme isteme
+- `m867` — m.867: Değerin kusur olmadan düşmesi
+- `m868` — m.868: Rehinli taşınmazın kısmen devri
+- `m869` — m.869: Rehinden sonra kurulan aynî haklar
+- `m870` — m.870: Rehin derecesinin hükümleri
+- `m871` — m.871: Rehin dereceleri arasındaki ilişki
+- `m872` — m.872: Boş dereceler
+- `m873` — m.873: Paraya çevirme şekli
+- `m874` — m.874: Satış bedelinin dağıtılması
+- `m875` — m.875: Güvencenin kapsamı
+- `m876` — m.876: Zorunlu masrafların güvencesi
+- `m877` — m.877: Öncelik
+- `m878` — m.878: Borcun ödenmesi ve rehnin sona ermesi
+- `m879` — m.879: Sigorta tazminatı üzerinde hak
+- `m880` — m.880: Alacaklının temsili
+- `m881` — m.881: Amaç ve nitelik
+- `m882` — m.882: Kuruluş
+- `m883` — m.883: İpoteğin terkinini isteme hakkı
+- `m884` — m.884: Borçtan sorumlu olmayan malikin hakkı
+- `m885` — m.885: Koşulları ve usulü
+- `m886` — m.886: Açık artırma
+- `m887` — m.887: Ödeme istemi
+- `m888` — m.888: Taşınmazın devri
+- `m889` — m.889: Taşınmazın bölünmesi
+- `m890` — m.890: Borcu yüklenmenin bildirilmesi
+- `m891` — m.891: Alacağın devri
+- `m892` — m.892: Tescile tâbi olmayan kanunî ipotek
+- `m893` — m.893: Hâller
+- `m894` — m.894: Satıcılar, mirasçılar ve diğer elbirliği ortakları bakımından
+- `m895` — m.895: Tescil
+- `m896` — m.896: Sıra
+- `m897` — m.897: Öncelik
+- `m898` — m.898: Amaç ve nitelik
+- `m899` — m.899: Değer biçilmesi
+- `m900` — m.900: Muacceliyet bildirimi
+- `m901` — m.901: Malikin durumu
+- `m902` — m.902: Devir ve bölünme
+- `m903` — m.903: Amaç ve nitelik
+- `m904` — m.904: Sorumluluğun sınırı
+- `m905` — m.905: Devletin sorumluluğu
+- `m906` — m.906: Yükten kurtarma
+- `m907` — m.907: Borç ve mülkiyet
+- `m908` — m.908: Bölünme
+- `m909` — m.909: Alacağın niteliği
+- `m910` — m.910: Senedin dayanağı borç ile ilişkisi
+- `m911` — m.911: Rehin senedini düzenleme gereği
+- `m912` — m.912: Rehin senedinin düzenlenmesi
+- `m913` — m.913: Rehin senedinin şekli
+- `m914` — m.914: Düzenleme sırasında
+- `m915` — m.915: Ortak temsilci
+- `m916` — m.916: Ödeme yeri
+- `m917` — m.917: Alacağın devrinden sonra ödeme
+- `m918` — m.918: olmaması
+- `m919` — m.919: Terkin
+- `m920` — m.920: Tescil bakımından
+- `m921` — m.921: Senet bakımından
+- `m922` — m.922: Senet ile tescilin ilişkisi
+- `m923` — m.923: Hakkın ileri sürülmesi
+- `m924` — m.924: Alacağın devri
+- `m925` — m.925: Senedin kaybedilmesi
+- `m926` — m.926: İlân yoluyla duyuru
+- `m927` — m.927: Borçlunun def'ileri
+- `m928` — m.928: Ödenen senedin geri verilmesi
+- `m929` — m.929: Hukukî ilişkide değişiklik
+- `m930` — m.930: Rehinli tahviller
+- `m931` — m.931: Genel olarak
+- `m932` — m.932: Düzenlenmesi
+- `m933` — m.933: Borcun kısım kısım ödenmesi
+- `m934` — m.934: Tescil
+- `m935` — m.935: Senedi çıkaran aracı kurum
+- `m936` — m.936: Ödeme plânı
+- `m937` — m.937: Denetleme
+- `m938` — m.938: Geri ödemelerin özgülenmesi
+- `m939` — m.939: Alacaklının zilyetliği
+- `m940` — m.940: Ayrık durumlar[43]
+- `m941` — m.941: Art rehin
+- `m942` — m.942: Alt rehin
+- `m943` — m.943: Zilyetliğin kaybı
+- `m944` — m.944: Geri verme borcu
+- `m945` — m.945: Alacaklının sorumluluğu
+- `m946` — m.946: Alacaklının hakkı
+- `m947` — m.947: Rehnin kapsamı
+- `m948` — m.948: Rehnin sırası
+- `m949` — m.949: Mülkiyetin geçememesi
+- `m950` — m.950: Koşulları
+- `m951` — m.951: Ayrık durumlar
+- `m952` — m.952: Borç ödemeden aciz
+- `m953` — m.953: Hükümleri
+- `m954` — m.954: Genel olarak
+- `m955` — m.955: Senede bağlı olan veya olmayan alacaklarda
+- `m956` — m.956: Kıymetli evrakta
+- `m957` — m.957: Emtiayı temsil eden senetlerde
+- `m958` — m.958: Art rehin
+- `m959` — m.959: Rehnin kapsamı
+- `m960` — m.960: Rehinli pay senetlerinin temsili
+- `m961` — m.961: Yönetim ve ödeme
+- `m962` — m.962: İşletme izni alma
+- `m963` — m.963: Süre
+- `m964` — m.964: Kurulması
+- `m965` — m.965: Rehnin paraya çevrilmesi
+- `m966` — m.966: Arta kalan para üzerindeki hak
+- `m967` — m.967: Rehinden kurtarmayı isteme hakkı
+- `m968` — m.968: Ödünç verenin hakları
+- `m969` — m.969: Geri alım hakkı tanıyarak satım
+- `m970` — m.970: Niteliği
+- `m971` — m.971: Şekli
+- `m972` — m.972: Düzenlenmesi
+- `m973` — m.973: Kavram
+- `m974` — m.974: Aslî ve fer'î zilyetlik
+- `m975` — m.975: Dolaylı ve dolaysız zilyetlik
+- `m976` — m.976: Geçici olarak kesilme
+- `m977` — m.977: Hazırlar arasında
+- `m978` — m.978: Hazır olmayanlar arasında
+- `m979` — m.979: Teslimsiz devir
+- `m980` — m.980: Emtiayı temsil eden senetlerin teslimi
+- `m981` — m.981: Savunma hakkı
+- `m982` — m.982: Zilyetliğin gasbında dava hakkı
+- `m983` — m.983: Zilyetliğe saldırıya dava hakkı
+- `m984` — m.984: Dava hakkının düşmesi
+- `m985` — m.985: Mülkiyet karinesi
+- `m986` — m.986: Fer'î zilyetlikte karine
+- `m987` — m.987: Davaya karşı savunma
+- `m988` — m.988: Emin sıfatıyla zilyetten edinme bakımından
+- `m989` — m.989: Kaybedilen veya çalınan eşya bakımından
+- `m990` — m.990: Para ve hamile yazılı senetlerde
+- `m991` — m.991: İyiniyetli olmama hâlinde
+- `m992` — m.992: Taşınmazlarda karine
+- `m993` — m.993: Yararlanma
+- `m994` — m.994: Tazminat
+- `m995` — m.995: İyiniyetli olmayan zilyet bakımından
+- `m996` — m.996: Kazandırıcı zamanaşımından yararlanma
+- `m997` — m.997: Genel olarak
+- `m998` — m.998: Kaydedilecek taşınmazlar
+- `m999` — m.999: Kaydedilmeyecek taşınmazlar
+- `m1000` — m.1000: Tapu kütüğü
+- `m1001` — m.1001: Kat mülkiyeti kütüğü
+- `m1002` — m.1002: Yevmiye defteri ve belgeler
+- `m1003` — m.1003: Plân
+- `m1004` — m.1004: Bir bölgede
+- `m1005` — m.1005: Birden çok bölgede
+- `m1006` — m.1006: Kuruluş
+- `m1007` — m.1007: Sorumluluk
+- `m1008` — m.1008: Tescil
+- `m1009` — m.1009: Kişisel haklarda
+- `m1010` — m.1010: Tasarruf yetkisinin kısıtlanmasında
+- `m1011` — m.1011: Geçici tescil şerhi
+- `m1012` — m.1012: Beyanlar
+- `m1013` — m.1013: Tescil için
+- `m1014` — m.1014: Terkin ve değişiklik için
+- `m1015` — m.1015: Yetkinin ve sebebin belirlenmesi
+- `m1016` — m.1016: Belgelerin tamamlanması
+- `m1017` — m.1017: Genel olarak
+- `m1018` — m.1018: Taşınmaz lehine irtifaklarda
+- `m1019` — m.1019: Tebliğ zorunluluğu
+- `m1020` — m.1020: Tapu sicilinin açıklığı
+- `m1021` — m.1021: Tescilin yapılmamasının sonuçları
+- `m1022` — m.1022: Genel olarak
+- `m1023` — m.1023: İyiniyetli üçüncü kişilere karşı
+- `m1024` — m.1024: İyiniyetli olmayan üçüncü kişilere karşı
+- `m1025` — m.1025: Yolsuz tescilde
+- `m1026` — m.1026: Aynî hakların sona ermesi
+- `m1027` — m.1027: Düzeltme
+- `m1028` — m.1028: kaldırılan kanun
+- `gecici1` — Geçici m.1
+- `m1029` — m.1029: Yürürlük
+- `m1030` — m.1030: Yürütme
+- `m36_2` — m.36_2: 2/1/2003 tarihli ve 4778 sayılı Kanunun hükmüdür:

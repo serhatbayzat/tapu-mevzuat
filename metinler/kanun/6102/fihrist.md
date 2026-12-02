@@ -1,0 +1,1557 @@
+# Türk Ticaret Kanunu (6102) — madde listesi
+
+Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6102&MevzuatTertip=5
+Metnin çekildiği tarih: 2026-12-02
+Madde dosyası: metinler/kanun/6102/<kod>.md (kod sol sütunda)
+
+- `m1` — m.1: I - Ticari hükümler
+- `m2` — m.2: II - Ticari örf ve âdet
+- `m3` — m.3: III - Ticari işler
+- `m4` — m.4: 1. Genel olarak
+- `m5` — m.5: işlerinin görüleceği mahkemeler[6]
+- `m5a` — m.5a: 3. Dava şartı olarak arabuluculuk
+- `m6` — m.6: I - Zamanaşımı
+- `m7` — m.7: II - Teselsül karinesi
+- `m8` — m.8: 1. Oran serbestisi ve bileşik faizin şartları
+- `m9` — m.9: 2. Uygulanacak hükümler
+- `m10` — m.10: 3. Faizin başlangıcı
+- `m11` — m.11: 1. Bütünlük ilkesi
+- `m12` — m.12: 1. Genel olarak
+- `m13` — m.13: 2. Küçük ve kısıtlılar
+- `m14` — m.14: 3. Ticaret yapmaktan menedilenler
+- `m15` — m.15: 4. Esnaf
+- `m16` — m.16: II - Tüzel kişiler
+- `m17` — m.17: III - Donatma iştiraki
+- `m18` — m.18: I - Genel olarak
+- `m19` — m.19: 1. Ticari iş karinesi
+- `m20` — m.20: 2. Ücret isteme hakkı
+- `m21` — m.21: 3. Fatura ve teyit mektubu
+- `m22` — m.22: 4. Ücret ve sözleşme cezasının indirilmesi
+- `m23` — m.23: 5. Ticari satış ve mal değişimi
+- `m24` — m.24: I - Genel olarak[10][11]
+- `m25` — m.25: II - Yönetim
+- `m26` — m.26: III – Yönetmelik[12]
+- `m27` — m.27: 1. İstem
+- `m28` — m.28: 2. İlgililer
+- `m29` — m.29: 3. İstemin şekli
+- `m30` — m.30: 4. Süre
+- `m31` — m.31: 5. Değişiklikler
+- `m32` — m.32: 1. İnceleme görevi ve geçici tescil
+- `m33` — m.33: 2. Tescile davet ve ceza
+- `m34` — m.34: 3. İtiraz
+- `m35` — m.35: III - Açıklık
+- `m36` — m.36: 1. Tescil ve ilanın üçüncü kişilere etkisi
+- `m37` — m.37: 2. Görünüşe güven
+- `m38` — m.38: 3. Sorumluluk
+- `m39` — m.39: 1. Genel olarak
+- `m40` — m.40: 2. Tescil
+- `m41` — m.41: 1. Gerçek kişiler
+- `m42` — m.42: a) Kollektif ve komandit şirketler
+- `m43` — m.43: b) Anonim, limited ve kooperatif şirketler
+- `m44` — m.44: donatma iştiraki
+- `m45` — m.45: d) Ortak hükümler
+- `m46` — m.46: 3. Ekler
+- `m47` — m.47: 4. Ticaret unvanının devamı
+- `m48` — m.48: 5. Şubeler
+- `m49` — m.49: 6. Ticaret unvanının devri
+- `m50` — m.50: 1. İlke
+- `m51` — m.51: 2. Bildirim ve ceza
+- `m52` — m.52: 3. Unvanına tecavüz edilen kimsenin hakları
+- `m53` — m.53: B) İşletme adı
+- `m54` — m.54: I - Amaç ve ilke
+- `m55` — m.55: ticari uygulamalar
+- `m56` — m.56: I - Çeşitli davalar
+- `m57` — m.57: II - Çalıştıranın sorumluluğu
+- `m58` — m.58: kuruluşlarının sorumluluğu
+- `m59` — m.59: IV - Kararın ilanı
+- `m60` — m.60: V - Zamanaşımı
+- `m61` — m.61: VI - İhtiyati tedbirler
+- `m62` — m.62: I - Cezayı gerektiren fiiller
+- `m63` — m.63: II - Tüzel kişilerin cezai sorumluluğu
+- `m64` — m.64: I - Defter tutma yükümlülüğü
+- `m65` — m.65: II - Defterlerin tutulması
+- `m66` — m.66: III - Envanter
+- `m67` — m.67: IV - Envanteri kolaylaştırıcı yöntemler
+- `m68` — m.68: 1. Düzenleme yükümü
+- `m69` — m.69: 2. Düzenlemeye ilişkin ilkeler
+- `m70` — m.70: 3. Dil ve para birimi
+- `m71` — m.71: 4. İmza
+- `m72` — m.72: 1. Tamlık ve mahsup yasağı
+- `m73` — m.73: 2. Bilançonun içeriği
+- `m74` — m.74: 3. Aktifleştirme yasağı
+- `m75` — m.75: 4. Karşılıklar
+- `m76` — m.76: 5. Dönem ayırıcı hesaplar
+- `m77` — m.77: 6. Sorumluluk ilişkileri
+- `m78` — m.78: 1. Genel değerleme ilkeleri
+- `m79` — m.79: 2. Varlıklar ile borçların değerleme ölçüleri
+- `m80` — m.80: 3. İktisap ve üretim değerleri
+- `m81` — m.81: 4. Değerlemeyi basitleştirici yöntemler
+- `m82` — m.82: I - Belgelerin saklanması, saklama süresi
+- `m83` — m.83: II - Hukuki uyuşmazlıklarda ibraz
+- `m84` — m.84: III - Uyuşmazlıklarda suret alınması
+- `m85` — m.85: IV - Defterlerin tümüyle incelenmesi
+- `m86` — m.86: belgelerin ibrazı
+- `m87` — m.87: VI - Ticarete yeni başlayanlar için uygulama
+- `m88` — m.88: Standartları Kurumunun yetkisi[25]
+- `m89` — m.89: A) Tanım ve şekil
+- `m90` — m.90: I - Genel olarak
+- `m91` — m.91: 1. Ticari senetler
+- `m92` — m.92: 2. Ücret ve giderler
+- `m93` — m.93: 3. Hesap dışında kalan alacaklar
+- `m94` — m.94: 1. Belirlenmesi
+- `m95` — m.95: 2. Faiz
+- `m96` — m.96: hükümler
+- `m97` — m.97: IV - Bütünlük ilkesi
+- `m98` — m.98: I - Genel olarak
+- `m99` — m.99: II - Ölüm ve kısıtlılık hâlleri
+- `m100` — m.100: D) Bakiyenin haczi
+- `m101` — m.101: E) Zamanaşımı
+- `m102` — m.102: I - Tanımı
+- `m103` — m.103: II - Uygulama alanı
+- `m104` — m.104: III - İnhisar
+- `m105` — m.105: I - Genel olarak
+- `m106` — m.106: II - Özel ve yazılı yetki gerektiren hâller
+- `m107` — m.107: III - Sözleşme yapma yetkisi
+- `m108` — m.108: IV - Yetkisizlik
+- `m109` — m.109: I - Genel olarak
+- `m110` — m.110: II - Haber verme yükümlülüğü
+- `m111` — m.111: III - Önlemler
+- `m112` — m.112: IV - Ödeme borcu
+- `m113` — m.113: 1. Ücrete hak kazandıran işlemler
+- `m114` — m.114: 2. Ücrete hak kazanma zamanı
+- `m115` — m.115: 3. Ücretin miktarı
+- `m116` — m.116: 4. Ücretin ödeme zamanı
+- `m117` — m.117: II - Olağanüstü giderlerin karşılanması
+- `m118` — m.118: III - Faiz isteme hakkı
+- `m119` — m.119: IV - Hapis hakkı
+- `m120` — m.120: E) Müvekkilin borçları
+- `m121` — m.121: I - Sebepleri
+- `m122` — m.122: II - Denkleştirme istemi
+- `m123` — m.123: III - Rekabet yasağı anlaşması
+- `m124` — m.124: A) Türleri
+- `m125` — m.125: B) Tüzel kişilik ve ehliyet
+- `m126` — m.126: C) Uygulanacak kanun hükümleri
+- `m127` — m.127: I - Konusu
+- `m128` — m.128: 1. Genel olarak
+- `m129` — m.129: 2. Temerrüt faizi
+- `m130` — m.130: 3. Sorumlu olma
+- `m131` — m.131: 4. Karineler
+- `m132` — m.132: 5. Faiz ve ücret alma hakkı
+- `m133` — m.133: E) Ortakların kişisel alacaklıları
+- `m134` — m.134: 1. Uygulama alanı
+- `m135` — m.135: 2. Kavramlar
+- `m136` — m.136: a) İlke
+- `m137` — m.137: b) Geçerli birleşmeler
+- `m138` — m.138: katılması
+- `m139` — m.139: hâlinde birleşmeye katılma
+- `m140` — m.140: a) Ortaklık payının ve haklarının korunması
+- `m141` — m.141: b) Ayrılma akçesi
+- `m142` — m.142: a) Sermaye artırımı
+- `m143` — m.143: b) Yeni kuruluş
+- `m144` — m.144: c) Ara bilanço
+- `m145` — m.145: aa) Birleşme sözleşmesinin yapılması
+- `m146` — m.146: bb) Birleşme sözleşmesinin içeriği
+- `m147` — m.147: b) Birleşme raporu
+- `m148` — m.148: raporunun denetlenmesi
+- `m149` — m.149: a) İnceleme hakkı
+- `m150` — m.150: bilgiler
+- `m151` — m.151: c) Birleşme kararı
+- `m152` — m.152: a) Ticaret siciline tescil
+- `m153` — m.153: b) Hukuki sonuçlar
+- `m154` — m.154: c) İlan
+- `m155` — m.155: a) Uygulama alanı
+- `m156` — m.156: b) Kolaylıklar
+- `m157` — m.157: a) Alacakların teminat altına alınması
+- `m158` — m.158: iş ilişkilerinin geçmesi
+- `m159` — m.159: a) İlke
+- `m160` — m.160: b) Geçerli bölünmeler
+- `m161` — m.161: c) Şirket paylarının ve haklarının korunması
+- `m162` — m.162: a) Sermayenin azaltılması
+- `m163` — m.163: b) Sermaye artırımı
+- `m164` — m.164: c) Yeni kuruluş
+- `m165` — m.165: d) Ara bilanço
+- `m166` — m.166: aa) Genel olarak
+- `m167` — m.167: içeriği
+- `m168` — m.168: b) Bölünmenin dışında kalan malvarlığı
+- `m169` — m.169: aa) İçerik
+- `m170` — m.170: planının ve bölünme raporunun denetlenmesi
+- `m171` — m.171: d) İnceleme hakkı
+- `m172` — m.172: bilgiler
+- `m173` — m.173: 4. Bölünme kararı
+- `m174` — m.174: aa) Çağrı
+- `m175` — m.175: bb) Alacakların teminat altına alınması
+- `m176` — m.176: derecede sorumluluğu
+- `m177` — m.177: bb) Ortakların kişisel sorumluluğu
+- `m178` — m.178: 6. İş ilişkilerinin geçmesi
+- `m179` — m.179: 7. Ticaret siciline tescil ve geçerlilik
+- `m180` — m.180: a) İlke
+- `m181` — m.181: b) Geçerli tür değiştirmeler
+- `m182` — m.182: değiştirmelerine ilişkin özel düzenleme
+- `m183` — m.183: 2. Şirket payının ve haklarının korunması
+- `m184` — m.184: 3. Kuruluş ve ara bilanço
+- `m185` — m.185: 4. Tür değiştirme planı
+- `m186` — m.186: 5. Tür değiştirme raporu
+- `m187` — m.187: raporunun denetlenmesi
+- `m188` — m.188: 7. İnceleme hakkı
+- `m189` — m.189: 8. Tür değiştirme kararı ve tescil
+- `m190` — m.190: 9. Alacaklıların ve çalışanların korunması
+- `m191` — m.191: incelenmesi
+- `m192` — m.192: iptali ve eksikliklerin sonuçları
+- `m193` — m.193: 3. Sorumluluk
+- `m194` — m.194: ve tür değiştirme
+- `m195` — m.195: I - Hâkim ve bağlı şirket
+- `m196` — m.196: II - Pay ve oy oranlarının hesaplanması
+- `m197` — m.197: III - Karşılıklı iştirak
+- `m198` — m.198: IV - Bildirim, tescil ve ilan yükümlülükleri
+- `m199` — m.199: V - Bağlı ve hâkim şirketlerin raporları
+- `m200` — m.200: VI - Bağlı şirketler hakkında bilgi alma
+- `m201` — m.201: VII - Hakların donması
+- `m202` — m.202: 1. Hâkimiyetin hukuka aykırı kullanılması
+- `m203` — m.203: a) Talimat
+- `m204` — m.204: b) İstisna
+- `m205` — m.205: ve pay sahiplerine karşı sorumsuzluğu
+- `m206` — m.206: d) Şirket alacaklılarının dava hakkı
+- `m207` — m.207: 1. Özel denetim
+- `m208` — m.208: 2. Satın alma hakkı
+- `m209` — m.209: 3. Güvenden doğan sorumluluk
+- `m210` — m.210: ve denetleme yetkisi[38]
+- `m211` — m.211: A) Tanım
+- `m212` — m.212: I - Şekil
+- `m213` — m.213: II - Zorunlu kayıtlar
+- `m214` — m.214: III - Noksanlıklar
+- `m215` — m.215: I - Yükümlülük
+- `m216` — m.216: II - Yükümlülüğün yerine getirilmemesi
+- `m217` — m.217: A) Sözleşme serbestisi
+- `m218` — m.218: 1. Genel olarak
+- `m219` — m.219: a) Şirket sözleşmesiyle atama
+- `m220` — m.220: b) Ortaklar kararıyla atama
+- `m221` — m.221: birlikte hareket
+- `m222` — m.222: 4. Diğer ortakların itirazı
+- `m223` — m.223: II - Yönetimin kapsamı
+- `m224` — m.224: III - Faiz verme borcu
+- `m225` — m.225: C) Denetim
+- `m226` — m.226: D) Oy hakkı ve kararlar
+- `m227` — m.227: I - Finansal tablolarının çıkarılması
+- `m228` — m.228: II - Ortağın istemleri
+- `m229` — m.229: III- Zarar payı
+- `m230` — m.230: I - Kural
+- `m231` — m.231: II - Aykırı hareket
+- `m232` — m.232: A) Tüzel kişiliğin kazanılması
+- `m233` — m.233: I - Kapsam
+- `m234` — m.234: II - Hükümleri
+- `m235` — m.235: III - Temsil yetkisinin kaldırılması
+- `m236` — m.236: I - Ortakların kişisel sorumluluğu
+- `m237` — m.237: II- Sorumluluğun derecesi
+- `m238` — m.238: III - Mahkeme kararı
+- `m239` — m.239: 1. Şirketin iflası
+- `m240` — m.240: 2. Şirketin ve ortakların iflası
+- `m241` — m.241: 3. Ortakların hakları
+- `m242` — m.242: V - Takas
+- `m243` — m.243: 1. Genel olarak
+- `m244` — m.244: 2. İstisnalar
+- `m245` — m.245: 3. Haklı sebepler
+- `m246` — m.246: a) Sermaye koyma borcunun yerine getirilmemesi
+- `m247` — m.247: b) Karine
+- `m248` — m.248: itiraz hakkı
+- `m249` — m.249: b) Haciz ve şirketin feshini isteme hakkı
+- `m250` — m.250: 1. Tescil ve ilan
+- `m251` — m.251: ermesi
+- `m252` — m.252: 3. Geçici yönetim
+- `m253` — m.253: 1. Ortağın ölümü
+- `m254` — m.254: 2. Ortağın iflası
+- `m255` — m.255: 3. Haklı sebepler
+- `m256` — m.256: 4. Fesih ihbarı
+- `m257` — m.257: a) Haklı sebeplerin varlığında
+- `m258` — m.258: b) Diğer sebeplerin varlığında
+- `m259` — m.259: 1. Tescil
+- `m260` — m.260: a) Hesaplama şekli
+- `m261` — m.261: b) Ödeme şekli
+- `m262` — m.262: c) Ödeme zamanı
+- `m263` — m.263: d) Tamamlanmamış işler
+- `m264` — m.264: e) Zamanaşımı
+- `m265` — m.265: f) Özel durumlar
+- `m266` — m.266: g) Zamanaşımının kesilmesi
+- `m267` — m.267: 1. Kural
+- `m268` — m.268: 2. Ortakların kararlarına uyma zorunluluğu
+- `m269` — m.269: II - Tüzel kişiliğin devamı
+- `m270` — m.270: III - İflas
+- `m271` — m.271: IV - Şirket alacaklılarının rüçhan hakkı
+- `m272` — m.272: I - Genel olarak
+- `m273` — m.273: II - Seçim ve atama
+- `m274` — m.274: a) Sona ermeden önce atanma
+- `m275` — m.275: b) Sona ermeden sonra atama
+- `m276` — m.276: 2. Ortak olmayan tasfiye memurları
+- `m277` — m.277: 3. Mahkemece atanan tasfiye memurları
+- `m278` — m.278: 1. Birlikte hareket
+- `m279` — m.279: 2. Devir yasağı ve vekil etme
+- `m280` — m.280: 3. Temsil
+- `m281` — m.281: 4. Yalnız başına hareket
+- `m282` — m.282: 5. Yetkilerin genişletilmesi veya daraltılması
+- `m283` — m.283: V - Tescil ve ilan
+- `m284` — m.284: VI- Ücret
+- `m285` — m.285: VII – Sorumluluk
+- `m286` — m.286: I - Koruma önlemleri
+- `m287` — m.287: 1. Başlangıç envanteri ve bilançosu
+- `m288` — m.288: 2. Defterler
+- `m289` — m.289: 3. Son bilanço
+- `m290` — m.290: 4. Saklama zorunluluğu
+- `m291` — m.291: III - Tasfiyenin amacı
+- `m292` — m.292: 1. Kural
+- `m293` — m.293: 2. İstisna
+- `m294` — m.294: 1. Ayrı ayrı satış
+- `m295` — m.295: 2. Toptan satış
+- `m296` — m.296: 3. Paranın yatırılması
+- `m297` — m.297: VI - Borçların ödenmesi
+- `m298` — m.298: VII - Ortakların ek ödemeleri
+- `m299` — m.299: 1. Geçici ödemeler
+- `m300` — m.300: 2. Son dağıtma
+- `m301` — m.301: 1. Bilgi isteme hakkı
+- `m302` — m.302: 2. Defterleri inceleme hakkı
+- `m303` — m.303: X - Tasfiyenin sonu
+- `m304` — m.304: A) Tanımı
+- `m305` — m.305: B) Uygulanacak hükümler
+- `m306` — m.306: I - Yorum
+- `m307` — m.307: II- Komanditerlerin sermaye koyma borcu
+- `m308` — m.308: A) Sözleşme serbestisi
+- `m309` — m.309: I - Yönetim
+- `m310` — m.310: II - Denetleme
+- `m311` — m.311: III - Rekabet yasağı
+- `m312` — m.312: 1. Genel olarak
+- `m313` — m.313: a) Usulüne göre tahakkuk ettirilmiş olanlar
+- `m314` — m.314: b) Usulsüz tahakkuk ettirilmiş olanlar
+- `m315` — m.315: 1. Devir hâlinde
+- `m316` — m.316: 2. Ölüm hâlinde
+- `m317` — m.317: A) Uygulanacak hükümler
+- `m318` — m.318: B) Şirketin temsili
+- `m319` — m.319: I - Genel olarak
+- `m320` — m.320: 1. Adı şirketin unvanında bulunan komanditer
+- `m321` — m.321: 2. Şirket adına işlemde bulunan komanditer
+- `m322` — m.322: 1. Takip imkânı
+- `m323` — m.323: 2. Sermayenin azaltılması
+- `m324` — m.324: a) Şirketin iflası
+- `m325` — m.325: b) Komanditelerin sorumluluğu
+- `m326` — m.326: c) Komanditerin iflası
+- `m327` — m.327: 4. Takas
+- `m328` — m.328: A) Uygulanacak hükümler
+- `m329` — m.329: I - Tanım
+- `m330` — m.330: II - Özel kanunlara bağlı anonim şirketler
+- `m331` — m.331: III - Amaç ve konu
+- `m332` — m.332: IV - En az sermaye tutarı
+- `m333` — m.333: 1. İzin
+- `m334` — m.334: temsili
+- `m335` — m.335: I - Kurucu işlem
+- `m336` — m.336: II - Kuruluş belgeleri
+- `m337` — m.337: 1. Tanım
+- `m338` — m.338: 2. Asgari sayı
+- `m339` — m.339: 1. İçerik
+- `m340` — m.340: 2. Emredici hükümler
+- `m341` — m.341: V - Taahhüdün onaylanması
+- `m342` — m.342: unsurları
+- `m343` — m.343: 2. Değer biçme
+- `m344` — m.344: 1. Nakdî sermaye
+- `m345` — m.345: 2. Ödeme yeri
+- `m346` — m.346: 3. Halka arzedilecek paylar
+- `m347` — m.347: VIII - Primli paylar
+- `m348` — m.348: IX - Kurucu menfaatleri
+- `m349` — m.349: X - Kurucular beyanı
+- `m350` — m.350: XI - Halka arz taahhüdü
+- `m351` — m.351: XII - İşlem denetçisi raporu
+- `m352` — m.352: devri
+- `m353` — m.353: XIV - Fesih davası
+- `m354` — m.354: XV - Şirketin tescili ve ilanı
+- `m355` — m.355: XVI - Tüzel kişiliğin kazanılması
+- `m356` — m.356: C) Kanuna karşı hile
+- `m357` — m.357: I - Eşit işlem ilkesi
+- `m358` — m.358: yasağı
+- `m359` — m.359: 1. Üyelerin sayısı ve nitelikleri
+- `m360` — m.360: temsil edilmesi
+- `m361` — m.361: 3. Sigorta
+- `m362` — m.362: 4. Görev süresi
+- `m363` — m.363: II - Üyeliğin boşalması
+- `m364` — m.364: III - Görevden alma
+- `m365` — m.365: 1. Esas
+- `m366` — m.366: 2. Görev dağılımı
+- `m367` — m.367: 3. Yönetimin devri
+- `m368` — m.368: 4. Ticari mümessil ve vekiller
+- `m369` — m.369: 5. Özen ve bağlılık yükümlülüğü
+- `m370` — m.370: 1. Genel olarak
+- `m371` — m.371: 2. Kapsam ve sınırlar
+- `m372` — m.372: 3. İmza şekli
+- `m373` — m.373: 4. Tescil ve ilan
+- `m374` — m.374: 1. Genel olarak
+- `m375` — m.375: 2. Devredilemez görev ve yetkiler
+- `m376` — m.376: a) Çağrı ve bildirim yükümü
+- `m377` — m.377: b) Konkordato[51]
+- `m378` — m.378: 4. Riskin erken saptanması ve yönetimi
+- `m379` — m.379: a) Genel olarak
+- `m380` — m.380: b) Kanuna karşı hile
+- `m381` — m.381: c) Yakın ve ciddi bir kaybın önlenmesi
+- `m382` — m.382: d) İstisnalar
+- `m383` — m.383: e) İvazsız iktisap
+- `m384` — m.384: f) Elden çıkarma
+- `m385` — m.385: g) Aykırı iktisap hâlinde elden çıkarma
+- `m386` — m.386: h) Sermayenin azaltılması
+- `m387` — m.387: ı) Saklı tutulan hükümler
+- `m388` — m.388: i) Kendi paylarını taahhüt yasağı
+- `m389` — m.389: j) Hakların kullanılması
+- `m390` — m.390: 1. Kararlar
+- `m391` — m.391: 2. Batıl kararlar
+- `m392` — m.392: 3. Bilgi alma ve inceleme hakkı
+- `m393` — m.393: 4. Müzakereye katılma yasağı
+- `m394` — m.394: V- Yönetim kurulu üyelerinin mali hakları
+- `m395` — m.395: yasağı
+- `m396` — m.396: VII - Rekabet yasağı
+- `m397` — m.397: A) Genel olarak
+- `m398` — m.398: B) Konu ve kapsam
+- `m399` — m.399: feshi
+- `m400` — m.400: II - Denetçi olabilecekler
+- `m401` — m.401: D) İbraz yükümü ve bilgi alma hakkı
+- `m402` — m.402: E) Denetim raporu
+- `m403` — m.403: F) Görüş yazıları[57]
+- `m404` — m.404: G) Denetçilerin sır saklamadan doğan sorumluluğu
+- `m405` — m.405: ayrılıkları
+- `m406` — m.406: denetimi
+- `m407` — m.407: A) Genel olarak
+- `m408` — m.408: B) Görev ve yetkileri
+- `m409` — m.409: C) Toplantılar
+- `m410` — m.410: 1. Yetkili ve görevli organlar
+- `m411` — m.411: a) Genel olarak
+- `m412` — m.412: b) Mahkemenin izni
+- `m413` — m.413: II - Gündem
+- `m414` — m.414: 1. Genel olarak
+- `m415` — m.415: pay sahipleri
+- `m416` — m.416: 3. Çağrısız genel kurul
+- `m417` — m.417: I - Hazır bulunanlar listesi[61]
+- `m418` — m.418: II - Toplantı ve karar nisabı
+- `m419` — m.419: III - Toplantı başkanlığı ve iç yönerge
+- `m420` — m.420: IV - Toplantının ertelenmesi
+- `m421` — m.421: ve karar nisapları
+- `m422` — m.422: VI - Tutanak
+- `m423` — m.423: VII - Kararların etkisi
+- `m424` — m.424: karar
+- `m425` — m.425: 1. İlke
+- `m426` — m.426: 2. Şirkete karşı yetkili olma
+- `m427` — m.427: a) Genel olarak
+- `m428` — m.428: ve kurumsal temsilci
+- `m429` — m.429: c) Tevdi eden temsilcisi
+- `m430` — m.430: d) Bildirge
+- `m431` — m.431: e) Bildirim
+- `m432` — m.432: 4. Birden çok hak sahibi
+- `m433` — m.433: II - Yetkisiz katılma
+- `m434` — m.434: 1. İlke
+- `m435` — m.435: 2. Oy hakkının doğumu
+- `m436` — m.436: 3. Oydan yoksunluk
+- `m437` — m.437: IV - Bilgi alma ve inceleme hakkı
+- `m438` — m.438: 1. Genel kurulun kabulü
+- `m439` — m.439: 2. Genel kurulun reddi
+- `m440` — m.440: 3. Atama
+- `m441` — m.441: 4. Görev
+- `m442` — m.442: 5. Rapor
+- `m443` — m.443: 6. İşleme konulma ve açıklama
+- `m444` — m.444: 7. Giderler
+- `m445` — m.445: I - İptal sebepleri
+- `m446` — m.446: II - İptal davası açabilecek kişiler
+- `m447` — m.447: H) Butlan
+- `m448` — m.448: I - İlan, teminat ve kanun yolu
+- `m449` — m.449: II - Kararın yürütülmesinin geri bırakılması
+- `m450` — m.450: III - Kararın etkisi
+- `m451` — m.451: açanların sorumluluğu
+- `m452` — m.452: A) İlke
+- `m453` — m.453: genel kurul kararı
+- `m454` — m.454: II - İmtiyazlı pay sahipleri özel kurulu
+- `m455` — m.455: III - Tescil
+- `m456` — m.456: 1. Genel olarak
+- `m457` — m.457: 2. Yönetim kurulunun beyanı
+- `m458` — m.458: 3. Denetleme raporu
+- `m459` — m.459: 1. Esas sermaye sisteminde
+- `m460` — m.460: 2. Kayıtlı sermaye sisteminde
+- `m461` — m.461: 3. Rüçhan hakkı
+- `m462` — m.462: III - İç kaynaklardan sermaye artırımı
+- `m463` — m.463: 1. İlke
+- `m464` — m.464: 2. Sınırlar
+- `m465` — m.465: 3. Esas sözleşmedeki dayanak
+- `m466` — m.466: 4. Pay sahiplerinin korunması
+- `m467` — m.467: kişilerin korunması
+- `m468` — m.468: a) Hakların kullanılması, sermaye taahhüdü
+- `m469` — m.469: b) Uygunluğun doğrulanması
+- `m470` — m.470: c) Esas sözleşmenin uygun duruma getirilmesi
+- `m471` — m.471: d) Ticaret siciline tescil
+- `m472` — m.472: 7. Esas sözleşmeden çıkarma
+- `m473` — m.473: I - Karar
+- `m474` — m.474: II - Alacaklılara çağrı
+- `m475` — m.475: III - Kararların yerine getirilmesi
+- `m476` — m.476: I - Asgari itibarî değer
+- `m477` — m.477: II - Payların bölünememesi
+- `m478` — m.478: I - Tanım
+- `m479` — m.479: II - Oyda imtiyazlı paylar
+- `m480` — m.480: A) İlke
+- `m481` — m.481: B) Ödemeye çağrı
+- `m482` — m.482: I - Sonuçları
+- `m483` — m.483: II - Iskat usulü
+- `m484` — m.484: 1. Şartlar
+- `m485` — m.485: 2. Dönüştürme
+- `m486` — m.486: II - Pay senedi bastırılması
+- `m487` — m.487: III - Pay senetlerinin şekli
+- `m488` — m.488: IV - Yıpranmış pay senetleri
+- `m489` — m.489: B) Hamiline yazılı pay senetlerinin devri
+- `m490` — m.490: devrinde ilke
+- `m491` — m.491: I - Kanuni sınırlama
+- `m492` — m.492: 1. İlkeler
+- `m493` — m.493: a) Red sebepleri
+- `m494` — m.494: b) Hükümleri
+- `m495` — m.495: a) Red sebepleri
+- `m496` — m.496: b) Bildirme yükümü
+- `m497` — m.497: c) Hakların geçişi
+- `m498` — m.498: d) Red süresi
+- `m499` — m.499: 1. Kayıt
+- `m500` — m.500: 2. Kaydın silinmesi
+- `m501` — m.501: yazılı paylar
+- `m502` — m.502: A) Çıkarılması
+- `m503` — m.503: B) Hükümleri
+- `m504` — m.504: A) Genel kurul kararıyla
+- `m505` — m.505: B) Yönetim kurulu kararıyla
+- `m506` — m.506: C) Sınır
+- `m507` — m.507: I - Genel olarak
+- `m508` — m.508: II - Hesaplama biçimi
+- `m509` — m.509: I - Kâr payı
+- `m510` — m.510: II - Hazırlık dönemi faizi
+- `m511` — m.511: III - Kazanç payları
+- `m512` — m.512: I - Kötüniyet hâlinde
+- `m513` — m.513: II - Şirketin iflası hâlinde
+- `m514` — m.514: I - Hazırlama yükümü
+- `m515` — m.515: II - Dürüst resim ilkesi
+- `m516` — m.516: raporu
+- `m517` — m.517: I - Uygulanacak muhasebe standartları
+- `m518` — m.518: raporu
+- `m519` — m.519: 1. Genel kanuni yedek akçe
+- `m520` — m.520: için ayrılan yedek akçe ve yeniden değerleme fonları
+- `m521` — m.521: 1. Genel olarak
+- `m522` — m.522: akçesi
+- `m523` — m.523: ilgi
+- `m524` — m.524: I - İlan
+- `m525` — m.525: II - Yabancı şirketlerin Türkiye şubeleri
+- `m526` — m.526: III - Özet finansal tabloları
+- `m527` — m.527: IV - Sır saklama yükümü
+- `m528` — m.528: E) Özel hükümler
+- `m529` — m.529: 1. Genel olarak
+- `m530` — m.530: a) Organların eksikliği
+- `m531` — m.531: b) Haklı sebeplerle fesih
+- `m532` — m.532: 1. Tescil ve ilan
+- `m533` — m.533: 2. Sonuçlar
+- `m534` — m.534: III - İflas hâlinde tasfiye
+- `m535` — m.535: IV - Şirket organlarının durumu
+- `m536` — m.536: 1. Atama
+- `m537` — m.537: 2. Görevden alma
+- `m538` — m.538: 3. Aktifleri satma yetkisi
+- `m539` — m.539: 4. Yetkilerin sınırlandırılması ve genişletilmesi
+- `m540` — m.540: 1. İlk envanter ve bilanço
+- `m541` — m.541: 2. Alacaklıların çağrılması ve korunması
+- `m542` — m.542: 3. Diğer tasfiye işleri
+- `m543` — m.543: 4. Tasfiye sonucu dağıtma
+- `m544` — m.544: 5. Defterlerin saklanması
+- `m545` — m.545: III - Şirket unvanının sicilden silinmesi
+- `m546` — m.546: IV - Uygulanacak diğer hükümler
+- `m547` — m.547: C) Ek tasfiye
+- `m548` — m.548: D) Tasfiyeden dönülmesi
+- `m549` — m.549: olması
+- `m550` — m.550: ve ödeme yetersizliğinin bilinmesi
+- `m551` — m.551: III - Değer biçilmesinde yolsuzluk
+- `m552` — m.552: IV - Halktan para toplamak
+- `m553` — m.553: yönetim kurulu üyelerinin, yöneticilerin ve tasfiye memurlarının sorumluluğu
+- `m554` — m.554: VI – Denetçinin sorumluluğu[77]
+- `m555` — m.555: I - Genel olarak
+- `m556` — m.556: II - İflas hâlinde
+- `m557` — m.557: III - Teselsül ve başvuru
+- `m558` — m.558: 1. İbranın etkisi
+- `m559` — m.559: 2. Kuruluş ve sermaye artırımında ibra
+- `m560` — m.560: V - Zamanaşımı
+- `m561` — m.561: VI - Yetkili mahkeme
+- `m562` — m.562: A) Suçlar ve cezalar[78][79]
+- `m563` — m.563: B) Soruşturma ve kovuşturma usulü
+- `m564` — m.564: A) Tanımı
+- `m565` — m.565: B) Uygulanacak hükümler
+- `m566` — m.566: 1. Şekil
+- `m567` — m.567: 2. İçeriği
+- `m568` — m.568: II - Kurucular
+- `m569` — m.569: III - Uygulanacak hükümler
+- `m570` — m.570: I - Uygulanacak hükümler
+- `m571` — m.571: II - Görevden alınma
+- `m572` — m.572: III - Rekabet yasağı
+- `m573` — m.573: A) Kavram
+- `m574` — m.574: B) Ortakların sayısı
+- `m575` — m.575: I - Şekil
+- `m576` — m.576: 1. Zorunlu kayıtlar
+- `m577` — m.577: şartıyla bağlayıcı olan hükümler
+- `m578` — m.578: menfaatler
+- `m579` — m.579: 4. Emredici hükümler
+- `m580` — m.580: I - En az tutar
+- `m581` — m.581: II - Ayni sermaye
+- `m582` — m.582: III - Mal bedelleri ve kurucu menfaatleri
+- `m583` — m.583: E) Esas sermaye payları
+- `m584` — m.584: F) İntifa senetleri
+- `m585` — m.585: I - Kurulma anı
+- `m586` — m.586: 1. İstem
+- `m587` — m.587: 2. Tescil ve ilan
+- `m588` — m.588: III - Tüzel kişilik
+- `m589` — m.589: A) Genel olarak
+- `m590` — m.590: 1. İlke
+- `m591` — m.591: 2. Rüçhan hakkı
+- `m592` — m.592: II - Esas sermayenin azaltılması
+- `m593` — m.593: I - Genel olarak
+- `m594` — m.594: II - Pay defteri
+- `m595` — m.595: 1. Devir
+- `m596` — m.596: ve icra
+- `m597` — m.597: 3. Gerçek değerin belirlenmesi
+- `m598` — m.598: 4. Tescil
+- `m599` — m.599: 1. Paylı mülkiyet
+- `m600` — m.600: 2. İntifa ve rehin hakkı
+- `m601` — m.601: B) Geri verme yasağı
+- `m602` — m.602: C) Ortakların sorumluluğu
+- `m603` — m.603: 1. Kural
+- `m604` — m.604: 2. Yükümlülüğün sürmesi
+- `m605` — m.605: 3. Geri ödeme
+- `m606` — m.606: II - Yan edim yükümlülüğü
+- `m607` — m.607: III - Sonradan öngörülme
+- `m608` — m.608: I - Kâr payı ve yedek akçeler
+- `m609` — m.609: II - Faiz yasağı ve hazırlık dönemi faizi
+- `m610` — m.610: III - Finansal tablolar ve yedek akçeler
+- `m611` — m.611: verilmesi
+- `m612` — m.612: iktisabı
+- `m613` — m.613: G) Bağlılık yükümlülüğü ve rekabet yasağı
+- `m614` — m.614: H) Bilgi alma ve inceleme hakkı
+- `m615` — m.615: I) Özkaynakların yerini tutan ödünçler
+- `m616` — m.616: I - Yetkiler
+- `m617` — m.617: 1. Çağrı
+- `m618` — m.618: 2. Oy hakkı ve hesaplanması
+- `m619` — m.619: 3. Oy hakkından yoksunluk
+- `m620` — m.620: 1. Olağan karar alma
+- `m621` — m.621: 2. Önemli kararlar
+- `m622` — m.622: iptali
+- `m623` — m.623: 1. Genel olarak
+- `m624` — m.624: 2. Müdürlerin birden fazla olmaları
+- `m625` — m.625: 1. Devredilemez ve vazgeçilemez görevler
+- `m626` — m.626: 2. Özen ve bağlılık yükümü, rekabet yasağı
+- `m627` — m.627: 3. Eşit işlem
+- `m628` — m.628: III - Müdürlerin yerleşim yeri
+- `m629` — m.629: IV - Temsil yetkisinin kapsamı, sınırlandırılması
+- `m630` — m.630: geri alınması ve sınırlandırılması
+- `m631` — m.631: VI - Ticari mümessiller ve ticari vekiller
+- `m632` — m.632: VII - Haksız fiil sorumluluğu
+- `m633` — m.633: I - Bildirim yükümlülüğü
+- `m634` — m.634: talebi[94]
+- `m635` — m.635: D) Denetçi
+- `m636` — m.636: sonuçları
+- `m637` — m.637: B) Tescil ve ilan
+- `m638` — m.638: I - Genel olarak
+- `m639` — m.639: II - Çıkmaya katılma
+- `m640` — m.640: III - Çıkarma
+- `m641` — m.641: 1. İstem ve tutar
+- `m642` — m.642: 2. Ödeme
+- `m643` — m.643: D) Tasfiye
+- `m644` — m.644: E) Uygulanacak hükümler
+- `m645` — m.645: A) Kıymetli evrakın tanımı
+- `m646` — m.646: B) Senetten doğan borç
+- `m647` — m.647: I - Genel şekil
+- `m648` — m.648: 1. Şekil
+- `m649` — m.649: 2. Hükümleri
+- `m650` — m.650: D) Senedin türünün değiştirilmesi
+- `m651` — m.651: I - Şartları
+- `m652` — m.652: II - Hükümleri
+- `m653` — m.653: F) Özel hükümler
+- `m654` — m.654: A) Tanımı
+- `m655` — m.655: I - Kural olarak
+- `m656` — m.656: II - Eksik nama yazılı senetler
+- `m657` — m.657: C) İptal kararı
+- `m658` — m.658: A) Tanımı
+- `m659` — m.659: I - Genel olarak
+- `m660` — m.660: II - Hamile yazılı faiz kuponları
+- `m661` — m.661: 1. Yetki
+- `m662` — m.662: 2. Ödeme yasağı
+- `m663` — m.663: 3. İlan ile çağrı, başvuru süresi
+- `m664` — m.664: 4. İlan şekli
+- `m665` — m.665: a) Senedin ibrazı hâlinde
+- `m666` — m.666: b) Senedin ibraz edilmemesi hâlinde
+- `m667` — m.667: II - Kuponlarda usul
+- `m668` — m.668: usul
+- `m669` — m.669: D) İpotekli borç senedi ve irat senedi
+- `m670` — m.670: A) Borçlanma ehliyeti
+- `m671` — m.671: 1. Genel olarak
+- `m672` — m.672: 2. Unsurların bulunmaması
+- `m673` — m.673: emrine ödenecek kişi olması
+- `m674` — m.674: 2. Adresli ve yerleşim yerli poliçe
+- `m675` — m.675: 3. Faiz şartı
+- `m676` — m.676: gösterilmesi
+- `m677` — m.677: I - Geçerli olmayan imzaların bulunması
+- `m678` — m.678: II - Yetkisiz imza
+- `m679` — m.679: III - Düzenleyenin sorumluluğu
+- `m680` — m.680: IV - Açık poliçe
+- `m681` — m.681: A) Poliçenin devredilmesi
+- `m682` — m.682: I - Kayıtsız, şartsız olması
+- `m683` — m.683: II - Cironun şekli
+- `m684` — m.684: 1. Devir işlevi
+- `m685` — m.685: 2. Teminat işlevi
+- `m686` — m.686: 3. Hamilin hak sahipliği
+- `m687` — m.687: IV - Def’iler
+- `m688` — m.688: 1. Tahsil cirosu
+- `m689` — m.689: 2. Rehin cirosu
+- `m690` — m.690: 3. Vadeden sonraki ciro
+- `m691` — m.691: I - Kural
+- `m692` — m.692: II - Kabule arz şartı ve yasağı
+- `m693` — m.693: ödenmesi gereken poliçelerde
+- `m694` — m.694: IV - Bir daha kabule arz
+- `m695` — m.695: 1. Genel olarak
+- `m696` — m.696: 2. Kabulün sınırlandırılması
+- `m697` — m.697: 3. Adresli ve yerleşim yerli poliçe
+- `m698` — m.698: 1. Genel olarak
+- `m699` — m.699: 2. Kabul şerhinin çizilmesi
+- `m700` — m.700: I - Aval verenler
+- `m701` — m.701: II - Şekil
+- `m702` — m.702: III - Hükümler
+- `m703` — m.703: 1. Genel olarak
+- `m704` — m.704: 2. Görüldüğünde ödenecek poliçe
+- `m705` — m.705: ödenecek poliçe
+- `m706` — m.706: 1. Genel olarak
+- `m707` — m.707: 2. Takvimlerin çatışması
+- `m708` — m.708: I - İbraz
+- `m709` — m.709: II - Makbuz istemek hakkı
+- `m710` — m.710: III - Vadeden önce ve vadesinde ödeme
+- `m711` — m.711: IV - Yabancı ülke parası ile ödeme
+- `m712` — m.712: V - Tevdi
+- `m713` — m.713: I - Genel olarak
+- `m714` — m.714: 1. Süreler ve şartları
+- `m715` — m.715: a) Noterlikçe düzenlenmesi
+- `m716` — m.716: b) İçindekiler
+- `m717` — m.717: c) Protesto belgesi
+- `m718` — m.718: d) Kısmi kabul hâlinde
+- `m719` — m.719: protesto
+- `m720` — m.720: 3. Saklama yükümü
+- `m721` — m.721: 4. Sakat protesto
+- `m722` — m.722: 5. Protesto düzenlenmesi gerekmeyen hâller
+- `m723` — m.723: III - İhbar zorunluluğu
+- `m724` — m.724: IV - Teselsül
+- `m725` — m.725: 1. Hamilin hakkı
+- `m726` — m.726: 2. Ödeyen kişinin hakkı
+- `m727` — m.727: 1. Genel olarak
+- `m728` — m.728: 2. Kısmi kabul hâlinde
+- `m729` — m.729: VII - Retret
+- `m730` — m.730: 1. Genel olarak
+- `m731` — m.731: 2. Mücbir sebepler
+- `m732` — m.732: B) Sebepsiz zenginleşme
+- `m733` — m.733: C) Poliçe karşılığının devri
+- `m734` — m.734: I - Genel hükümler
+- `m735` — m.735: 1. Şartlar, hamilin durumu
+- `m736` — m.736: 2. Şekil
+- `m737` — m.737: 3. Araya girerek kabul edenin sorumluluğu
+- `m738` — m.738: 1. Şartları
+- `m739` — m.739: 2. Hamilin ibraz yükümlülüğü
+- `m740` — m.740: 3. Reddin sonucu
+- `m741` — m.741: 4. Makbuz
+- `m742` — m.742: fazla olması hâli
+- `m743` — m.743: I - İsteme hakkı
+- `m744` — m.744: II - Nüshalar arasındaki ilişki
+- `m745` — m.745: III - Kabul şerhi
+- `m746` — m.746: I - Şekil ve hükümleri
+- `m747` — m.747: II - Senet aslının teslimi
+- `m748` — m.748: A) Senet metnindeki değişiklikler
+- `m749` — m.749: I - Süreler
+- `m750` — m.750: 1. Sebepleri
+- `m751` — m.751: 2. Hükümleri
+- `m752` — m.752: 1. Tatil günleri
+- `m753` — m.753: 2. Sürenin hesaplanması
+- `m754` — m.754: 3. Atıfet süreleri
+- `m755` — m.755: yer
+- `m756` — m.756: E) İmzalar
+- `m757` — m.757: I - Önleyici önlemler
+- `m758` — m.758: II - Poliçeyi eline geçiren kişinin bilinmesi
+- `m759` — m.759: 1. Dilekçe sahibinin yükümlülükleri
+- `m760` — m.760: a) İçeriği
+- `m761` — m.761: b) Süreler
+- `m762` — m.762: c) İlan
+- `m763` — m.763: IV - İade davası
+- `m764` — m.764: V - İptal kararı
+- `m765` — m.765: VI - Teminat
+- `m766` — m.766: A) Ehliyet
+- `m767` — m.767: I - Genel olarak
+- `m768` — m.768: ilişkin işlemler
+- `m769` — m.769: III - Başvurma hakkı
+- `m770` — m.770: I - Genel olarak
+- `m771` — m.771: II - Kısmi kabul ve ödeme
+- `m772` — m.772: III - Ödeme
+- `m773` — m.773: IV - Sebepsiz zenginleşmeden doğan haklar
+- `m774` — m.774: V - Karşılığın hamile geçmesi
+- `m775` — m.775: VI - İptal kararı
+- `m776` — m.776: A) Unsurlar
+- `m777` — m.777: B) Unsurların bulunmaması
+- `m778` — m.778: C) Uygulanacak hükümler
+- `m779` — m.779: D) Düzenleyenin sorumluluğu
+- `m780` — m.780: I - Unsurlar
+- `m781` — m.781: II - Unsurların bulunmaması
+- `m782` — m.782: 1. Muhatap olma ehliyeti
+- `m783` — m.783: 2. Karşılık
+- `m784` — m.784: II - Kabul yasağı
+- `m785` — m.785: III - Kimin lehine çekilebileceği
+- `m786` — m.786: IV - Faiz şartı
+- `m787` — m.787: V - Adresli ve yerleşme yerli çek
+- `m788` — m.788: A) Devredilebilirlik
+- `m789` — m.789: I - Genel olarak
+- `m790` — m.790: II - Hak sahipliğini ispat görevi
+- `m791` — m.791: ciro
+- `m792` — m.792: C) Elden çıkan çek
+- `m793` — m.793: sonraki ciro
+- `m794` — m.794: I - Aval
+- `m795` — m.795: II - Muacceliyet
+- `m796` — m.796: 1. Genel olarak
+- `m797` — m.797: 2. Takvim farklılığı
+- `m798` — m.798: 3. Takas odası
+- `m799` — m.799: 1. Genel olarak
+- `m800` — m.800: 2. Özel hâller
+- `m801` — m.801: V - Ciroların incelenmesi
+- `m802` — m.802: VI - Yabancı ülke parasıyla ödenecek çek
+- `m803` — m.803: 1. Şekil ve şartları
+- `m804` — m.804: 2. Hükümleri
+- `m805` — m.805: 1. Genel olarak
+- `m806` — m.806: a) İflas hâlinde
+- `m807` — m.807: b) Hesaba geçirilmeme hâlinde
+- `m808` — m.808: I - Hamilin başvurma hakları
+- `m809` — m.809: II - Protesto
+- `m810` — m.810: III - Başvurma hakkının kapsamı
+- `m811` — m.811: IV - Mücbir sebepler
+- `m812` — m.812: A) Sahte veya tahrif edilmiş çek
+- `m813` — m.813: B) Çekin birden fazla nüsha olarak düzenlenmesi
+- `m814` — m.814: C) Zamanaşımı[99]
+- `m815` — m.815: D) Bankanın tanımı
+- `m816` — m.816: I - Tatil günleri
+- `m817` — m.817: II - Sürelerin hesabı
+- `m818` — m.818: F) Uygulanacak hükümler
+- `m819` — m.819: A) Muhatap olma ehliyeti
+- `m820` — m.820: B) Şekil ve süreler
+- `m821` — m.821: I - Düzenlenme yeri kanunu
+- `m822` — m.822: II - Ödeme yeri hukuku
+- `m823` — m.823: III - Yerleşim yeri hukuku
+- `m824` — m.824: I - Tanımı
+- `m825` — m.825: II - Borçlunun def’ileri
+- `m826` — m.826: 1. Genel olarak
+- `m827` — m.827: 2. Kabul zorunluluğunun bulunmaması
+- `m828` — m.828: 3. Kabulün hükümleri
+- `m829` — m.829: 4. İcrada uygulanmayacak hükümler
+- `m830` — m.830: II - Emre yazılı ödeme vaatleri
+- `m831` — m.831: C) Cirosu kabil olan diğer senetler
+- `m832` — m.832: I - Genel olarak
+- `m833` — m.833: II - İstisnalar
+- `m834` — m.834: 1. Makbuz senedi
+- `m835` — m.835: 2. Varant
+- `m836` — m.836: 3. Defter
+- `m837` — m.837: 4. Kısmi senet
+- `m838` — m.838: 1. Genel olarak
+- `m839` — m.839: 2. Hükümleri
+- `m840` — m.840: 3. Varantın cirosu
+- `m841` — m.841: I - Yapılamayacak işlemler
+- `m842` — m.842: 1. Genel olarak
+- `m843` — m.843: 2. Kısmen geri alma
+- `m844` — m.844: 1. Şartlar
+- `m845` — m.845: 2. Satış bedeli
+- `m846` — m.846: 3. Başvurma hakkı
+- `m847` — m.847: 4. Sigorta
+- `m848` — m.848: D) Zamanaşımı
+- `m849` — m.849: E) Senetlerin zıyaı
+- `m850` — m.850: A) Taşıyıcı
+- `m851` — m.851: B) Hükümlerin uygulama alanı
+- `m852` — m.852: I- Kural
+- `m853` — m.853: II- Özel hükümlerin sorumluluğu etkilememesi
+- `m854` — m.854: ait hükümlerin geçersizliği
+- `m855` — m.855: E) Zamanaşımı
+- `m856` — m.856: I - Taşıma senedi
+- `m857` — m.857: II - Taşıma senedinin içeriği
+- `m858` — m.858: III - Taşıma senedinin ispat gücü
+- `m859` — m.859: IV - Yük senedi
+- `m860` — m.860: V - Refakat belgeleri
+- `m861` — m.861: VI - Tehlikeli eşya
+- `m862` — m.862: VII - Ambalaj ve işaret
+- `m863` — m.863: VIII - Yükleme ve boşaltma
+- `m864` — m.864: sorumluluğu
+- `m865` — m.865: X - Gönderen tarafından fesih
+- `m866` — m.866: XI - Kısmi taşımayı istem hakkı
+- `m867` — m.867: taşıyıcının hakları
+- `m868` — m.868: XIII - Emir, talimat ve tasarruflar
+- `m869` — m.869: XIV - Taşıma ve teslim engelleri
+- `m870` — m.870: ödenmesi
+- `m871` — m.871: XVI - Gönderilenin hakları ve ödeme borcu
+- `m872` — m.872: XVII - Ödemeli teslim
+- `m873` — m.873: XVIII - Taşıma süresi
+- `m874` — m.874: XIX - Zıya karinesi
+- `m875` — m.875: zarardan sorumluluk
+- `m876` — m.876: a) Taşıyıcının özeni
+- `m877` — m.877: b) Araç arızası ve kiraya verenin kusuru
+- `m878` — m.878: 2. Özel hâller
+- `m879` — m.879: III - Yardımcıların kusuru
+- `m880` — m.880: IV - Tazminatta esas alınacak değer
+- `m881` — m.881: V- Zarar saptama giderleri
+- `m882` — m.882: VI - Sorumluluk sınırları
+- `m883` — m.883: VII - Diğer giderlerin tazmini
+- `m884` — m.884: yüksek tutarı
+- `m885` — m.885: IX - Sözleşme dışı istemler
+- `m886` — m.886: X - Sorumluluğu sınırlama hakkının kaybı
+- `m887` — m.887: XI - Yardımcı kişilerin sorumluluğu
+- `m888` — m.888: XII - Fiilî taşıyıcı
+- `m889` — m.889: XIII -Bildirim
+- `m890` — m.890: XIV - Yetkili mahkeme
+- `m891` — m.891: XV - Hapis hakkı
+- `m892` — m.892: XVI - Birden çok taşıyıcı
+- `m893` — m.893: XVII - Birden çok hapis hakkının sırası
+- `m894` — m.894: A) Uygulanacak hükümler
+- `m895` — m.895: B) Taşıyıcının yükümlülükleri
+- `m896` — m.896: belgeleri, bildirim ve bilgi verme yükümlülükleri
+- `m897` — m.897: D) Gönderenin özel hâllerde sorumluluğu
+- `m898` — m.898: E) Sorumluluktan kurtulma sebepleri
+- `m899` — m.899: F) Sorumluluk sınırı
+- `m900` — m.900: G) Bildirim
+- `m901` — m.901: H) Sorumluluğu sınırlama hakkının kaybı
+- `m902` — m.902: A) Sözleşme
+- `m903` — m.903: B) Bilinen zarar yeri
+- `m904` — m.904: C) Bildirim ve zamanaşımı
+- `m905` — m.905: D) Taşınma eşyasının taşıması
+- `m906` — m.906: A) Kurallara uyma zorunluluğu
+- `m907` — m.907: B) Seferin yapılamaması
+- `m908` — m.908: I - Hareketin gecikmesi
+- `m909` — m.909: 1. Yol değiştirme
+- `m910` — m.910: 2. Zorunlu sebepler
+- `m911` — m.911: D) Seferin duraklaması
+- `m912` — m.912: I - Taşıyıcının sorumluluğu
+- `m913` — m.913: II- Taşıyıcının hapis hakkı
+- `m914` — m.914: F) Taşıyıcının sorumluluğu
+- `m915` — m.915: G) Yolcunun ölümü
+- `m916` — m.916: H) Yönetmelik
+- `m917` — m.917: A) Taşıma komisyonculuğu sözleşmesi
+- `m918` — m.918: I - Eşyanın taşıtılması
+- `m919` — m.919: II - Bildirme yükümlülüğü
+- `m920` — m.920: III - Ücretin muacceliyeti
+- `m921` — m.921: IV - Kesin ücret
+- `m922` — m.922: V - Gönderenin alacakları
+- `m923` — m.923: VI - Hapis hakkı
+- `m924` — m.924: VII - Sonraki komisyoncu
+- `m925` — m.925: VIII - Halefiyet
+- `m926` — m.926: alması
+- `m927` — m.927: X - Toplama yük
+- `m928` — m.928: I - Komisyoncunun sorumluluğu
+- `m929` — m.929: II - Yardımcıların kusuru
+- `m930` — m.930: D) Zamanaşımı
+- `m931` — m.931: I- Gemi, ticaret gemisi
+- `m932` — m.932: II- Denize, yola ve yüke elverişli gemi
+- `m933` — m.933: gemi
+- `m934` — m.934: IV- Gemi adamları
+- `m935` — m.935: B) Hükümlerin uygulama alanı
+- `m936` — m.936: I- Genel olarak
+- `m937` — m.937: uygulanacak olanlar
+- `m938` — m.938: I- Seçme serbestisi
+- `m939` — m.939: II- Gövde üzerine yazılma zorunluluğu
+- `m940` — m.940: I- Türk Bayrağını çekme hakkı ve yükümlülüğü
+- `m941` — m.941: II- İstisnaları
+- `m942` — m.942: III- Türk Bayrağı çekme hakkının kaybedilmesi
+- `m943` — m.943: 1. Gemi tasdiknamesi
+- `m944` — m.944: 2. Bayrak şahadetnamesi
+- `m945` — m.945: 3. Muaf olma
+- `m946` — m.946: C) Geminin bağlama limanı
+- `m947` — m.947: 1. Kanuna aykırı şekilde bayrak çekme
+- `m948` — m.948: şahadetname almadan ve gemide bulundurmadan bayrak çekme
+- `m949` — m.949: ve limanda bayrak çekmemek
+- `m950` — m.950: yazılmaması
+- `m951` — m.951: 1. Kusur
+- `m952` — m.952: 2. Suçun işlendiği yer ve işleyenin vatandaşlığı
+- `m953` — m.953: E) Yönetmelik[100]
+- `m954` — m.954: I- Sicil müdürlükleri ve bölgeleri
+- `m955` — m.955: II- Yetkili sicil müdürlüğü
+- `m956` — m.956: III- Tescili caiz gemiler
+- `m957` — m.957: IV- Tescili zorunlu gemiler
+- `m958` — m.958: V- Tescili caiz olmayan gemiler
+- `m959` — m.959: 1. Şekli
+- `m960` — m.960: 2. İçeriği
+- `m961` — m.961: a) Genel olarak
+- `m962` — m.962: b) Yabancı sicile kayıtlı gemiler için
+- `m963` — m.963: 1. Tescil edilecek hususlar
+- `m964` — m.964: 2. Değişiklikler
+- `m965` — m.965: I- İstem üzerine
+- `m966` — m.966: 1. Genel şartları
+- `m967` — m.967: 2. Özel hâller
+- `m968` — m.968: I- İçeriği
+- `m969` — m.969: II- Yeniden düzenlenmesi
+- `m970` — m.970: III- Değişiklikler
+- `m971` — m.971: IV- İbraz zorunluluğu
+- `m972` — m.972: E) Sicil işlemlerini yaptırmaya davet
+- `m973` — m.973: I- Sicilin açıklığı
+- `m974` — m.974: II- Sicil karineleri
+- `m975` — m.975: hâle getirilmesi
+- `m976` — m.976: IV- İtirazlar
+- `m977` — m.977: 1. Verilebilecekleri hâller
+- `m978` — m.978: 2. Verilmesi
+- `m979` — m.979: 3. Sağladığı hak
+- `m980` — m.980: 4. Hükümden düşmesi
+- `m981` — m.981: 5. Silinmesi
+- `m982` — m.982: VI- İtiraz veya şerhin kalkması
+- `m983` — m.983: VII- Sicile güven ilkesi
+- `m984` — m.984: G) Zamanaşımı
+- `m985` — m.985: H) Kayıt giderleri
+- `m986` — m.986: I- Genel olarak
+- `m987` — m.987: a) Şekli
+- `m988` — m.988: b) İçeriği
+- `m989` — m.989: a) Tescil edilecek hususlar
+- `m990` — m.990: b) Değişiklikler
+- `m991` — m.991: c) Hükümleri
+- `m992` — m.992: d) Silme
+- `m993` — m.993: J) Sicil müdürlüğünün kararlarına itiraz
+- `m994` — m.994: K) Yönetmelik[101]
+- `m995` — m.995: L) Türk Uluslararası Gemi Sicili
+- `m996` — m.996: A) Sicile kayıtlı gemilere
+- `m997` — m.997: B) Sicile kayıtlı olmayan gemilere
+- `m998` — m.998: 1. Sahiplenme
+- `m999` — m.999: 2. Olağan zamanaşımı
+- `m1000` — m.1000: 3. Olağanüstü zamanaşımı
+- `m1001` — m.1001: 1. Devrin şekli
+- `m1002` — m.1002: 2. Devrin kapsamı
+- `m1003` — m.1003: I- Geminin zıyaı
+- `m1004` — m.1004: II- Terk
+- `m1005` — m.1005: III- Zamanaşımı
+- `m1006` — m.1006: 1. Aslen
+- `m1007` — m.1007: a) Devir yoluyla
+- `m1008` — m.1008: b) İştirak payının bırakılması yoluyla
+- `m1009` — m.1009: II- Zıyaı
+- `m1010` — m.1010: kaydolunmayan yapılar ve yapı payları
+- `m1011` — m.1011: kaydolunan yapılar ve yapı payları
+- `m1012` — m.1012: iştirak payının rehni
+- `m1013` — m.1013: I- Tersane sahibinin ipotek hakkı
+- `m1014` — m.1014: 1. Niteliği
+- `m1015` — m.1015: 2. Kurulması
+- `m1016` — m.1016: 3. Sicile geçirilecek hususlar
+- `m1017` — m.1017: 4. İpoteğin derecesi
+- `m1018` — m.1018: a) Genel olarak
+- `m1019` — m.1019: b) Faizler
+- `m1020` — m.1020: eklenti, gemi yerine geçen satış veya kamulaştırma bedeli ve tazminat istemleri
+- `m1021` — m.1021: gemi veya gemi payı
+- `m1022` — m.1022: aa) Kural
+- `m1023` — m.1023: bb) Sigortacının yapacağı ödemeler
+- `m1024` — m.1024: aaa) Bildirim yükümü
+- `m1025` — m.1025: bbb) Birden çok sigortacının varlığında
+- `m1026` — m.1026: değiştirmesi
+- `m1027` — m.1027: dd) Sigortacının borcundan kurtulması
+- `m1028` — m.1028: ee) İpoteğin ödeyen sigortacıya geçmesi
+- `m1029` — m.1029: etmek zorunluluğu
+- `m1030` — m.1030: aaa) Gemi maliki aleyhine
+- `m1031` — m.1031: bbb) Üçüncü kişiler aleyhine
+- `m1032` — m.1032: aaa) Def’ide bulunma hakkı
+- `m1033` — m.1033: bulunma hakkı
+- `m1034` — m.1034: ccc) Malike temsilci atanması
+- `m1035` — m.1035: aa) Gemi malikinin borcu ödeme hakkı
+- `m1036` — m.1036: bb) Alacağın malike geçmesi
+- `m1037` — m.1037: istem hakkı
+- `m1038` — m.1038: aa) Genel olarak
+- `m1039` — m.1039: bb) İtiraz ve def’iler
+- `m1040` — m.1040: cc) Devri genel hükümlere tabi alacaklar
+- `m1041` — m.1041: aa) İpoteğin içeriğinin değiştirilmesi
+- `m1042` — m.1042: bb) İpoteğin derecesinin değiştirilmesi
+- `m1043` — m.1043: alacağın konulması
+- `m1044` — m.1044: aaa) Alacağın düşmesi
+- `m1045` — m.1045: bbb) Alacaklı ve malik sıfatlarının birleşmesi
+- `m1046` — m.1046: alacaklıya ödemede bulunması
+- `m1047` — m.1047: borçluya geçmesi
+- `m1048` — m.1048: olduğu istem hakkının zamanaşımına uğraması
+- `m1049` — m.1049: aaa) Tarafların anlaşması
+- `m1050` — m.1050: bbb) Alacaklının feragati
+- `m1051` — m.1051: ccc) İpoteğin süresinin dolması
+- `m1052` — m.1052: aaa) Alacaklının belli olmaması hâlinde
+- `m1053` — m.1053: bbb) Paranın tevdii hâlinde
+- `m1054` — m.1054: 1. Konusu
+- `m1055` — m.1055: 2. Kurulması
+- `m1056` — m.1056: 3. Kapsamı
+- `m1057` — m.1057: 4. Derecesi
+- `m1058` — m.1058: 5. Uygulanacak hükümler
+- `m1059` — m.1059: A) Kurulması
+- `m1060` — m.1060: B) Uygulanacak hükümler
+- `m1061` — m.1061: I- Tanımı
+- `m1062` — m.1062: sorumluluğu
+- `m1063` — m.1063: III- Yetkili mahkeme
+- `m1064` — m.1064: I- Tanımı
+- `m1065` — m.1065: II- İştirakin tescili
+- `m1066` — m.1066: III- Paydaş donatanlar arasındaki ilişkiler
+- `m1067` — m.1067: 1. Kararlar
+- `m1068` — m.1068: a) Atanması ve görevden alınması
+- `m1069` — m.1069: b) Yönetim yetkisi
+- `m1070` — m.1070: aa) Kapsamı
+- `m1071` — m.1071: bb) Hükümleri
+- `m1072` — m.1072: cc) Sınırlandırılması
+- `m1073` — m.1073: aa) Özen yükümlülüğü
+- `m1074` — m.1074: yükümlülüğü
+- `m1075` — m.1075: cc) Bilgi ve hesap verme yükümlülüğü
+- `m1076` — m.1076: V- Kazanca ve zarara katılma
+- `m1077` — m.1077: VI- Giderlere katılma
+- `m1078` — m.1078: VII- Paydaş donatanların şahsında değişiklik
+- `m1079` — m.1079: VIII- Paydaş donatan olan kaptan
+- `m1080` — m.1080: 1. İştirakin borçlarından dolayı üçüncü kişilere karşı sorumluluğu
+- `m1081` — m.1081: hâlinde
+- `m1082` — m.1082: a) Fesih kararı
+- `m1083` — m.1083: b) Çıkmak isteyen ortağın fesih istemi
+- `m1084` — m.1084: c) İştirakin iflası
+- `m1085` — m.1085: 2. Sona ermeyi gerektirmeyen hâller
+- `m1086` — m.1086: XI- Tasfiye
+- `m1087` — m.1087: XII- Yetkili mahkeme
+- `m1088` — m.1088: A) özen yükümlülüğü
+- `m1089` — m.1089: B) Sorumluluğu
+- `m1090` — m.1090: 1. Geminin denize ve yola elverişli olup olmadığına dikkat etme
+- `m1091` — m.1091: olup olmadığına dikkat etme
+- `m1092` — m.1092: II- Yabancı mevzuata uyma
+- `m1093` — m.1093: III- Yola çıkma
+- `m1094` — m.1094: IV- Gemide hazır bulunma
+- `m1095` — m.1095: V- Kaptanın gemi zabitlerine danışması
+- `m1096` — m.1096: 1. Tutma yükümlülüğü
+- `m1097` — m.1097: 2. İçeriği
+- `m1098` — m.1098: 1. Düzenlenmesi istemine yetkili olanlar
+- `m1099` — m.1099: 2. Tespit edilecek konular
+- `m1100` — m.1100: 3. Usul
+- `m1101` — m.1101: 4. Tutanağın aslının saklanması
+- `m1102` — m.1102: VIII- Donatanın menfaatlerini koruma
+- `m1103` — m.1103: a) Gemi bağlama limanında bulunduğu sırada
+- `m1104` — m.1104: sırada
+- `m1105` — m.1105: c) Kredi işlemleri
+- `m1106` — m.1106: 2. Temsil yetkisinin sınırlandırılması
+- `m1107` — m.1107: kaldırılması
+- `m1108` — m.1108: 4. Kaptanın vekâletsiz iş görmesi
+- `m1109` — m.1109: doğan sorumluluğu
+- `m1110` — m.1110: 6. Kaptanın donatana karşı hak ve yükümlülükleri
+- `m1111` — m.1111: yasağı
+- `m1112` — m.1112: 1. Genel olarak
+- `m1113` — m.1113: 2. Rotadan sapma
+- `m1114` — m.1114: a) Genel olarak
+- `m1115` — m.1115: b) Müşterek avarya hâlinde
+- `m1116` — m.1116: c) Diğer hâllerde
+- `m1117` — m.1117: d) Kaptanın işlemlerinin donatanı bağlaması
+- `m1118` — m.1118: 4. Dış ilişkide işlemlerin geçerliği
+- `m1119` — m.1119: A) Tanımı ve türleri
+- `m1120` — m.1120: B) Gemi kira senedi
+- `m1121` — m.1121: C) Sicile şerh
+- `m1122` — m.1122: I- Geminin kullanılmasından doğan istemler
+- `m1123` — m.1123: II- Geminin teslimi
+- `m1124` — m.1124: III- Giderler
+- `m1125` — m.1125: IV- Gemiyi kullanma hakkı
+- `m1126` — m.1126: V- Sigorta
+- `m1127` — m.1127: VI- Gemi adamlarının çalıştırılması
+- `m1128` — m.1128: VII- Kira ödeme borcu ve teminatı
+- `m1129` — m.1129: VIII- Geminin iadesi
+- `m1130` — m.1130: E) Uygulanacak hükümler
+- `m1131` — m.1131: A) Tanımı
+- `m1132` — m.1132: B) Zaman çarter partisi
+- `m1133` — m.1133: I- Tahsis edenin borçları
+- `m1134` — m.1134: II- Geminin ticari yönetimi
+- `m1135` — m.1135: III- Giderler
+- `m1136` — m.1136: IV- Ücret ödeme borcu ve teminatı
+- `m1137` — m.1137: iade yükümlülüğü
+- `m1138` — m.1138: A) Navlun sözleşmesinin türleri
+- `m1139` — m.1139: B) Yolculuk çarter partisi
+- `m1140` — m.1140: C) Kamaralar
+- `m1141` — m.1141: elverişli bulundurma yükümlülüğü
+- `m1142` — m.1142: I- Demirleme yeri
+- `m1143` — m.1143: II- Yükleme giderleri
+- `m1144` — m.1144: 1. Kararlaştırılandan başka eşya
+- `m1145` — m.1145: a) Eşya hakkında
+- `m1146` — m.1146: b) Caiz olmayan eşya ve yükleme hakkında
+- `m1147` — m.1147: c) Gizlice yüklenen eşya hakkında
+- `m1148` — m.1148: d) Tehlikeli eşya hakkında
+- `m1149` — m.1149: 3. Bilgi
+- `m1150` — m.1150: IV- Başka gemiye yükleme ve aktarma
+- `m1151` — m.1151: V- Güverteye konacak eşya
+- `m1152` — m.1152: 1. Hazırlık bildirimi
+- `m1153` — m.1153: 2. Yükleme süresi
+- `m1154` — m.1154: 3. Sürastarya süresi
+- `m1155` — m.1155: 4. Sürastarya parası
+- `m1156` — m.1156: 5. Yükleme ve sürastarya sürelerinin hesabı
+- `m1157` — m.1157: 6. Hızlandırma primi
+- `m1158` — m.1158: feshi
+- `m1159` — m.1159: 1. Yüklemenin hiç yapılmaması
+- `m1160` — m.1160: 2. Eksik yükleme
+- `m1161` — m.1161: 1. Birden çok yükleten
+- `m1162` — m.1162: 2. Birden çok taşıtan
+- `m1163` — m.1163: 1. Yükleme anı
+- `m1164` — m.1164: 2. Taşıtanın sözleşmeyi feshetmesi
+- `m1165` — m.1165: XI- Belgeleri verme yükümlülüğü
+- `m1166` — m.1166: I- Demirleme yeri
+- `m1167` — m.1167: II- Boşaltma giderleri
+- `m1168` — m.1168: 1. Hazırlık bildirimi
+- `m1169` — m.1169: 2. Boşaltma süresi
+- `m1170` — m.1170: 3. Sürastarya süresi
+- `m1171` — m.1171: 4. Sürastarya parası
+- `m1172` — m.1172: hesabı
+- `m1173` — m.1173: 6. Hızlandırma primi
+- `m1174` — m.1174: IV- Boşaltmanın hiç veya süresinde yapılmaması
+- `m1175` — m.1175: V- Kısmi çarter sözleşmelerinde
+- `m1176` — m.1176: 1. Boşaltma işleri
+- `m1177` — m.1177: kırkambar sözleşmeleri
+- `m1178` — m.1178: I- Genel olarak
+- `m1179` — m.1179: 1. Taşıyana yüklenemeyecek sebep
+- `m1180` — m.1180: 2. Teknik kusur ve yangın
+- `m1181` — m.1181: 3. Denizde kurtarma
+- `m1182` — m.1182: ve uygun illiyet bağı karinelerinden yararlandığı hâller
+- `m1183` — m.1183: IV- Sebeplerin birleşmesi
+- `m1184` — m.1184: 1. İnceleme
+- `m1185` — m.1185: 2. Bildirim
+- `m1186` — m.1186: 1. Sorumluluk sınırları
+- `m1187` — m.1187: kaybı
+- `m1188` — m.1188: 1. Hak düşürücü süre
+- `m1189` — m.1189: hakkının kaybedilmesi
+- `m1190` — m.1190: VIII- Sözleşme dışı istemler
+- `m1191` — m.1191: 1. Genel olarak
+- `m1192` — m.1192: 2. Sorumsuzluk şartı
+- `m1193` — m.1193: a) ölçü, tartı veya sayı üzerine navlun
+- `m1194` — m.1194: b) Zaman üzerine navlun
+- `m1195` — m.1195: c) Navlun kararlaştırılmamışsa
+- `m1196` — m.1196: d) Navlun dışında kalan prim ve giderler
+- `m1197` — m.1197: 2. Navlunun muacceliyeti
+- `m1198` — m.1198: 3. Eşyanın navlun yerine bırakılması
+- `m1199` — m.1199: 4. Zıyaa uğrayan eşyanın durumu
+- `m1200` — m.1200: 5. Navlun borçlusu
+- `m1201` — m.1201: 1. Genel olarak
+- `m1202` — m.1202: 2. Çekişmeli tutarın yatırılması ve teminat
+- `m1203` — m.1203: 1. Ödeme yükümlülüğünün doğması
+- `m1204` — m.1204: 2. Gönderilene karşı hapis hakkının kullanılması
+- `m1205` — m.1205: a) Eşyanın teslimi hâlinde
+- `m1206` — m.1206: b) Hapis hakkının paraya çevrilmesi hâlinde
+- `m1207` — m.1207: hâlinde
+- `m1208` — m.1208: A) Kusur sorumluluğu
+- `m1209` — m.1209: 1. Yolculuk başlamadan önce
+- `m1210` — m.1210: a) Mesafe navlunu
+- `m1211` — m.1211: b) Kaptanın yükümlülükleri
+- `m1212` — m.1212: 3. Başka gemiye yükleme ve aktarma
+- `m1213` — m.1213: 4. Geminin denize elverişsiz hâle gelmesi
+- `m1214` — m.1214: a) Eşya sözleşmede ferden belirlenmişse
+- `m1215` — m.1215: belirlenmişse
+- `m1216` — m.1216: a) Eşyanın tamamının zayi olması
+- `m1217` — m.1217: b) Eşyanın bir kısmının zayi olması
+- `m1218` — m.1218: I- Taraflara fesih hakkı veren hâl
+- `m1219` — m.1219: engeller
+- `m1220` — m.1220: sapması
+- `m1221` — m.1221: gerekmesi
+- `m1222` — m.1222: III- Diğer sebeplerin etkisi
+- `m1223` — m.1223: kişinin fesih hakkı
+- `m1224` — m.1224: 1. Feshin bildirimi
+- `m1225` — m.1225: a) Sözleşme yolculuk başlamadan önce feshedilmişse
+- `m1226` — m.1226: feshedilmişse
+- `m1227` — m.1227: C) Birden çok yolculuğun özellikleri
+- `m1228` — m.1228: I- Tanımı, türleri ve düzenlenmesi
+- `m1229` — m.1229: II - İçeriği
+- `m1230` — m.1230: aa) Genel olarak
+- `m1231` — m.1231: bb) Birden çok konişmento hamilinin başvurusu
+- `m1232` — m.1232: cc) Yükletenin talimatı
+- `m1233` — m.1233: yüzünden hükümden düşmesi
+- `m1234` — m.1234: aa) Genel olarak
+- `m1235` — m.1235: bb) Birden çok konişmento hamili
+- `m1236` — m.1236: eşyanın teslimi
+- `m1237` — m.1237: a) Hukuki ilişkiyi ispat
+- `m1238` — m.1238: b) Taşıyanı ispat
+- `m1239` — m.1239: koli veya parça adedini, ağırlık ve miktarını ispat
+- `m1240` — m.1240: d) Navlunu ispat
+- `m1241` — m.1241: e) Yükleten tarafından verilen garantiler
+- `m1242` — m.1242: B) Diğer denizde taşıma senetleri
+- `m1243` — m.1243: A) Genel olarak
+- `m1244` — m.1244: B) İstisnalar
+- `m1245` — m.1245: C) Yolculuk çarteri sözleşmesi
+- `m1246` — m.1246: A) Süre
+- `m1247` — m.1247: A) Tanımı
+- `m1248` — m.1248: B) Taşıyan ve fiilî taşıyan
+- `m1249` — m.1249: C) Yolcu
+- `m1250` — m.1250: D) Bagaj
+- `m1251` — m.1251: I- Kaptanın talimatına uyma
+- `m1252` — m.1252: II- Bagaj hakkında doğru bilgi verme yükümlülüğü
+- `m1253` — m.1253: III- Gemiye zamanında gelmek
+- `m1254` — m.1254: F) Taşıyanın hapis hakkı
+- `m1255` — m.1255: G) Ölen yolcunun bagajı
+- `m1256` — m.1256: I- Taşıyanın sorumluluğu
+- `m1257` — m.1257: II- Fiilî taşıyanın sorumluluğu
+- `m1258` — m.1258: III- Taşıma süresi
+- `m1259` — m.1259: IV- Zorunlu sigorta
+- `m1260` — m.1260: V- Değerli eşya
+- `m1261` — m.1261: VI- Birlikte kusur
+- `m1262` — m.1262: sınırı
+- `m1263` — m.1263: doğan sorumluluğun sınırı
+- `m1264` — m.1264: hükümler
+- `m1265` — m.1265: sorumluluk sınırları
+- `m1266` — m.1266: XI- İstemlerin birleşmesi
+- `m1267` — m.1267: kaybı
+- `m1268` — m.1268: XIII- İstemlerin dayanağı
+- `m1269` — m.1269: bildirimi
+- `m1270` — m.1270: XV- Zamanaşımı
+- `m1271` — m.1271: XVI- Emredici hükümler
+- `m1272` — m.1272: I- Tanım
+- `m1273` — m.1273: II- Uygulanacak kurallar
+- `m1274` — m.1274: I- Garame paylarının borçluları
+- `m1275` — m.1275: 1. Genel olarak
+- `m1276` — m.1276: 2. Gemiye düşen garame payı için teminat
+- `m1277` — m.1277: 3. Hapis hakkının kullanılması
+- `m1278` — m.1278: 1. Yaptırma yükümlülüğü
+- `m1279` — m.1279: 2. Yapılacağı yer
+- `m1280` — m.1280: 3. Dispeççi
+- `m1281` — m.1281: 1. Duruşma
+- `m1282` — m.1282: 2. Dispeçin onaylanması
+- `m1283` — m.1283: 3. Uygulanacak usul hükümleri
+- `m1284` — m.1284: kararın hükmü
+- `m1285` — m.1285: D) Zamanaşımı
+- `m1286` — m.1286: A) Uygulama alanı
+- `m1287` — m.1287: B) Kusursuz çatma
+- `m1288` — m.1288: I- Bir tarafın kusuru
+- `m1289` — m.1289: 1. Eşya zararı
+- `m1290` — m.1290: 2. Bedensel zarar
+- `m1291` — m.1291: III - Kılavuzun kusuru
+- `m1292` — m.1292: D) Dava öncesi delil tespiti
+- `m1293` — m.1293: E) Şekil şartı yokluğu
+- `m1294` — m.1294: F) Karine yokluğu
+- `m1295` — m.1295: donatanın sorumsuzluğu
+- `m1296` — m.1296: H) Saklı tutulan hükümler
+- `m1297` — m.1297: İ) Zamanaşımı
+- `m1298` — m.1298: I- Kurtarma faaliyeti
+- `m1299` — m.1299: II- Diğer hâller
+- `m1300` — m.1300: 1. Sözleşme yapma yetkisi
+- `m1301` — m.1301: 2. Sözleşmenin uyarlanması veya iptali
+- `m1302` — m.1302: 3. Emredici hükümler
+- `m1303` — m.1303: IV- Tarafların yükümlülükleri
+- `m1304` — m.1304: a) İlkeler
+- `m1305` — m.1305: b) Ücretin belirlenmesi
+- `m1306` — m.1306: c) Borçlular
+- `m1307` — m.1307: d) Gönderilenin sorumluluğu
+- `m1308` — m.1308: aa) Tek ücret
+- `m1309` — m.1309: bb) Birden çok kurtaran arasında
+- `m1310` — m.1310: adamlarına verilecek pay
+- `m1311` — m.1311: f) Ücretten mahrumiyet
+- `m1312` — m.1312: 2. Özel tazminat
+- `m1313` — m.1313: 3. Faiz
+- `m1314` — m.1314: 4. Ödeme zamanı ve teminat
+- `m1315` — m.1315: 5. Rehin hakları
+- `m1316` — m.1316: 6. Avans
+- `m1317` — m.1317: I- Kaptanın yükümlülüğü
+- `m1318` — m.1318: II- Ücret
+- `m1319` — m.1319: C) Zamanaşımı
+- `m1320` — m.1320: A) Gemi alacaklısı hakkı veren alacaklar
+- `m1321` — m.1321: I- Kapsamı
+- `m1322` — m.1322: II - Temin ettiği alacaklar
+- `m1323` — m.1323: III- Önceliği
+- `m1324` — m.1324: IV- Sırası
+- `m1325` — m.1325: V- Devri ve intikali
+- `m1326` — m.1326: VI- Düşmesi
+- `m1327` — m.1327: VII- Zamanaşımı
+- `m1328` — m.1328: I- Kural
+- `m1329` — m.1329: II- Yabancılık unsuru taşımayan hâller
+- `m1330` — m.1330: III- Uygulama alanının genişletilmesi
+- `m1331` — m.1331: IV- Sözleşmenin uygulanmayacağı alacaklar
+- `m1332` — m.1332: V- Üçyüz tonilatodan küçük gemiler
+- `m1333` — m.1333: VI- Sondaj işlemi gemileri
+- `m1334` — m.1334: VII- Öncelik
+- `m1335` — m.1335: VIII - Fon kurmadan sorumluluğun sınırlanması
+- `m1336` — m.1336: I - Kural
+- `m1337` — m.1337: II - Yabancılık unsuru taşımayan hâller
+- `m1338` — m.1338: III - Uygulama alanının genişletilmesi
+- `m1339` — m.1339: IV – Davanın ihbarı ve davaya müdahale
+- `m1340` — m.1340: V - Yabancı hukukun uygulanması
+- `m1341` — m.1341: I - Kılavuzlar için sorumluluk sınırı
+- `m1342` — m.1342: II - Kişisel sorumlulukta fon kurulması
+- `m1343` — m.1343: III - Sınırlama hakkını kaldıran kusur
+- `m1344` — m.1344: IV - Kanuni halefiyet
+- `m1345` — m.1345: V - Alacakların teminatı
+- `m1346` — m.1346: VI - Diğer alacaklılar
+- `m1347` — m.1347: VII - Faiz
+- `m1348` — m.1348: VIII - Görevli ve yetkili mahkeme
+- `m1349` — m.1349: IX - Yargılama ve takip giderleri
+- `m1350` — m.1350: A) Uygulanacak hukuk
+- `m1351` — m.1351: B) Tamamlayıcı hükümler
+- `m1352` — m.1352: 1. Deniz alacakları
+- `m1353` — m.1353: 2. İhtiyati haciz isteyebilme hakkı
+- `m1354` — m.1354: aaa) Türk Bayraklı gemiler
+- `m1355` — m.1355: bbb) Yabancı bayraklı gemiler
+- `m1356` — m.1356: hukuka ilişkin bir anlaşmanın varlığı hâlinde Türk mahkemesinin yetkisi
+- `m1357` — m.1357: bb) Dava açıldıktan sonra
+- `m1358` — m.1358: cc) İtirazlar ve değişiklik istemleri
+- `m1359` — m.1359: b) Esas hakkında
+- `m1360` — m.1360: c) Tenfiz hakkında
+- `m1361` — m.1361: tazminat davası hakkında
+- `m1362` — m.1362: 4. Alacaklı tarafından delil gösterilmesi
+- `m1363` — m.1363: 5. Alacaklı tarafından teminat gösterilmesi
+- `m1364` — m.1364: a) İhtiyati haciz kararının icrası
+- `m1365` — m.1365: b) İhtiyati hacze başlama süresi
+- `m1366` — m.1366: c) Gemiye el konulması ve muhafaza tedbirleri
+- `m1367` — m.1367: d) Geminin seferde olması
+- `m1368` — m.1368: ve işletilmesi
+- `m1369` — m.1369: 7. İhtiyati haciz hakkının kullanılması
+- `m1370` — m.1370: a) Geminin değerinin depo edilmesi
+- `m1371` — m.1371: b) İhtiyati haczin kaldırılması
+- `m1372` — m.1372: c) Tarafların anlaşması
+- `m1373` — m.1373: d) Saklı kalan haklar
+- `m1374` — m.1374: e) Teminatın değiştirilmesi
+- `m1375` — m.1375: haciz
+- `m1376` — m.1376: 10. İhtiyati haczi tamamlayan işlemler
+- `m1377` — m.1377: 1. Fer’ilik ilkesi
+- `m1378` — m.1378: 2. İflas yoluyla takip hakkı
+- `m1379` — m.1379: 3. Diğer takip yolları
+- `m1380` — m.1380: a) Kanuni rehin hakkı sahiplerinin
+- `m1381` — m.1381: b) İpotek sahiplerinin
+- `m1382` — m.1382: 1. Haciz
+- `m1383` — m.1383: 2. Paraya çevirme
+- `m1384` — m.1384: için hazırlıklar
+- `m1385` — m.1385: 4. Artırmanın ilanı
+- `m1386` — m.1386: 5. Vaktinden evvel satış
+- `m1387` — m.1387: 6. Pazarlık suretiyle satış
+- `m1388` — m.1388: 7. Satış ve ihalenin sonucu
+- `m1389` — m.1389: a) İlkeler
+- `m1390` — m.1390: b) Birinci sıra
+- `m1391` — m.1391: c) İkinci sıra
+- `m1392` — m.1392: d) Üçüncü sıra
+- `m1393` — m.1393: e) Dördüncü sıra
+- `m1394` — m.1394: f) Beşinci sıra
+- `m1395` — m.1395: g) Altıncı sıra
+- `m1396` — m.1396: h) Yedinci sıra
+- `m1397` — m.1397: i) Sekizinci sıra
+- `m1398` — m.1398: I - Hapis hakkı için defter tutulması
+- `m1399` — m.1399: II - İlamlı icra
+- `m1400` — m.1400: III - İlamsız icra
+- `m1401` — m.1401: 1. Tanım
+- `m1402` — m.1402: 2. Karşılıklı sigorta
+- `m1403` — m.1403: 3. Reasürans
+- `m1404` — m.1404: 4. Geçerli olmayan sigorta
+- `m1405` — m.1405: 1. Sözleşmenin yapılması sırasında susma
+- `m1406` — m.1406: a) Genel olarak
+- `m1407` — m.1407: b) Talimat bulunmaması
+- `m1408` — m.1408: 3. Sigorta menfaatinin yokluğu
+- `m1409` — m.1409: 4. Sigortanın kapsamı
+- `m1410` — m.1410: 5. Sigorta süresi
+- `m1411` — m.1411: 6. Sigorta dönemi
+- `m1412` — m.1412: ve davranışı
+- `m1413` — m.1413: a) Olağanüstü durumlarda fesih
+- `m1414` — m.1414: b) Sigorta priminin artırılmasında fesih
+- `m1415` — m.1415: c) Kısmi fesih ve cayma
+- `m1416` — m.1416: 9. Tebliğler ve bildirimler
+- `m1417` — m.1417: kalması
+- `m1418` — m.1418: b) Sigortacının iflası
+- `m1419` — m.1419: 11. Prim iadesi
+- `m1420` — m.1420: 12. Zamanaşımı
+- `m1421` — m.1421: aa) Genel olarak
+- `m1422` — m.1422: bb) İmkânsızlık
+- `m1423` — m.1423: b) Aydınlatma yükümlülüğü
+- `m1424` — m.1424: aa) Genel olarak
+- `m1425` — m.1425: bb) İçerik
+- `m1426` — m.1426: d) Giderleri ödeme borcu
+- `m1427` — m.1427: aa) Genel olarak
+- `m1428` — m.1428: bb) Kısmi tazminat ödemeleri
+- `m1429` — m.1429: cc) Rizikonun gerçekleşmesinde kusur
+- `m1430` — m.1430: aa) Genel olarak
+- `m1431` — m.1431: bb) Ödeme zamanı
+- `m1432` — m.1432: cc) Ödeme yeri
+- `m1433` — m.1433: dd) Primin indirilmesi
+- `m1434` — m.1434: ee) Temerrüt
+- `m1435` — m.1435: aaa) Genel olarak
+- `m1436` — m.1436: bbb) Yazılı sorular
+- `m1437` — m.1437: ccc) Bağlantı
+- `m1438` — m.1438: bilinmesi
+- `m1439` — m.1439: eee) Yaptırım
+- `m1440` — m.1440: fff) Caymanın şekli ve süresi
+- `m1441` — m.1441: ggg) Caymanın hükümleri
+- `m1442` — m.1442: hhh) Cayma hakkının düşmesi
+- `m1443` — m.1443: değişiklikleri beyan yükümlülüğü
+- `m1444` — m.1444: aaa) Genel olarak
+- `m1445` — m.1445: bbb) Sigortacının hakları
+- `m1446` — m.1446: dd) Riziko gerçekleştiğinde
+- `m1447` — m.1447: izin verme yükümlülüğü
+- `m1448` — m.1448: rücu haklarını koruma yükümlülüğü
+- `m1449` — m.1449: ihlali
+- `m1450` — m.1450: B) Kanun hükümlerinin uygulama alanı
+- `m1451` — m.1451: hükümler
+- `m1452` — m.1452: D) Koruyucu hükümler
+- `m1453` — m.1453: 1. Genel olarak
+- `m1454` — m.1454: 2. Başkası lehine sigorta
+- `m1455` — m.1455: 3. Müşterek menfaatlerin sigortası
+- `m1456` — m.1456: a) Sınırlı ayni hak
+- `m1457` — m.1457: b) Haciz
+- `m1458` — m.1458: II - Geçmişe etkili sigorta
+- `m1459` — m.1459: 1. Genel olarak
+- `m1460` — m.1460: 2. Sigorta değeri
+- `m1461` — m.1461: 3. Sigorta bedeli
+- `m1462` — m.1462: a) Eksik sigorta
+- `m1463` — m.1463: b) Aşkın sigorta
+- `m1464` — m.1464: c) Takseli sigorta
+- `m1465` — m.1465: aa) Kural
+- `m1466` — m.1466: bb) Müşterek sigorta
+- `m1467` — m.1467: cc) Çifte sigorta
+- `m1468` — m.1468: dd) Kısmi sigorta
+- `m1469` — m.1469: inceleyebilmesi
+- `m1470` — m.1470: değişmesi
+- `m1471` — m.1471: yerde değişiklik yapmama
+- `m1472` — m.1472: VI – Halefiyet
+- `m1473` — m.1473: 1. Sözleşmenin konusu ve kapsamı
+- `m1474` — m.1474: 2. Hukuki koruma
+- `m1475` — m.1475: 3. Bildirim yükümlülüğü
+- `m1476` — m.1476: 4. Sigortacının yardımları
+- `m1477` — m.1477: 5. Kasten neden olma
+- `m1478` — m.1478: 6. Doğrudan dava hakkı
+- `m1479` — m.1479: hakkı
+- `m1480` — m.1480: 8. Takas
+- `m1481` — m.1481: 9. Halefiyet
+- `m1482` — m.1482: 10. Zamanaşımı
+- `m1483` — m.1483: 1. Sözleşme yapma zorunluluğu
+- `m1484` — m.1484: 2. Zarar görenle ilişkide ifa yükümlülüğü
+- `m1485` — m.1485: hükümler
+- `m1486` — m.1486: C) Koruyucu hükümler
+- `m1487` — m.1487: I - Tanım
+- `m1488` — m.1488: II - Tontin
+- `m1489` — m.1489: III - Sözleşmeden cayma
+- `m1490` — m.1490: IV - Hayatı sigorta edilecek kişi
+- `m1491` — m.1491: V - Sigorta değeri
+- `m1492` — m.1492: VI - Doktor incelemesi
+- `m1493` — m.1493: 1. Atanması ve değiştirilmesi
+- `m1494` — m.1494: 2. Lehtar atanmasına ilişkin yorum kuralı
+- `m1495` — m.1495: VIII - Sigorta ettiren lehine hak
+- `m1496` — m.1496: IX - Grup sigortaları
+- `m1497` — m.1497: 1. Yanlış yaş beyanı
+- `m1498` — m.1498: yükümlülüğünün ihlali
+- `m1499` — m.1499: yükümlülüğünün ihlali
+- `m1500` — m.1500: XI - Sigortadan ayrılma
+- `m1501` — m.1501: XII - Ödünç verme
+- `m1502` — m.1502: XIII - Prim ödenmesinden muaf sigorta
+- `m1503` — m.1503: XIV - İntihar
+- `m1504` — m.1504: öldürmesi
+- `m1505` — m.1505: geçmesi
+- `m1506` — m.1506: XVII - Sigortacının iflası
+- `m1507` — m.1507: I - Genel olarak
+- `m1508` — m.1508: II – Tedavi giderleri
+- `m1509` — m.1509: III - Sigortalı
+- `m1510` — m.1510: IV - Uygulanacak hükümler
+- `m1511` — m.1511: I - Sigortanın yaptırılması
+- `m1512` — m.1512: 1. Sigorta teminatı
+- `m1513` — m.1513: 2. Sağlık sigortası teminatları
+- `m1514` — m.1514: III - Sigorta değeri
+- `m1515` — m.1515: IV - Hastalık sigortasında lehtar
+- `m1516` — m.1516: V - Bekleme süresi
+- `m1517` — m.1517: sigorta kapsamında olması
+- `m1518` — m.1518: VII - Bilgi isteme hakkı
+- `m1519` — m.1519: uygulanacak diğer hükümler
+- `m1520` — m.1520: IX - Koruyucu hükümler
+- `m1521` — m.1521: A) Şirket davalarında yargılama usulü
+- `m1522` — m.1522: B) Ölçeklerine göre işletmeler
+- `m1523` — m.1523: C) Ölçeklerine göre sermaye şirketleri
+- `m1524` — m.1524: I - İnternet sitesi
+- `m1525` — m.1525: II - Beyanlar, belgeler ve senetler
+- `m1526` — m.1526: III - Güvenli elektronik imza
+- `m1527` — m.1527: 1. İlkeler
+- `m1528` — m.1528: 2. Uygulama kuralları
+- `m1529` — m.1529: E) Kurumsal yönetim ilkeleri
+- `m1530` — m.1530: ile mal ve hizmet tedarikinde geç ödemenin sonuçları
+- `m1531` — m.1531: kanuniliği
+- `m1532` — m.1532: H) Ticaret sicili harçları
+- `m1533` — m.1533: İ) Yürürlükten kaldırılan hükümler
+- `gecici1` — Geçici m.1
+- `gecici2` — Geçici m.2
+- `gecici3` — Geçici m.3
+- `gecici4` — Geçici m.4
+- `gecici5` — Geçici m.5
+- `gecici6` — Geçici m.6
+- `gecici7` — Geçici m.7
+- `gecici8` — Geçici m.8
+- `gecici9` — Geçici m.9
+- `gecici10` — Geçici m.10
+- `gecici11` — Geçici m.11
+- `gecici12` — Geçici m.12
+- `gecici13` — Geçici m.13
+- `gecici14` — Geçici m.14
+- `gecici15` — Geçici m.15
+- `m1534` — m.1534: Yürürlük[117]
+- `m1535` — m.1535: Yürütme
