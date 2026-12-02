@@ -1,1 +1,490 @@
-[]
+[
+ {
+  "id": "106",
+  "baslik": "YETKİ ALANI DIŞI TAPU İŞLEMLERİ",
+  "sayi": "2018/1 (1780)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "114",
+  "baslik": "YURT DIŞINDA DÜZENLENMİŞ VEKALETNAMELER",
+  "sayi": "2015/5 (1767)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "118",
+  "baslik": "YABANCILARA İLİŞKİN TAPU İŞLEMLERİNDE KİMLİK TESPİTİ",
+  "sayi": "2013/13 (1750)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "122",
+  "baslik": "YABANCI UYRUKLU GERÇEK KİŞİLERİN TAŞINMAZ VE SINIRLI AYNİ HAK EDİNİMİ",
+  "sayi": "2012/12 (1734)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "129",
+  "baslik": "HACİZ İŞLEMLERİ,ŞERH VE BEYAN BELİRTMELERİNİN TESCİLİ İLE VERİ GÜVENLİĞİ",
+  "sayi": "2015/4 (1766)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "131",
+  "baslik": "ZORUNLU DERPREM SİGORTASI",
+  "sayi": "2014/2 (1754)",
+  "kategori": "Genelgeler",
+  "ocr": true,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "137",
+  "baslik": "RET KARARLARI",
+  "sayi": "2013/1 (1738)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "156",
+  "baslik": "VEKALETNAME",
+  "sayi": "2010/7 (1700)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "158",
+  "baslik": "ÜST HAKKI",
+  "sayi": "2010/12 (1705)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "172",
+  "baslik": "\"1- PAYLI (MÜŞTEREK) MÜLKİYETE GÖRE İNTİKAL, 2- 2644 S.K. 26 Md. İPOTEK TESİS VE TESCİL İSTEMİ, 3- SATIŞ VAADİ VE ARSA PAYI KAT KARŞILIĞI İNŞAAT SÖZLEŞMESİ. \"",
+  "sayi": "2009/6 (1677)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "176",
+  "baslik": "VERASET VE İNTİKAL İLİŞİĞİ",
+  "sayi": "2013/9 (1746)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "177",
+  "baslik": "AİLE KONUTU-MAL REJİMLERİ-ÇOCUK MALLARI",
+  "sayi": "2014/4 (1756)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "192",
+  "baslik": "KİMLİK PAYLAŞIM SİSTEMİ (KPS)",
+  "sayi": "2007/11 (1649)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "212",
+  "baslik": "İCRA VE İFLAS KANUNUNDA YAPILAN DEGIŞIKLIKLER",
+  "sayi": "2004/14 (1585)",
+  "kategori": "Genelgeler",
+  "ocr": true,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "253",
+  "baslik": "MİRAS PAYININ DEVRİ VE TAKSİMİ HK.",
+  "sayi": "1478",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "257",
+  "baslik": "İPOTEK KURULACAK GAYRİMENKUL BORÇLUNUN KENDİ MALI OLMADIĞI TAKDİRDE İSTENİLEN İPOTEK IŞLEMİ HK.",
+  "sayi": "1410",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "258",
+  "baslik": "İLK ÖĞRETİM VE EĞİTİM KANUNUN TAPU İDARELERİNİ İLGİLENDİREN MADDELERİ HK.",
+  "sayi": "1367",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "259",
+  "baslik": "MÜŞTEREK MÜLKİYETE AİT KİRA AKDİNİN TAPUYA ŞERHİ HK.",
+  "sayi": "1352",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "594",
+  "baslik": "TAPU SİCİLİ TÜZÜĞÜ",
+  "sayi": "28738",
+  "kategori": "Tüzük",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "985",
+  "baslik": "4072 SAYILI KANUN",
+  "sayi": "1995/6",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1016",
+  "baslik": "TAPU MÜDÜRLÜKLERİNCE DÜZENLENEN RESMÎ SENETLERE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK",
+  "sayi": "27402",
+  "kategori": "Yönetmelikler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1071",
+  "baslik": "TAPU SİCİLİNDE DÜZELTMELERE İLİŞKİN USUL VE ESASLAR HAKKINDA",
+  "sayi": "2016/2 (1770)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1124",
+  "baslik": "4958 SAYILI KANUN",
+  "sayi": "2003/13 (1570)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1129",
+  "baslik": "TAPU SİCİLİNDEKİ BİLGİ VE BELGELERİN VERİLİŞ ESASLARI",
+  "sayi": "2001/11 (1556)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1130",
+  "baslik": "HİSSELİ SATIŞ HAKKINDA",
+  "sayi": "1997/12",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1147",
+  "baslik": "1513 SAYILI ''UYGULAMADA GÖRÜLEN NOKSANLIKLARIN AÇIKLANMASI''KONULU GENELGE",
+  "sayi": "1513",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1149",
+  "baslik": "775 SAYILI KANUNUN 34. MADDESİ HK.",
+  "sayi": "1485",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1222",
+  "baslik": "YABANCI SERMAYELİ ŞİRKETLERDE BÖLGE SORGULAMALARI",
+  "sayi": "2018/6 (1785)",
+  "kategori": "Genelgeler",
+  "ocr": true,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1361",
+  "baslik": "2644 SAYILI TAPU KANUNUNUN 36 NCI MADDESİ KAPSAMINDAKİ ŞİRKETLERİN VE İŞTİRAKLERİN TAŞINMAZ MÜLKİYETİ VE SINIRLI AYNÎ HAK EDİNİMİNE İLİŞKİN YÖNETMELİK",
+  "sayi": "28386",
+  "kategori": "Yönetmelikler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "1965",
+  "baslik": "7139-7143-7144 SAYILI KANUNLAR HK.",
+  "sayi": "1995086",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2182",
+  "baslik": "E-İPOTEK",
+  "sayi": "3041245",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2214",
+  "baslik": "TAPU HARÇLARINDA SÜRELİ İNDİRİM",
+  "sayi": "3415149",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2314",
+  "baslik": "TASTİK ŞERHİ (APOSTİL)",
+  "sayi": "2019/2 (1796)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2378",
+  "baslik": "5403 SAYILI KANUN KAPSAMINDA AİLE MALLARI ORTAKLIĞI",
+  "sayi": "2019/4 (1798)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2391",
+  "baslik": "HİSSE HATALARININ DÜZELTİLMESİ",
+  "sayi": "2019/7 (1801)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2393",
+  "baslik": "ALO 181 ÇAĞRI MERKEZİ",
+  "sayi": "2019/6 (1800)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2396",
+  "baslik": "YABANCI KİMLİK NUMARASI VERİLMESİ VE KİMLİK BİLGİLERİ BEYANI FORMU",
+  "sayi": "2019/11 (1805)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2417",
+  "baslik": "HATALI BLOK VE BAĞIMSIZ BÖLÜM NUMARASI DÜZELTME İŞLEMLERİ",
+  "sayi": "2019/14 (1808)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2426",
+  "baslik": "TARAFLARIN FARKLI BİRİMLERDE BULUNMALARI HALİNDE YAPILACAK TAPU İŞLEMLERİ",
+  "sayi": "2019/16 (1900)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2446",
+  "baslik": "YÜKLENİCİ VE ZANAATKARLARIN KANUNİ İPOTEK HAKKI",
+  "sayi": "2020/1 (1901)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2530",
+  "baslik": "TAPU (...)(1) MÜDÜRLÜKLERİNCE DAİRE DIŞINDA YAPILACAK TAPU İŞLEMLERİNDE UYULACAK ESASLAR İLE BU İŞLEMLERDEN ALINACAKTAZMİNATIN MEMURLAR ARASINDA DAĞITIMINA İLİŞKİN YÖNETMELİK",
+  "sayi": "25974",
+  "kategori": "Yönetmelikler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2556",
+  "baslik": "TÜZEL KİŞİLERDE TEMSİL VE YETKİ BELGESİ",
+  "sayi": "2020/4 (1904)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2592",
+  "baslik": "TAPU MÜDÜRLÜKLERİNCE DÜZENLENEN RESMİ SENETLERE İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK DEĞİŞİKLİĞİ",
+  "sayi": "1862733",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2597",
+  "baslik": "YABANCI GERÇEK KİŞİLERE YÖNELİK DÜZELTME (TASHİH) İŞLEMLERİ",
+  "sayi": "2021/5 (1910)",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2598",
+  "baslik": "KAT İRTİFAKI VE KAT MÜLKİYETİ",
+  "sayi": "2021/4",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2605",
+  "baslik": "TAPU HARÇLARI VE EMLAK VERGİSİ DEĞERİ",
+  "sayi": "2021/7",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2626",
+  "baslik": "ÖLÜNCEYE KADAR BAKMA SÖZLEŞMESİ VE MİRAS HUKUKU UYGULAMALARI",
+  "sayi": "2022/3",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2627",
+  "baslik": "TAPU MÜDÜRLÜĞÜ İŞ AKIŞI VE YETKİ DEVRİ",
+  "sayi": "2022/4",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2631",
+  "baslik": "6102 SAYILI TÜRK TİCARET KANUNU",
+  "sayi": "2022/5",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2649",
+  "baslik": "TAPU İŞLEMLERİNDE KANUNİ TEMSİL (VELAYET, VESAYET, KAYYIMLIK VE YASAL DANIŞMANLIK)",
+  "sayi": "2023/1",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2710",
+  "baslik": "6306 SAYILI KANUN UYGULAMALARI",
+  "sayi": "2024/1",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2711",
+  "baslik": "YABANCILARIN TAŞINMAZ EDİNİMLERİNDE VE BAZI İŞLEMLERDE KULLANILACAK DEĞERLEME RAPORLARINA İLİŞKİN USUL VE ESASLAR",
+  "sayi": "2024/2",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2720",
+  "baslik": "2024/4 SAYILI GENELGE DEĞİŞİKLİĞİ HAKKINDA",
+  "sayi": "2024/4 / 22015823",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2725",
+  "baslik": "TAPU SİCİLİNDE ARABULUCULUK UYGULAMALARI",
+  "sayi": "2024/5",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2726",
+  "baslik": "YETKİ ALANI DIŞINDA VE TARAFLARIN FARKLI BİRİMLERDE BULUNMALARI HALİNDE TAPU İŞLEMLERİNİN YAPILMASINA İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK",
+  "sayi": "32741",
+  "kategori": "Yönetmelikler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2731",
+  "baslik": "YARARLANMA KULLANMA VE YÖNETİM ANLAŞMALARININ ŞERHİ",
+  "sayi": "2024/6",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2777",
+  "baslik": "VEKALETTEN AZİL",
+  "sayi": "2025/6 / 18661362",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2793",
+  "baslik": "DEVRE MÜLK HAKKI",
+  "sayi": "2026/1",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2798",
+  "baslik": "TAPU İŞLEMLERİNDE DAMGA VERGİSİ",
+  "sayi": "2026/2",
+  "kategori": "Genelgeler",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2799",
+  "baslik": "DAVALI OLDUĞU HALDE TAPU KÜTÜĞÜNE TESCİL EDİLEN ve TAKBİS'e AKTARILAN TAŞINMAZLAR hk.",
+  "sayi": "21453888",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2802",
+  "baslik": "SATIŞ İŞLEMLERİNDE ZORUNLU DEPREM SİGORTASI",
+  "sayi": "21701677",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-02"
+ }
+]

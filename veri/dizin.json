@@ -675,8 +675,9 @@
 "sayi": "1367",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": [],
-"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "259",
@@ -3430,8 +3431,10 @@
 "sayi": "1995/6",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": [],
-"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
+"etiket": [
+"kamulaştırma-kamu",
+"tarım arazisi"
+]
 },
 {
 "id": "986",
@@ -3669,8 +3672,9 @@
 "sayi": "2003/13 (1570)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": [],
-"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
+"etiket": [
+"kamulaştırma-kamu"
+]
 },
 {
 "id": "1125",
@@ -6617,8 +6621,11 @@
 "sayi": "1995086",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": [],
-"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
+"etiket": [
+"kamulaştırma-kamu",
+"satış",
+"tarım arazisi"
+]
 },
 {
 "id": "2086",
@@ -7062,8 +7069,9 @@
 "sayi": "2019/6 (1800)",
 "daire": "TAPU",
 "durum": "yürürlükte",
-"etiket": [],
-"not": "başlıktan konu anlaşılamadı; metne bakılarak etiketlenecek"
+"etiket": [
+"genel usul"
+]
 },
 {
 "id": "2396",
