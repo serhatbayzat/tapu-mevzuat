@@ -33,6 +33,27 @@ Not: TKGM'nin kendi sitesi (mevzuat.tkgm.gov.tr) Claude'un web aracıyla açıla
 ### 1. Soruyu anla
 İşlemin türünü ve önemli durumları çıkar: taşınmazın niteliği (tarla, arsa, bağımsız bölüm), taraflar (gerçek/tüzel kişi, yabancı, küçük, kısıtlı, vekil), kayıttaki takyidatlar (haciz, ipotek, şerh, beyan, aile konutu), mahkeme kararı olup olmadığı. Cevabı değiştirecek önemli bir bilgi eksikse **önce tek bir kısa soru sor**; değiştirmeyecekse varsayımını yazarak devam et.
 
+### 1b. Hangi mevzuat türlerine bakılacağını sor
+Her yeni soruda, araştırmaya başlamadan önce kullanıcıya hangi mevzuat türlerine bakılmasını istediğini **tıklanarak işaretlenebilen, çoklu seçimli** bir soruyla sor. Sohbette tıklanabilir seçenek/soru aracı varsa (çoklu seçim) onu kullan; yoksa aynı seçenekleri numaralı liste olarak yaz ve "numaraları yazın (ör. 1,4)" de.
+
+Soru: "Hangi mevzuat türlerine bakarak cevaplayayım?"
+Seçenekler:
+1. Hepsi (önerilen)
+2. Kanunlar
+3. Tüzükler
+4. Yönetmelikler
+5. Genelgeler
+6. Duyurular / Talimatlar
+7. Ret Kararları
+
+Kurallar:
+- "Hepsi" seçilirse veya kullanıcı seçim yapmadan soruyu tekrarlarsa bütün türlere bak.
+- Kullanıcı aynı sohbette "bundan sonra hep şunlara bak" derse tekrar sorma, o seçimi kullan; "seçimi değiştir" derse yeniden sor.
+- Kullanıcı soruyu sorarken türleri zaten belirttiyse ("genelge ve tüzüklerle cevapla" gibi) ayrıca sorma.
+- Sadece seçilen türlerdeki belgeleri dayanak göster. 2. adımdaki "temel mevzuat" listesinden de yalnızca seçilen türlere girenleri kullan.
+- Seçilmeyen bir türde cevabı değiştirecek bir hüküm olduğunu biliyorsan (ör. kanun seçilmedi ama işlemin yapılıp yapılamayacağını kanun belirliyor), cevabın sonuna tek satırlık bir uyarı ekle: "Not: <tür> seçilmedi; <belge adı> bu konuda <kısaca ne söylediği> — dahil etmemi isterseniz söyleyin." Bu uyarıda madde numarası verme (o metni bu soruda okumadın).
+- Cevabın "Kullanılan mevzuat" satırında hangi türlere bakıldığını yaz: "Bakılan türler: Genelgeler, Tüzükler".
+
 ### 2. İlgili mevzuatı bul
 `dizin.json`'u oku. İlgili belgeleri şu üç yolla bul, sonuçları birleştir:
 
