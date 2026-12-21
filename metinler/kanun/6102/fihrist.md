@@ -1,7 +1,7 @@
 # Türk Ticaret Kanunu (6102) — madde listesi
 
 Kaynak: https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6102&MevzuatTertip=5
-Metnin çekildiği tarih: 2026-12-02
+Son güncelleme: 2026-12-21
 Madde dosyası: metinler/kanun/6102/<kod>.md (kod sol sütunda)
 
 - `m1` — m.1: I - Ticari hükümler
@@ -1538,6 +1538,8 @@ Madde dosyası: metinler/kanun/6102/<kod>.md (kod sol sütunda)
 - `m1531` — m.1531: kanuniliği
 - `m1532` — m.1532: H) Ticaret sicili harçları
 - `m1533` — m.1533: İ) Yürürlükten kaldırılan hükümler
+- `m1534` — m.1534: Yürürlük[117]
+- `m1535` — m.1535: Yürütme
 - `gecici1` — Geçici m.1
 - `gecici2` — Geçici m.2
 - `gecici3` — Geçici m.3
@@ -1553,5 +1555,3 @@ Madde dosyası: metinler/kanun/6102/<kod>.md (kod sol sütunda)
 - `gecici13` — Geçici m.13
 - `gecici14` — Geçici m.14
 - `gecici15` — Geçici m.15
-- `m1534` — m.1534: Yürürlük[117]
-- `m1535` — m.1535: Yürütme

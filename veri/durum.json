@@ -1,8 +1,38 @@
 {
- "son_kontrol": "2026-12-04",
- "kayit_sayisi": 650,
- "yururlukte": 365,
- "son_degisiklikler": [],
+ "son_kontrol": "2026-12-21",
+ "kayit_sayisi": 651,
+ "yururlukte": 366,
+ "son_degisiklikler": [
+  {
+   "tur": "kanun",
+   "kanun": "6102",
+   "maddeler": [
+    "m33",
+    "m38",
+    "m51",
+    "m562",
+    "m1534",
+    "m1535"
+   ],
+   "tarih": "2026-12-21",
+   "not": "m33, m38, m51, m562: parantez içindeki idari para cezası tutarları 1/1/2027-31/12/2027 için güncellendi (RG 10/12/2026, 33456); m1534 ve m1535'te yalnız dipnotlar değişti"
+  },
+  {
+   "tur": "metin",
+   "id": "158",
+   "baslik": "ÜST HAKKI (2010/12)",
+   "tarih": "2026-12-21",
+   "not": "D bölümü son paragrafındaki muvafakat şartının yürütmesi Danıştay kararıyla durduruldu (bkz. 2810)"
+  },
+  {
+   "tur": "yeni",
+   "id": "2810",
+   "baslik": "YÜRÜTMENİN DURDURULMASI KARARI HAKKINDA",
+   "kategori": "Duyurular/Talimatlar",
+   "kapsamda": true,
+   "tarih": "2026-12-21"
+  }
+ ],
  "sayfa_hash": {
   "1": "415ab1c3bd6d",
   "2": "b92aafaedab8",
@@ -20,10 +50,16 @@
   "14": "4dfe7093f8db",
   "15": "01f20dc8049d",
   "16": "73423805fc43",
-  "17": "81f87b999cf5"
+  "17": "86629a83e15a"
  },
- "son_duyuru_id": 243,
+ "son_duyuru_id": 244,
  "duyurular": [
+  {
+   "id": 244,
+   "tarih": "07/12/2026",
+   "metin": "Tapu Dairesi Başkanlığı'nın \"'Yürütmenin Durdurulması\" konulu 2010/12 Sayılı Genelgesi 07.12.2026 tarihli ve 22823478 sayılı olur ile revize edilmiştir.",
+   "goruldu": "2026-12-21"
+  },
   {
    "id": 243,
    "tarih": "01/12/2026",
@@ -36,7 +72,7 @@
   "634": "27fbd5d7975a",
   "2644": "a036982a2274",
   "4721": "d9598f99e961",
-  "6102": "0af91da7d438"
+  "6102": "d9003db634e3"
  },
  "kanun_cekilme": "2026-12-02"
 }

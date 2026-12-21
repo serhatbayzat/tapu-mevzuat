@@ -69,7 +69,7 @@
   "sayi": "2010/12 (1705)",
   "kategori": "Genelgeler",
   "ocr": false,
-  "cekilme": "2026-12-02"
+  "cekilme": "2026-12-21"
  },
  {
   "id": "172",
@@ -494,5 +494,13 @@
   "kategori": "Duyurular/Talimatlar",
   "ocr": false,
   "cekilme": "2026-12-02"
+ },
+ {
+  "id": "2810",
+  "baslik": "YÜRÜTMENİN DURDURULMASI KARARI HAKKINDA",
+  "sayi": "22823478 / 2010/12",
+  "kategori": "Duyurular/Talimatlar",
+  "ocr": false,
+  "cekilme": "2026-12-21"
  }
 ]
